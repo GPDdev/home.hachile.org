@@ -1,6 +1,8 @@
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const translations = {
+  'Dev 英文版启用独立网址': 'Dev adds a dedicated English URL',
+  '英文版可通过 dev.hachile.org/en 直接访问，语言入口在中英文网址之间切换。刷新或分享链接会保持对应语言，并同步更新项目 Star 排序。': 'Visit dev.hachile.org/en for the English version. The language link switches between the Chinese and English URLs, so refreshing or sharing a link preserves its language. Project star rankings have also been refreshed.',
   "同济野史增补一百则校园掌故": "Tongji Wild adds 100 campus stories",
   "新增 100 则校园掌故，收录吴淞学生运动、校友回忆和学代会提案。各条标明出处和置信度，可从四个栏目阅读。": "The new collection covers student movements in Wusong, alumni memories and proposals from student representatives. Each story includes sources and an evidence rating, and readers can browse by section.",
   "同济野史启用同舟共济会手写标识": "Tongji Wild adopts the Tongzhou Gongji Hui wordmark",
