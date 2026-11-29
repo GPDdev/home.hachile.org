@@ -1,6 +1,8 @@
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const translations = {
+  "同济野史增补一百则校园掌故": "Tongji Wild adds 100 campus stories",
+  "新增 100 则校园掌故，收录吴淞学生运动、校友回忆和学代会提案。各条标明出处和置信度，可从四个栏目阅读。": "The new collection covers student movements in Wusong, alumni memories and proposals from student representatives. Each story includes sources and an evidence rating, and readers can browse by section.",
   "同济野史启用同舟共济会手写标识": "Tongji Wild adopts the Tongzhou Gongji Hui wordmark",
   "同济野史的全站页首和浏览器标签页改用“同舟共济会”五字手写标识。": "The handwritten Tongzhou Gongji Hui wordmark now appears in every page header and in the browser tab.",
   '同济校园日历更名为 Tongji Events': 'The Tongji campus calendar is now Tongji Events',
