@@ -1,6 +1,8 @@
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const translations = {
+  'Hachmail 开放邮箱申请': 'Hachmail opens mailbox applications',
+  '在 mail.hachile.org 填写想申请的 @hachile.org 地址，通过自己的邮箱寄出申请。独立邮箱接入托管后再通知开通安排。': 'Choose an @hachile.org address at mail.hachile.org and apply from your existing email account. Applicants will hear back once mailbox hosting is ready.',
   "Dev 加入 Hachmail": "Dev adds Hachmail",
   "在 dev.hachile.org 加入 Hachmail 网页邮箱项目，提供中英文介绍、信封主题封面和 mail.hachile.org 入口。同步更新 IASR 仓库地址，并刷新 21 个项目的 GitHub Star 排序。": "Added the Hachmail webmail project to dev.hachile.org with bilingual descriptions, envelope artwork and a link to mail.hachile.org. Updated the IASR repository URL and refreshed GitHub star rankings for all 21 projects.",
   'Tools 加入 Hachmail': 'Tools adds Hachmail',
