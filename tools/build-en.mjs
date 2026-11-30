@@ -1,6 +1,8 @@
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const translations = {
+  'Hachmail 支持站内提交邮箱申请': 'Hachmail accepts applications on the website',
+  '在 mail.hachile.org 填写想申请的地址和联系邮箱即可提交。申请由 Cloudflare 投递给维护者，维护者可直接回复申请人。': 'Enter your preferred address and a contact email at mail.hachile.org to apply. Cloudflare delivers the request to the maintainer, who can reply directly to the applicant.',
   'Hachmail 开放邮箱申请': 'Hachmail opens mailbox applications',
   '在 mail.hachile.org 填写想申请的 @hachile.org 地址，通过自己的邮箱寄出申请。独立邮箱接入托管后再通知开通安排。': 'Choose an @hachile.org address at mail.hachile.org and apply from your existing email account. Applicants will hear back once mailbox hosting is ready.',
   "Dev 加入 Hachmail": "Dev adds Hachmail",
