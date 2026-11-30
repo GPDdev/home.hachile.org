@@ -1,6 +1,8 @@
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const translations = {
+  '同济 AI 大模型交流社群人数更新': 'Tongji AI community reaches 3,000 members',
+  '将 groups.hachile.org 首页与展览页中的同济AI大模型交流社群人数更新为 3000 人。': 'The Tongji AI community member count is now 3,000 on the groups.hachile.org homepage and showcase page.',
   'Dev 英文版启用独立网址': 'Dev adds a dedicated English URL',
   '英文版可通过 dev.hachile.org/en 直接访问，语言入口在中英文网址之间切换。刷新或分享链接会保持对应语言，并同步更新项目 Star 排序。': 'Visit dev.hachile.org/en for the English version. The language link switches between the Chinese and English URLs, so refreshing or sharing a link preserves its language. Project star rankings have also been refreshed.',
   "同济野史增补一百则校园掌故": "Tongji Wild adds 100 campus stories",
