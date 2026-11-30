@@ -1,6 +1,8 @@
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const translations = {
+  "Dev 加入 Hachmail": "Dev adds Hachmail",
+  "在 dev.hachile.org 加入 Hachmail 网页邮箱项目，提供中英文介绍、信封主题封面和 mail.hachile.org 入口。同步更新 IASR 仓库地址，并刷新 21 个项目的 GitHub Star 排序。": "Added the Hachmail webmail project to dev.hachile.org with bilingual descriptions, envelope artwork and a link to mail.hachile.org. Updated the IASR repository URL and refreshed GitHub star rankings for all 21 projects.",
   'Tools 加入 Hachmail': 'Tools adds Hachmail',
   '在 tools.hachile.org 的办公与生活栏目加入 Hachmail 邮箱入口，指向 mail.hachile.org。': 'Added a link to mail.hachile.org in the Office and Everyday Tools section of tools.hachile.org.',
   '同济 AI 大模型交流社群人数更新': 'Tongji AI community reaches 3,000 members',
