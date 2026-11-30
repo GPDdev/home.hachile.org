@@ -1,6 +1,8 @@
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const translations = {
+  'Hachmail 新增英文申请页': 'Hachmail adds an English application page',
+  '在 mail.hachile.org 右上角可切换中英文。英文版地址为 mail.hachile.org/en/，申请表、提交提示和手动申请邮件模板均提供英文。': 'Switch between English and Chinese in the top right of mail.hachile.org. The English page at mail.hachile.org/en/ includes the form, submission messages and a template for applying by email.',
   'Hachmail 支持站内提交邮箱申请': 'Hachmail accepts applications on the website',
   '在 mail.hachile.org 填写想申请的地址和联系邮箱即可提交。申请由 Cloudflare 投递给维护者，维护者可直接回复申请人。': 'Enter your preferred address and a contact email at mail.hachile.org to apply. Cloudflare delivers the request to the maintainer, who can reply directly to the applicant.',
   'Hachmail 开放邮箱申请': 'Hachmail opens mailbox applications',
