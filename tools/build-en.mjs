@@ -1,6 +1,8 @@
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const translations = {
+  'Tools 加入 Hachmail': 'Tools adds Hachmail',
+  '在 tools.hachile.org 的办公与生活栏目加入 Hachmail 邮箱入口，指向 mail.hachile.org。': 'Added a link to mail.hachile.org in the Office and Everyday Tools section of tools.hachile.org.',
   '同济 AI 大模型交流社群人数更新': 'Tongji AI community reaches 3,000 members',
   '将 groups.hachile.org 首页与展览页中的同济AI大模型交流社群人数更新为 3000 人。': 'The Tongji AI community member count is now 3,000 on the groups.hachile.org homepage and showcase page.',
   'Dev 英文版启用独立网址': 'Dev adds a dedicated English URL',
