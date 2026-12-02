@@ -1,6 +1,8 @@
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const translations = {
+  '新增同济代课跑腿群': 'Tongji errand and class attendance group added',
+  '在 groups.hachile.org 的校园与兴趣分类加入同济代课跑腿群 1134094213，分类增至 35 个，目录增至 110 个 QQ 群，网络社群总数更新为 116 个。': 'Added the Tongji errand and class attendance group (1134094213) to Campus and Interests on groups.hachile.org. The category now contains 35 groups, with 110 QQ groups and 116 communities in total.',
   'Hachmail 新增英文申请页': 'Hachmail adds an English application page',
   '在 mail.hachile.org 右上角可切换中英文。英文版地址为 mail.hachile.org/en/，申请表、提交提示和手动申请邮件模板均提供英文。': 'Switch between English and Chinese in the top right of mail.hachile.org. The English page at mail.hachile.org/en/ includes the form, submission messages and a template for applying by email.',
   'Hachmail 支持站内提交邮箱申请': 'Hachmail accepts applications on the website',
