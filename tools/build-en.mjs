@@ -1,6 +1,8 @@
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const translations = {
+  "同济野史增补三百则校园掌故与四篇专题": "Tongji Wild adds 300 campus stories and four essays",
+  "新增 300 则同济校园掌故，引用 282 份中、英、德文资料。四篇专题跟读交换生的课表、学生提案与答复、甜爱路的学生刊物和测量学生的毕业设计。": "The collection draws on 282 sources in Chinese, English and German. Four essays follow exchange students through their classes, trace replies to student proposals, revisit student publications on Tian’ai Road and follow surveying students from fieldwork to graduation projects.",
   'Home 新增 X 社交账号': 'X account added to Home',
   '在 Home 社交媒体的 GitHub 后加入 X 账号 @GPDdev，指向 x.com/GPDdev，同步中英文和手机版。': 'Added X account @GPDdev immediately after GitHub in Home’s social links, pointing to x.com/GPDdev on Chinese, English, and mobile pages.',
   '新增同济代课跑腿群': 'Tongji errand and class attendance group added',
