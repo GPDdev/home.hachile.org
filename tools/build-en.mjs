@@ -1,6 +1,8 @@
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const translations = {
+  'Home 新增 X 社交账号': 'X account added to Home',
+  '在 Home 社交媒体的 GitHub 后加入 X 账号 @GPDdev，指向 x.com/GPDdev，同步中英文和手机版。': 'Added X account @GPDdev immediately after GitHub in Home’s social links, pointing to x.com/GPDdev on Chinese, English, and mobile pages.',
   '新增同济代课跑腿群': 'Tongji errand and class attendance group added',
   '在 groups.hachile.org 的校园与兴趣分类加入同济代课跑腿群 1134094213，分类增至 35 个，目录增至 110 个 QQ 群，网络社群总数更新为 116 个。': 'Added the Tongji errand and class attendance group (1134094213) to Campus and Interests on groups.hachile.org. The category now contains 35 groups, with 110 QQ groups and 116 communities in total.',
   'Hachmail 新增英文申请页': 'Hachmail adds an English application page',
