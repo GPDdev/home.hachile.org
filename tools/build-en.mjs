@@ -1,6 +1,8 @@
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const translations = {
+  '同济 AI 大模型交流群官网上线': 'Tongji AI community website launches',
+  '在 tjai.hachile.org 按用途查找五个 QQ 群并复制群号。五群 1137486284 用于商业推广，社群档案也加入了官网入口。': 'Find all five QQ groups by topic and copy their numbers at tjai.hachile.org. Group 5 (1137486284) is for commercial promotions. The community archive now links to the website.',
   "新增三个同济社群": "Three Tongji communities added",
   "在 groups.hachile.org 加入同济AI大模型交流群五群 1137486284、同济2060企划交流群 1138763509、同济token供应群 1132243706，并在 AI 社群展览页补充五群入口。QQ群目录增至 113 个，网络社群总数增至 119 个。": "Added Tongji AI community group 5 (1137486284), the Tongji 2060 Project group (1138763509) and the Tongji token supply group (1132243706) to groups.hachile.org. Group 5 is also linked from the AI community showcase. The directory now lists 113 QQ groups and 119 communities in total.",
   "同济野史增补三百则校园掌故与四篇专题": "Tongji Wild adds 300 campus stories and four essays",
