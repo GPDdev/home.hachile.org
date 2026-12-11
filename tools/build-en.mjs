@@ -1,6 +1,8 @@
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const translations = {
+  "新增三个同济社群": "Three Tongji communities added",
+  "在 groups.hachile.org 加入同济AI大模型交流群五群 1137486284、同济2060企划交流群 1138763509、同济token供应群 1132243706，并在 AI 社群展览页补充五群入口。QQ群目录增至 113 个，网络社群总数增至 119 个。": "Added Tongji AI community group 5 (1137486284), the Tongji 2060 Project group (1138763509) and the Tongji token supply group (1132243706) to groups.hachile.org. Group 5 is also linked from the AI community showcase. The directory now lists 113 QQ groups and 119 communities in total.",
   "同济野史增补三百则校园掌故与四篇专题": "Tongji Wild adds 300 campus stories and four essays",
   "新增 300 则同济校园掌故，引用 282 份中、英、德文资料。四篇专题跟读交换生的课表、学生提案与答复、甜爱路的学生刊物和测量学生的毕业设计。": "The collection draws on 282 sources in Chinese, English and German. Four essays follow exchange students through their classes, trace replies to student proposals, revisit student publications on Tian’ai Road and follow surveying students from fieldwork to graduation projects.",
   'Home 新增 X 社交账号': 'X account added to Home',
