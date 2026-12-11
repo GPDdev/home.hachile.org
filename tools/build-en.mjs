@@ -1,6 +1,8 @@
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const translations = {
+  "同济野史增设四个栏目，刊出八篇专题": "Tongji Wild opens four sections with eight new essays",
+  "校刊与广播、校务与学生参与、学运现场、赛道与车队四栏收录 32 则掌故。8 篇专题引用学生报刊、当事人回忆、1947 年《申报》和中外赛会资料，各段附讲述者、出处与置信度。": "The student press and radio, campus affairs, student movements, and student racing sections add 32 campus stories. Eight essays draw on student publications, firsthand accounts, the 1947 Shen Bao and race records from China and abroad. Each paragraph identifies its sources and evidence grade.",
   '同济 AI 大模型交流群官网上线': 'Tongji AI community website launches',
   '在 tjai.hachile.org 按用途查找五个 QQ 群并复制群号。五群 1137486284 用于商业推广，社群档案也加入了官网入口。': 'Find all five QQ groups by topic and copy their numbers at tjai.hachile.org. Group 5 (1137486284) is for commercial promotions. The community archive now links to the website.',
   "新增三个同济社群": "Three Tongji communities added",
