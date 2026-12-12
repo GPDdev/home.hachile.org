@@ -1,6 +1,8 @@
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const translations = {
+  "Hachile Vote 社群投票上线": "Hachile Vote is live",
+  "在 vote.hachile.org 发起匿名单选或多选投票，设置截止时间，分享链接邀请大家参与。结果可以实时公开，也可以等投票结束后再公布。": "Create an anonymous single-choice or multiple-choice poll at vote.hachile.org. Set a deadline and share the link with your group. Show results as votes come in or wait until the poll closes.",
   "UniGun 接入八个同济校园站点": "Eight Tongji campus sites join UniGun",
   "组队广场、机会站、社团志、失物招领、空教室、饭团和接力支持分别授权、同步收藏。同济大学模拟器支持手动备份和恢复存档。": "Connect Team, Opportunities, Clubs, Lost and Found, Study Rooms, Food and Relay separately to sync favorites. Tongji University Simulator now supports manual backups and restores.",
   "同济大学模拟器上线": "Tongji University Simulator is live",
