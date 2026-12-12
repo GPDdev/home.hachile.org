@@ -1,6 +1,10 @@
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const translations = {
+  "各站补充使用条款与隐私说明": "Terms and privacy notices across the sites",
+  "在留言、地图标记和邮箱申请前查看公开范围、资料用途及撤回方式。站点目录提供中英文说明，校园服务和 AI 示例另附使用须知。": "Review visibility, data use and removal options before posting, adding a marker or requesting an email address. The directory has bilingual terms. Campus services and AI examples have their own notices.",
+  "留言会公开，删除凭证仅保存在本机。": "Posts are public. Your deletion key stays on this device.",
+  "讨论区使用与隐私说明": "Discussion terms and privacy",
   "同济组队广场上线": "Tongji Team is live",
   "在 team.hachile.org 为竞赛、科研、大创、创业或课程作业寻找队友。发布招募或申请加入队伍，队长通过申请后，双方可查看彼此的联系方式。": "Find teammates for competitions, research, student innovation projects, startups or coursework at team.hachile.org. Post an opening or apply to join a team. The team lead and applicant can see each other’s contact details once the application is approved.",
   "Gunpowder Central 像素车站版上线": "Gunpowder Central opens its pixel station",
@@ -370,6 +374,7 @@ const translations = {
 let html = readFileSync(new URL('../index.html', import.meta.url), 'utf8');
 html = html.replace('<html lang="zh-CN">', '<html lang="en">')
   .replace('content="Gunpowder 的个人主页：介绍、常用站点、社群、联系方式与讨论区。"', 'content="Gunpowder Central: personal sites, communities, contact information, and discussions."')
+  .replace('https://site.hachile.org/terms/#discussion', 'https://site.hachile.org/terms/en/#discussion')
   .replace('href="./assets/', 'href="../assets/')
   .replaceAll('src="./assets/', 'src="../assets/')
   .replace('href="/en/" lang="en">English', 'href="/" lang="zh-CN">中文')
