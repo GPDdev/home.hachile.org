@@ -1,6 +1,8 @@
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const translations = {
+  "同济空教室上线": "Tongji Room is live",
+  "在 room.hachile.org 查询 216 间教室和 5 处图书馆自习空间，查看 2026 年秋季学期的部分课表。可收藏常用地点、上报现场空位、评价自习环境，支持八种语言。": "Explore 216 classrooms and 5 library study spaces at room.hachile.org, with partial timetables for the fall 2026 semester. Save favorite spaces, report seat availability and rate study conditions in eight languages.",
   "像素车站加入自定义光标和滚动动画": "Pixel Station adds custom cursors and scroll animations",
   "打开 2.hachile.org，列车从远处进站，向下滚动时沿轨道驶出。站点、社群和联系方式逐项出现。鼠标在正文、链接和按钮之间移动时会切换像素光标。": "A train pulls into 2.hachile.org and departs as you scroll. Websites, communities and contact details appear in sequence. The pixel cursor changes over text, links and buttons.",
   "同济组队广场支持八种语言": "Tongji Team now supports eight languages",
