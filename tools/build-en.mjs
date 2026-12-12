@@ -1,6 +1,8 @@
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const translations = {
+  "校订同济校园站点的多语种文案": "Updated translations for Tongji student services",
+  "补全同济野史与国豪野史首页的史料导语和日期翻译，修正同济导航英文文案、TJAI 群号复制按钮和循济下载二维码的辅助标签。": "Revised the introductions and dates on both campus history sites, the English campus directory, and the accessible labels for copying TJAI group IDs and closing the TongjiTap QR code.",
   "Hachile Vote 社群投票上线": "Hachile Vote is live",
   "在 vote.hachile.org 发起匿名单选或多选投票，设置截止时间，分享链接邀请大家参与。结果可以实时公开，也可以等投票结束后再公布。": "Create an anonymous single-choice or multiple-choice poll at vote.hachile.org. Set a deadline and share the link with your group. Show results as votes come in or wait until the poll closes.",
   "UniGun 接入八个同济校园站点": "Eight Tongji campus sites join UniGun",
