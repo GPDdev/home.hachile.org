@@ -1,6 +1,8 @@
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const translations = {
+  "Hachi 接入聊天和校园服务站点": "Hachi joins Chat and the campus sites",
+  "在 Gunpowder Chat 网页版、同济接力、空教室、社团志、失物招领和机会站可以直接询问使用方法。Hachi 的对话独立于 Gunpowder Chat，不读取聊天记录和 API 密钥。": "Ask Hachi for help on Gunpowder Chat, Tongji Relay, Room, Clubs, Lost and Found, and Opportunities. Hachi runs separately from Gunpowder Chat and cannot read its conversations or API keys.",
   "Hachile 虚拟校园上线": "Hachile Campus is open",
   "在 campus.hachile.org 的六个校区间漫游，切换鸟瞰图和总平面图，查找 120 处中英双语地标。到图书馆读博客，去工坊看开发项目，还能下载带地名索引的校园地图。": "Explore six districts at campus.hachile.org. Switch between illustrated views and the campus plan to find 120 landmarks named in Chinese and English. Visit the library for my blog, see my projects in the workshop, or download the map with a full place index.",
   "同济机会站上线": "Introducing Tongji Opportunities",
