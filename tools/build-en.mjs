@@ -1,6 +1,8 @@
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const translations = {
+  'Hachile 站群状态页改版': 'Hachile network status page redesigned',
+  '在 status.hachile.org 按名称或域名查找站点，查看最近检查时间、最近 24 次检查结果，以及故障发生和恢复的时间。': 'Search for sites by name or domain at status.hachile.org. See the last check time, the last 24 checks, and when each incident began and ended.',
   "Hachi 接入聊天和校园服务站点": "Hachi joins Chat and the campus sites",
   "在 Gunpowder Chat 网页版、同济接力、空教室、社团志、失物招领和机会站可以直接询问使用方法。Hachi 的对话独立于 Gunpowder Chat，不读取聊天记录和 API 密钥。": "Ask Hachi for help on Gunpowder Chat, Tongji Relay, Room, Clubs, Lost and Found, and Opportunities. Hachi runs separately from Gunpowder Chat and cannot read its conversations or API keys.",
   "Hachile 虚拟校园上线": "Hachile Campus is open",
