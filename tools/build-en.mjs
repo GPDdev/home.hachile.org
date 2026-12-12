@@ -1,6 +1,8 @@
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const translations = {
+  "同济组队广场支持八种语言": "Tongji Team now supports eight languages",
+  "点击 team.hachile.org 页眉的地球图标，在简体中文、繁体中文、英语、日语、韩语、德语、法语和意大利语之间切换。表单和组队模板随语言切换，招募和申请保留原文。": "Use the globe icon at team.hachile.org to switch between Simplified Chinese, Traditional Chinese, English, Japanese, Korean, German, French and Italian. Forms and templates follow your language choice. Posts and applications keep their original wording.",
   "Gunpowder Chat 上线": "Introducing Gunpowder Chat",
   "在 chat.hachile.org 填入自己的 API Key，和 Gunpowder 的 AI 分身聊天。消息直发所选模型服务，也可以下载单文件 HTML 在本地打开。": "Bring your own API key to chat.hachile.org to talk with an AI version of Gunpowder. Messages go directly to your chosen model provider. You can also download the chat as a single HTML file and open it locally.",
   "UniGun Portal 个人仪表盘上线": "UniGun Portal launches a personal dashboard",
