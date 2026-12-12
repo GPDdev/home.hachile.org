@@ -1,6 +1,8 @@
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const translations = {
+  "UniGun 接入八个同济校园站点": "Eight Tongji campus sites join UniGun",
+  "组队广场、机会站、社团志、失物招领、空教室、饭团和接力支持分别授权、同步收藏。同济大学模拟器支持手动备份和恢复存档。": "Connect Team, Opportunities, Clubs, Lost and Found, Study Rooms, Food and Relay separately to sync favorites. Tongji University Simulator now supports manual backups and restores.",
   "同济大学模拟器上线": "Tongji University Simulator is live",
   "在 tjsim.hachile.org 从新生报到玩到毕业。八个学期里可以选课、抢课、参加竞赛、谈恋爱和申请保研。21 个随机校园事件和你的选择会影响结局。游戏支持八种语言，共有 12 种结局。": "Play eight semesters at tjsim.hachile.org, from enrollment to graduation. Pick classes, compete for seats, enter contests, date and apply for graduate admission. Your choices and 21 random campus events shape the story. Discover 12 endings in eight languages.",
   "同济学生服务新增八种语言入口": "Eight language options for Tongji student services",
