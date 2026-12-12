@@ -1,6 +1,8 @@
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const translations = {
+  "Gunpowder Chat 上线": "Introducing Gunpowder Chat",
+  "在 chat.hachile.org 填入自己的 API Key，和 Gunpowder 的 AI 分身聊天。消息直发所选模型服务，也可以下载单文件 HTML 在本地打开。": "Bring your own API key to chat.hachile.org to talk with an AI version of Gunpowder. Messages go directly to your chosen model provider. You can also download the chat as a single HTML file and open it locally.",
   "UniGun Portal 个人仪表盘上线": "UniGun Portal launches a personal dashboard",
   "在 unigun.hachile.org 用通行密钥创建账号，管理常用应用和待办。分别授权同济活动日历与 Hachile Tools 后，可以在工作台查看、同步两站的收藏。": "Create an account with a passkey at unigun.hachile.org to manage shortcuts and tasks. Connect Tongji Events and Hachile Tools separately to view and sync their bookmarks on your dashboard.",
   "Hachi 站点助手上线": "Meet Hachi, the Hachile site guide",
