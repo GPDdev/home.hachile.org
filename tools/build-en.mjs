@@ -1,6 +1,8 @@
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const translations = {
+  "友人簿 Hachile Friends 上线": "Hachile Friends is live",
+  "在 friends.hachile.org 逛逛友链，看看我和伙伴们一起做的三个项目。想交换友链的话，可以复制我的站点名片，再发邮件或去主页留言。": "Visit friends.hachile.org to explore the blogroll and three projects I worked on with friends. To exchange links, copy my site details and send me an email or leave a message on my homepage.",
   "Hachile Bench 大模型能力排行榜上线": "Hachile Bench is live",
   "在 bench.hachile.org 查看 47 个大模型的七项能力得分，调整权重，最多同时对比四个模型。还可以复制 12 道中文题，在浏览器里给模型的回答打分。": "Explore scores for 47 language models across seven categories at bench.hachile.org. Adjust the weights, compare up to four models and grade responses to 12 Chinese questions in your browser.",
   "Hachile Graph 社群关系图谱上线": "Hachile Graph is live",
