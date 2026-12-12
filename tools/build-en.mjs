@@ -1,6 +1,8 @@
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const translations = {
+  "补充投票、社群图谱和评测榜单的使用说明": "Usage notes for Vote, Graph and Bench",
+  "投票页说明链接可见性和删除投票的权限，社群图谱解释匿名统计与撤回方式，模型榜单注明评分局限和自测记录的保存位置。": "Review poll sharing and deletion, how to withdraw a community submission, and where benchmark results are stored.",
   "个人互联网博物馆上线": "Hachile Museum opens",
   "在 museum.hachile.org 翻看 Gunpowder 从 2020 年起用过的头像、做过的网站和作品。首批 12 件馆藏可按分类或时间轴浏览，还能切换对照八月首版主页与九月存档。": "Explore 12 avatars, websites and creative works from Gunpowder’s online life since 2020 at museum.hachile.org. Browse by category or timeline and compare the original August homepage with its September edition.",
   "Hachile Build 项目开发看板上线": "Hachile Build project board is live",
