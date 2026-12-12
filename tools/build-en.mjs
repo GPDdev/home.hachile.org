@@ -1,6 +1,8 @@
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const translations = {
+  "Hachile 虚拟校园上线": "Hachile Campus is open",
+  "在 campus.hachile.org 的六个校区间漫游，切换鸟瞰图和总平面图，查找 120 处中英双语地标。到图书馆读博客，去工坊看开发项目，还能下载带地名索引的校园地图。": "Explore six districts at campus.hachile.org. Switch between illustrated views and the campus plan to find 120 landmarks named in Chinese and English. Visit the library for my blog, see my projects in the workshop, or download the map with a full place index.",
   "同济机会站上线": "Introducing Tongji Opportunities",
   "在 opp.hachile.org 查找科研项目、实习岗位和海外交流机会，收藏感兴趣的项目，把截止日期加入日历。网站提供简体中文、繁體中文、英语、日语、韩语、德语、法语和意大利语八种版本。": "Explore research projects, internships and exchanges at opp.hachile.org. Bookmark opportunities and add deadlines to your calendar. Choose from Simplified Chinese, Traditional Chinese, English, Japanese, Korean, German, French and Italian.",
   "同济失物招领上线": "Tongji Lost & Found is live",
