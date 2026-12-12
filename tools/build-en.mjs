@@ -1,6 +1,8 @@
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const translations = {
+  "Hachi 站点助手上线": "Meet Hachi, the Hachile site guide",
+  "点击右下角的小机器人，了解当前站点、查找文章或询问使用方法。Hachi 会随站点换装，在同一浏览器中记住最近 24 轮对话，最长 30 天，随时可以清空。": "Select the little robot at the bottom right to explore a site, look up articles or ask for help. Hachi changes outfits across sites and keeps the last 24 exchanges in this browser for up to 30 days. You can clear them at any time.",
   "Hachile OS 上线": "Hachile OS is live",
   "在 os.hachile.org 的像素桌面上打开博客、项目和社群。文件管理器和终端共用站点目录，还可以听音乐、写便笺，找找藏在桌面里的彩蛋。": "Explore the blog, projects and communities on the pixel desktop at os.hachile.org. The file manager and terminal share a site directory. Play music, jot down notes and look for hidden surprises.",
   "各站补充使用条款与隐私说明": "Terms and privacy notices across the sites",
