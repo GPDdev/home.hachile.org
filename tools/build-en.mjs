@@ -1,6 +1,8 @@
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const translations = {
+  "Vote、Ideas 和 Bench 接入 UniGun": "Vote, Ideas and Bench join UniGun",
+  "在工作台分别授权三个站点，跨设备收藏投票链接、创意和模型。选票、合作申请和自测记录不参与同步。": "Connect the three sites separately to sync saved poll links, ideas and models across devices. Votes, collaboration requests and local test records stay outside UniGun.",
   "Hachile Ideas 创意广场上线": "Hachile Ideas is live",
   "在 ideas.hachile.org 浏览六个开发点子，为感兴趣的创意投票，也可以提交新点子或申请合作。网站提供八种语言，投稿与申请可在原浏览器查看和撤回。": "Browse six ideas at ideas.hachile.org, vote for your favorites, pitch a new idea or offer to collaborate. The board supports eight languages. Use the same browser to review or withdraw a submission.",
   "补充投票、社群图谱和评测榜单的使用说明": "Usage notes for Vote, Graph and Bench",
