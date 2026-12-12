@@ -1,6 +1,8 @@
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const translations = {
+  "个人互联网博物馆上线": "Hachile Museum opens",
+  "在 museum.hachile.org 翻看 Gunpowder 从 2020 年起用过的头像、做过的网站和作品。首批 12 件馆藏可按分类或时间轴浏览，还能切换对照八月首版主页与九月存档。": "Explore 12 avatars, websites and creative works from Gunpowder’s online life since 2020 at museum.hachile.org. Browse by category or timeline and compare the original August homepage with its September edition.",
   "Hachile Build 项目开发看板上线": "Hachile Build project board is live",
   "在 build.hachile.org 查看九个项目的开发进度、路线图和更新日志。可以按步骤试用同济空教室、同济组队广场和 Hachile Campus，通过邮件或 GitHub 反馈结果。": "Follow milestones, plans and updates for nine projects at build.hachile.org. Try the test tasks for Tongji Room, Tongji Team and Hachile Campus, then share results by email or GitHub.",
   "友人簿 Hachile Friends 上线": "Hachile Friends is live",
