@@ -1,6 +1,8 @@
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const translations = {
+  "同济接力上线": "Tongji Relay is live",
+  "在 relay.hachile.org 按年级、专业和课程查找同济学习与校园经验，收藏文章，也可以接着上一届的分享投稿。首页和九篇文章提供简体中文、繁體中文、英语、日语、韩语、德语、法语和意大利语版本。": "Find student stories at relay.hachile.org by year, major or course. Save an article or add your experience to an earlier post. Explore nine guides in Simplified and Traditional Chinese, English, Japanese, Korean, German, French and Italian.",
   "同济空教室上线": "Tongji Room is live",
   "在 room.hachile.org 查询 216 间教室和 5 处图书馆自习空间，查看 2026 年秋季学期的部分课表。可收藏常用地点、上报现场空位、评价自习环境，支持八种语言。": "Explore 216 classrooms and 5 library study spaces at room.hachile.org, with partial timetables for the fall 2026 semester. Save favorite spaces, report seat availability and rate study conditions in eight languages.",
   "像素车站加入自定义光标和滚动动画": "Pixel Station adds custom cursors and scroll animations",
