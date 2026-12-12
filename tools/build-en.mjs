@@ -1,6 +1,8 @@
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const translations = {
+  "Hachile Bench 大模型能力排行榜上线": "Hachile Bench is live",
+  "在 bench.hachile.org 查看 47 个大模型的七项能力得分，调整权重，最多同时对比四个模型。还可以复制 12 道中文题，在浏览器里给模型的回答打分。": "Explore scores for 47 language models across seven categories at bench.hachile.org. Adjust the weights, compare up to four models and grade responses to 12 Chinese questions in your browser.",
   "Hachile Graph 社群关系图谱上线": "Hachile Graph is live",
   "在 graph.hachile.org 按六个主题浏览 111 个公开 QQ 群，搜索群名或切换到社群列表。你可以自愿选择所在的群，为图谱补充社群间的联系，之后可在原浏览器修改或撤回。": "Browse 111 public QQ groups across six topics at graph.hachile.org. Search by group name or switch to the list view. You can choose groups you belong to and contribute to the map of shared memberships, then edit or withdraw your contribution in the same browser.",
   "校订同济校园站点的多语种文案": "Updated translations for Tongji student services",
