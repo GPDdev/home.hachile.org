@@ -1,6 +1,8 @@
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const translations = {
+  "像素车站加入自定义光标和滚动动画": "Pixel Station adds custom cursors and scroll animations",
+  "打开 2.hachile.org，列车从远处进站，向下滚动时沿轨道驶出。站点、社群和联系方式逐项出现。鼠标在正文、链接和按钮之间移动时会切换像素光标。": "A train pulls into 2.hachile.org and departs as you scroll. Websites, communities and contact details appear in sequence. The pixel cursor changes over text, links and buttons.",
   "同济组队广场支持八种语言": "Tongji Team now supports eight languages",
   "点击 team.hachile.org 页眉的地球图标，在简体中文、繁体中文、英语、日语、韩语、德语、法语和意大利语之间切换。表单和组队模板随语言切换，招募和申请保留原文。": "Use the globe icon at team.hachile.org to switch between Simplified Chinese, Traditional Chinese, English, Japanese, Korean, German, French and Italian. Forms and templates follow your language choice. Posts and applications keep their original wording.",
   "Gunpowder Chat 上线": "Introducing Gunpowder Chat",
