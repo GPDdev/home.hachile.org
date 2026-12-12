@@ -1,6 +1,8 @@
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const translations = {
+  "Hachile Graph 社群关系图谱上线": "Hachile Graph is live",
+  "在 graph.hachile.org 按六个主题浏览 111 个公开 QQ 群，搜索群名或切换到社群列表。你可以自愿选择所在的群，为图谱补充社群间的联系，之后可在原浏览器修改或撤回。": "Browse 111 public QQ groups across six topics at graph.hachile.org. Search by group name or switch to the list view. You can choose groups you belong to and contribute to the map of shared memberships, then edit or withdraw your contribution in the same browser.",
   "校订同济校园站点的多语种文案": "Updated translations for Tongji student services",
   "补全同济野史与国豪野史首页的史料导语和日期翻译，修正同济导航英文文案、TJAI 群号复制按钮和循济下载二维码的辅助标签。": "Revised the introductions and dates on both campus history sites, the English campus directory, and the accessible labels for copying TJAI group IDs and closing the TongjiTap QR code.",
   "Hachile Vote 社群投票上线": "Hachile Vote is live",
