@@ -1,6 +1,8 @@
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const translations = {
+  "Hachile Vote 支持八种界面语言": "Hachile Vote now supports eight languages",
+  "在 vote.hachile.org 右上角切换简体中文、繁体中文、英语、日语、韩语、德语、法语或意大利语。分享链接保留所选语言，切换语言后仍可查看同一场投票。": "Switch between Simplified Chinese, Traditional Chinese, English, Japanese, Korean, German, French and Italian at vote.hachile.org. Shared links open in the selected language, and switching languages keeps you in the same poll.",
   "Hachile Bench 支持八种语言": "Hachile Bench is available in eight languages",
   "在 bench.hachile.org 右上角切换简体中文、繁體中文、英语、日语、韩语、德语、法语和意大利语。切换时保留对比模型与权重，自测记录按语言分别保存。移除主站、站点目录和跨站助手入口。": "Use the language menu on bench.hachile.org to switch between Simplified Chinese, Traditional Chinese, English, Japanese, Korean, German, French and Italian. Model selections and weights carry over. Local test histories are separate for each language. Links to Home, the site directory and the cross-site assistant have been removed.",
   "Vote、Ideas 和 Bench 接入 UniGun": "Vote, Ideas and Bench join UniGun",
