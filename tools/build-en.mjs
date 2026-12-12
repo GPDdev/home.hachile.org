@@ -1,6 +1,8 @@
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const translations = {
+  "同济社团志上线": "Tongji Clubs is live",
+  "在 club.hachile.org 按兴趣、名称或编号查找 133 个同济学生社团，收藏心仪的社团，查看招新指南和活动回顾。支持简体中文、繁体中文、英语、日语、韩语、德语、法语和意大利语。": "Explore 133 Tongji student clubs by interest, name or ID at club.hachile.org. Save favorites, learn how to join and revisit past events in Simplified Chinese, Traditional Chinese, English, Japanese, Korean, German, French or Italian.",
   "同济接力上线": "Tongji Relay is live",
   "在 relay.hachile.org 按年级、专业和课程查找同济学习与校园经验，收藏文章，也可以接着上一届的分享投稿。首页和九篇文章提供简体中文、繁體中文、英语、日语、韩语、德语、法语和意大利语版本。": "Find student stories at relay.hachile.org by year, major or course. Save an article or add your experience to an earlier post. Explore nine guides in Simplified and Traditional Chinese, English, Japanese, Korean, German, French and Italian.",
   "同济空教室上线": "Tongji Room is live",
