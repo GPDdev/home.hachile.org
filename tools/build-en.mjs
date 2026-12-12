@@ -1,6 +1,8 @@
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const translations = {
+  "Hachile Ideas 创意广场上线": "Hachile Ideas is live",
+  "在 ideas.hachile.org 浏览六个开发点子，为感兴趣的创意投票，也可以提交新点子或申请合作。网站提供八种语言，投稿与申请可在原浏览器查看和撤回。": "Browse six ideas at ideas.hachile.org, vote for your favorites, pitch a new idea or offer to collaborate. The board supports eight languages. Use the same browser to review or withdraw a submission.",
   "补充投票、社群图谱和评测榜单的使用说明": "Usage notes for Vote, Graph and Bench",
   "投票页说明链接可见性和删除投票的权限，社群图谱解释匿名统计与撤回方式，模型榜单注明评分局限和自测记录的保存位置。": "Review poll sharing and deletion, how to withdraw a community submission, and where benchmark results are stored.",
   "个人互联网博物馆上线": "Hachile Museum opens",
