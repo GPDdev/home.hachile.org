@@ -1,6 +1,8 @@
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const translations = {
+  "Hachile OS 上线": "Hachile OS is live",
+  "在 os.hachile.org 的像素桌面上打开博客、项目和社群。文件管理器和终端共用站点目录，还可以听音乐、写便笺，找找藏在桌面里的彩蛋。": "Explore the blog, projects and communities on the pixel desktop at os.hachile.org. The file manager and terminal share a site directory. Play music, jot down notes and look for hidden surprises.",
   "各站补充使用条款与隐私说明": "Terms and privacy notices across the sites",
   "在留言、地图标记和邮箱申请前查看公开范围、资料用途及撤回方式。站点目录提供中英文说明，校园服务和 AI 示例另附使用须知。": "Review visibility, data use and removal options before posting, adding a marker or requesting an email address. The directory has bilingual terms. Campus services and AI examples have their own notices.",
   "留言会公开，删除凭证仅保存在本机。": "Posts are public. Your deletion key stays on this device.",
