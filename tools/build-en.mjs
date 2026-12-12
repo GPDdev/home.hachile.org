@@ -1,6 +1,8 @@
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const translations = {
+  "同济大学模拟器上线": "Tongji University Simulator is live",
+  "在 tjsim.hachile.org 从新生报到玩到毕业。八个学期里可以选课、抢课、参加竞赛、谈恋爱和申请保研。21 个随机校园事件和你的选择会影响结局。游戏支持八种语言，共有 12 种结局。": "Play eight semesters at tjsim.hachile.org, from enrollment to graduation. Pick classes, compete for seats, enter contests, date and apply for graduate admission. Your choices and 21 random campus events shape the story. Discover 12 endings in eight languages.",
   "同济学生服务新增八种语言入口": "Eight language options for Tongji student services",
   "通过语言菜单访问简体中文、繁体中文、英语、日语、韩语、德语、法语和意大利语版本。校园站提供独立的使用说明，保留原始资料的核对入口。": "Choose Simplified Chinese, Traditional Chinese, English, Japanese, Korean, German, French or Italian. Campus sites have their own notices and access to source material.",
   "同济饭团上线": "TJ Food is live",
