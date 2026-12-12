@@ -1,6 +1,8 @@
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const translations = {
+  "UniGun 应用中心聚焦校园服务": "UniGun now focuses on campus services",
+  "工作台默认展示活动日历、常用工具、同济野史和国豪书院。应用中心移除个人展示和兴趣站点，已移除的应用不再占用固定名额。": "The dashboard starts with the events calendar, tools, Tongji stories and Guohao College. Personal and hobby sites have been removed from the app directory and no longer take up pinned slots.",
   "Hachile Vote 支持八种界面语言": "Hachile Vote now supports eight languages",
   "在 vote.hachile.org 右上角切换简体中文、繁体中文、英语、日语、韩语、德语、法语或意大利语。分享链接保留所选语言，切换语言后仍可查看同一场投票。": "Switch between Simplified Chinese, Traditional Chinese, English, Japanese, Korean, German, French and Italian at vote.hachile.org. Shared links open in the selected language, and switching languages keeps you in the same poll.",
   "Hachile Bench 支持八种语言": "Hachile Bench is available in eight languages",
