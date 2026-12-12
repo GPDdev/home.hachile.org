@@ -1,6 +1,8 @@
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const translations = {
+  "Gunpowder Central 像素车站版上线": "Gunpowder Central opens its pixel station",
+  "在 2.hachile.org 切换上海的昼夜景色，沿着车站线路浏览个人主页。移动鼠标会留下星光，点击或轻触会绽开像素火花。原创配乐《末班车》循环播放，右上角可以暂停。": "Visit 2.hachile.org to see Shanghai by day or night and follow the stops through my homepage. Move the pointer to leave a trail of stars, or click or tap to scatter pixel sparks. Pause the original looping track Last Train with the control at the top right.",
   "同济野史增设四个栏目，刊出八篇专题": "Tongji Wild opens four sections with eight new essays",
   "校刊与广播、校务与学生参与、学运现场、赛道与车队四栏收录 32 则掌故。8 篇专题引用学生报刊、当事人回忆、1947 年《申报》和中外赛会资料，各段附讲述者、出处与置信度。": "The student press and radio, campus affairs, student movements, and student racing sections add 32 campus stories. Eight essays draw on student publications, firsthand accounts, the 1947 Shen Bao and race records from China and abroad. Each paragraph identifies its sources and evidence grade.",
   '同济 AI 大模型交流群官网上线': 'Tongji AI community website launches',
