@@ -1,6 +1,8 @@
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const translations = {
+  "同济饭团上线": "TJ Food is live",
+  "在 tjfood.hachile.org 按校区、食堂和预算筛选菜品，打分、记录实付价格，或从筛选结果里随机选一餐。页面支持八种语言。": "Filter dishes by campus, canteen and budget at tjfood.hachile.org. Rate a dish, log the price you paid or pick a random meal from the results. The site supports eight languages.",
   'Hachile 站群状态页改版': 'Hachile network status page redesigned',
   '在 status.hachile.org 按名称或域名查找站点，查看最近检查时间、最近 24 次检查结果，以及故障发生和恢复的时间。': 'Search for sites by name or domain at status.hachile.org. See the last check time, the last 24 checks, and when each incident began and ended.',
   "Hachi 接入聊天和校园服务站点": "Hachi joins Chat and the campus sites",
