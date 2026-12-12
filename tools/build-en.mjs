@@ -1,6 +1,8 @@
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const translations = {
+  "同济学生服务新增八种语言入口": "Eight language options for Tongji student services",
+  "通过语言菜单访问简体中文、繁体中文、英语、日语、韩语、德语、法语和意大利语版本。校园站提供独立的使用说明，保留原始资料的核对入口。": "Choose Simplified Chinese, Traditional Chinese, English, Japanese, Korean, German, French or Italian. Campus sites have their own notices and access to source material.",
   "同济饭团上线": "TJ Food is live",
   "在 tjfood.hachile.org 按校区、食堂和预算筛选菜品，打分、记录实付价格，或从筛选结果里随机选一餐。页面支持八种语言。": "Filter dishes by campus, canteen and budget at tjfood.hachile.org. Rate a dish, log the price you paid or pick a random meal from the results. The site supports eight languages.",
   'Hachile 站群状态页改版': 'Hachile network status page redesigned',
