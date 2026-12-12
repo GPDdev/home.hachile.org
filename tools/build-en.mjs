@@ -1,6 +1,8 @@
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const translations = {
+  "UniGun Portal 个人仪表盘上线": "UniGun Portal launches a personal dashboard",
+  "在 unigun.hachile.org 用通行密钥创建账号，管理常用应用和待办。分别授权同济活动日历与 Hachile Tools 后，可以在工作台查看、同步两站的收藏。": "Create an account with a passkey at unigun.hachile.org to manage shortcuts and tasks. Connect Tongji Events and Hachile Tools separately to view and sync their bookmarks on your dashboard.",
   "Hachi 站点助手上线": "Meet Hachi, the Hachile site guide",
   "点击右下角的小机器人，了解当前站点、查找文章或询问使用方法。Hachi 会随站点换装，在同一浏览器中记住最近 24 轮对话，最长 30 天，随时可以清空。": "Select the little robot at the bottom right to explore a site, look up articles or ask for help. Hachi changes outfits across sites and keeps the last 24 exchanges in this browser for up to 30 days. You can clear them at any time.",
   "Hachile OS 上线": "Hachile OS is live",
