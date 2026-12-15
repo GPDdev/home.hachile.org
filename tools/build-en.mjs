@@ -1,6 +1,8 @@
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const translations = {
+  "同济健身网上线": "Tongji Fitness launched",
+  "在 muscle.hachile.org 查询四个校区的场馆开放时间，查看体育课指南和健身技巧，或复制同济薄肌俱乐部 QQ 群号。网站支持八种语言，登录 UniGun 可同步收藏。": "Visit muscle.hachile.org to check facility hours across four campuses, browse PE guides and fitness tips, or copy the Tongji Lean Muscle Club QQ group ID. The site supports eight languages and syncs bookmarks through UniGun.",
   "济星公社官网上线": "J-Star Commune website launched",
   "在 jstar.hachile.org 复制济星公社 QQ 群号，或通过邀请链接加入 Telegram 群和 Discord 服务器。官网支持八种语言。": "Visit jstar.hachile.org to copy the QQ group ID or join the Telegram group and Discord server. The site is available in eight languages.",
   "UniGun 应用中心聚焦校园服务": "UniGun now focuses on campus services",
