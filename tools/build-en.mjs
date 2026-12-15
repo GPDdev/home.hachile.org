@@ -1,6 +1,8 @@
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const translations = {
+  "济星公社官网上线": "J-Star Commune website launched",
+  "在 jstar.hachile.org 复制济星公社 QQ 群号，或通过邀请链接加入 Telegram 群和 Discord 服务器。官网支持八种语言。": "Visit jstar.hachile.org to copy the QQ group ID or join the Telegram group and Discord server. The site is available in eight languages.",
   "UniGun 应用中心聚焦校园服务": "UniGun now focuses on campus services",
   "工作台默认展示活动日历、常用工具、同济野史和国豪书院。应用中心移除个人展示和兴趣站点，已移除的应用不再占用固定名额。": "The dashboard starts with the events calendar, tools, Tongji stories and Guohao College. Personal and hobby sites have been removed from the app directory and no longer take up pinned slots.",
   "Hachile Vote 支持八种界面语言": "Hachile Vote now supports eight languages",
