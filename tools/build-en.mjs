@@ -1,6 +1,21 @@
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const translations = {
+  "整理个人主页入口与社群图谱": "Personal homepages and community graph updated",
+  "两版个人主页精简了站点和社交账号入口，终端同步调整目录和搜索结果。社群图谱中的部分同好社群默认收起，点击即可展开。": "Both homepages now show fewer site links and social accounts. The terminal directory and search results follow the same selection. The community graph now collapses some interest groups by default. Click to expand them.",
+  "展开查看更新日志": "Expand changelog",
+  "在 1.hachile.org 了解 Gunpowder 的研究方向、开发项目和社群，也可以从作品介绍前往博客与其他个人站点。": "Explore Gunpowder’s research interests, software projects and communities at 1.hachile.org, and follow links to the blog and other personal sites.",
+  "新增同济薄肌俱乐部": "Tongji Lean Muscle Club added",
+  "在 groups.hachile.org 的校园与兴趣分类加入同济薄肌俱乐部 1128552670。": "Added Tongji Lean Muscle Club (1128552670) to Campus & Interests on groups.hachile.org.",
+  "调整校园与早期社群分类，新增两个小五代管群，区分 AI 交流、学术讨论与同济内部群。": "Reorganized campus and earlier groups, added two groups managed by Xiaowu and clarified the roles of AI, academic and Tongji groups.",
+  "社群介绍格式调整": "Community introduction updated",
+  "调整 groups.hachile.org 介绍末句的文字与段落样式。": "Revised the last sentence of the introduction on groups.hachile.org and matched its paragraph style to the preceding text.",
+  "社群目录新增清醒梦交流群": "Lucid dreaming group added",
+  "在 groups.hachile.org 收录清醒梦交流群。": "Listed the lucid dreaming group on groups.hachile.org.",
+  "在 groups.hachile.org 补充五个 QQ 交流群。": "Added five QQ groups to groups.hachile.org.",
+  "Home 卡片排版调整": "Home card layout updated",
+  "统一常用站点卡片字号与文字间距，并将五张身份卡在桌面端排成一行。": "Standardized site card typography and spacing and arranged all five identity cards in one row on desktop.",
+  "缩小并重新定位主页头像，移除头像渐变和角标，更新自我介绍与兴趣文字。": "Resized and repositioned the avatar, removed its gradient and corner label and updated the introduction and interests.",
   "同济维权网上线": "Tongji Student Rights is live",
   "在 maywind.hachile.org 按主题和进展查阅同济学生的权益诉求与校方回应。八种语言均可查看原文出处和校内反馈渠道，也可通过五月风电台 QQ 群投稿。": "Browse student concerns and Tongji University’s responses by topic and status at maywind.hachile.org. All eight language editions include sources, university contacts and instructions for sharing a story through the Maywind Radio QQ group.",
   "同济健身网上线": "Tongji Fitness launched",
