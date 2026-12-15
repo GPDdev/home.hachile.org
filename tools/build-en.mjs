@@ -1,6 +1,10 @@
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const translations = {
+  "同步主页与终端的展示范围": "Profile and terminal listings aligned",
+  "个人主页的更新日志和终端搜索同步调整了站点展示范围。站点目录保留完整更新记录。": "The homepage changelog and terminal search now follow the same site selection. The site directory keeps the full release history.",
+  "站点与社群目录调整": "Site and community directories updated",
+  "部分兴趣站点和社群默认折叠，仍计入目录总数。": "Selected interest sites and groups are collapsed by default and remain included in directory totals.",
   "Cloudsdale 云中城上线": "Cloudsdale launched",
   "天蓝晨风和朋友们的主页 cloudsdale.hachile.org 支持八种语言。7 个站点和 30 个 QQ 群迁入云中城，原目录折叠显示，仍计入总数。": "Skyblue Mornbreeze and friends now have a home at cloudsdale.hachile.org in eight languages. Seven sites and 30 QQ groups are listed there. Their original directories show them as folded and still include them in the totals.",
   "整理个人主页入口与社群图谱": "Personal homepages and community graph updated",
