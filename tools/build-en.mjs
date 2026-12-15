@@ -1,6 +1,8 @@
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const translations = {
+  "Cloudsdale 云中城上线": "Cloudsdale launched",
+  "天蓝晨风和朋友们的主页 cloudsdale.hachile.org 支持八种语言。7 个站点和 30 个 QQ 群迁入云中城，原目录折叠显示，仍计入总数。": "Skyblue Mornbreeze and friends now have a home at cloudsdale.hachile.org in eight languages. Seven sites and 30 QQ groups are listed there. Their original directories show them as folded and still include them in the totals.",
   "整理个人主页入口与社群图谱": "Personal homepages and community graph updated",
   "两版个人主页精简了站点和社交账号入口，终端同步调整目录和搜索结果。社群图谱中的部分同好社群默认收起，点击即可展开。": "Both homepages now show fewer site links and social accounts. The terminal directory and search results follow the same selection. The community graph now collapses some interest groups by default. Click to expand them.",
   "展开查看更新日志": "Expand changelog",
