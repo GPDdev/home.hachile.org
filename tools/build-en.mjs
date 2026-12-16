@@ -1,6 +1,8 @@
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const translations = {
+  "社群图谱只显示隐藏数量": "Hidden groups now appear as a count",
+  "图谱和列表在原位置标明已隐藏的 30 个社群，不提供展开入口。搜索、随机探索和加入图谱时只显示其余 81 个社群。": "The graph and list show a fixed count in place of 30 hidden groups. Only the 81 visible groups appear in search, random exploration and the participation form.",
   "目录隐藏条目仅显示数量": "Directories show counts for hidden entries",
   "站点和群聊目录在原位置标明隐藏数量，不提供展开或跳转入口。隐藏项仍计入总数，搜索只匹配公开条目。": "A plain count replaces hidden sites and groups in their original positions. Totals include them, and search only matches public entries.",
   "同步主页与终端的展示范围": "Profile and terminal listings aligned",
