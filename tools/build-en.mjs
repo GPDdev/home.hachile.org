@@ -1,6 +1,8 @@
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const translations = {
+  "目录隐藏条目仅显示数量": "Directories show counts for hidden entries",
+  "站点和群聊目录在原位置标明隐藏数量，不提供展开或跳转入口。隐藏项仍计入总数，搜索只匹配公开条目。": "A plain count replaces hidden sites and groups in their original positions. Totals include them, and search only matches public entries.",
   "同步主页与终端的展示范围": "Profile and terminal listings aligned",
   "个人主页的更新日志和终端搜索同步调整了站点展示范围。站点目录保留完整更新记录。": "The homepage changelog and terminal search now follow the same site selection. The site directory keeps the full release history.",
   "站点与社群目录调整": "Site and community directories updated",
