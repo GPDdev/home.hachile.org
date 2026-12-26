@@ -1,6 +1,10 @@
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const translations = {
+  "同济野史新增 1000 则校园掌故": "1,000 new campus stories in Tongji Wild",
+  "台风天搬到嘉定的学生领到了什么？校猫受伤后谁送医？从 1002 份公开资料里找答案。八个栏目的新条目逐段标注出处，可在本辑按关键词和置信度筛选。": "What did students receive when they moved to Jiading in a typhoon? Who took injured campus cats to the vet? Explore eight sections drawn from 1,002 public sources. Each paragraph links to its sources. Filter this issue by keyword and confidence level.",
+  "公开资料与联系入口更新": "Public profiles and contact links",
+  "精简中英文简历和旧文里的个人资料，调整一篇校园随笔的标题，停用失效的联系入口。终端索引同步更新。": "The bilingual résumé and an archived post now include fewer personal details. A campus essay has a more precise title. Outdated contact links have been removed and the terminal index has been refreshed.",
   "一根铁丝捞回的饭卡和钥匙": "A lost card, a key and a piece of wire",
   "博客新增一篇校园随笔，记下四位后勤工作人员帮忙打捞饭卡和钥匙的经过。另按原始文档的创建时间校正了 11 篇旧稿的归档日期。": "A new campus story recalls how four staff members helped retrieve a meal card and a bicycle key. The blog also restores the dates of 11 earlier posts using the creation times of the original documents.",
   "博客补录 24 篇旧稿": "24 earlier pieces added to Hachile Blog",
