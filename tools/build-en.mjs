@@ -1,6 +1,8 @@
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const translations = {
+  "博客新增 21 篇文章": "21 new posts on Hachile Blog",
+  "在 blog.hachile.org 读校园论坛的变迁、毕业音乐会随笔和清醒梦论文，也可以查看 Transformer、鸢尾花分类等实验记录。文章按原稿创建日期归档。": "Read about campus forums, a graduation concert and lucid dreams at blog.hachile.org, or explore experiments with Transformers and iris classification. Each post is dated to the creation of its original document.",
   "工具导航换上星光光标": "A starlit cursor for Hachile Tools",
   "在 tools.hachile.org 移动鼠标，箭头会拖出一小段星光，卡片边缘随指针亮起。点击页面会散开彩色星星，点击收藏星标时则是金色。": "Move the mouse on tools.hachile.org to leave a short trail of stardust and light up the edges of tool cards. Click for a burst of color, or click a favorite star for a shower of gold.",
   "社群首页支持按用途找群": "Find QQ groups by purpose on the community homepage",
