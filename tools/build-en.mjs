@@ -1,6 +1,8 @@
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const translations = {
+  "工具导航换上星光光标": "A starlit cursor for Hachile Tools",
+  "在 tools.hachile.org 移动鼠标，箭头会拖出一小段星光，卡片边缘随指针亮起。点击页面会散开彩色星星，点击收藏星标时则是金色。": "Move the mouse on tools.hachile.org to leave a short trail of stardust and light up the edges of tool cards. Click for a burst of color, or click a favorite star for a shower of gold.",
   "社群首页支持按用途找群": "Find QQ groups by purpose on the community homepage",
   "在 groups.hachile.org 首页搜索群名、用途或群号，也可以组合关键词并按分类筛选。重点社群展览列出同济 AI 各群的用途，点击群号即可复制。": "Search groups.hachile.org by group name, purpose or QQ number. Combine keywords and filter by category. The showcase explains what each Tongji AI group is for. Select a group number to copy it.",
   "小马国地图支持八种语言": "The Equestria map now speaks eight languages",
