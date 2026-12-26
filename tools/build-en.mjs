@@ -1,6 +1,8 @@
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const translations = {
+  "一根铁丝捞回的饭卡和钥匙": "A lost card, a key and a piece of wire",
+  "博客新增一篇校园随笔，记下四位后勤工作人员帮忙打捞饭卡和钥匙的经过。另按原始文档的创建时间校正了 11 篇旧稿的归档日期。": "A new campus story recalls how four staff members helped retrieve a meal card and a bicycle key. The blog also restores the dates of 11 earlier posts using the creation times of the original documents.",
   "博客补录 24 篇旧稿": "24 earlier pieces added to Hachile Blog",
   "在 blog.hachile.org 翻看大一的数学分析小结、牛津告别信和港铁闸机调研，也能读到锂枝晶模拟、桥梁挠度测量与人形机器人步行实验。": "Read first-year calculus reflections, a farewell letter from Oxford and a study of Hong Kong MTR gates at blog.hachile.org. The archive also includes lithium dendrite simulations, bridge deflection measurements and humanoid walking tests.",
   "博客新增 21 篇文章": "21 new posts on Hachile Blog",
