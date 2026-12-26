@@ -1,6 +1,8 @@
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const translations = {
+  "博客补录 24 篇旧稿": "24 earlier pieces added to Hachile Blog",
+  "在 blog.hachile.org 翻看大一的数学分析小结、牛津告别信和港铁闸机调研，也能读到锂枝晶模拟、桥梁挠度测量与人形机器人步行实验。": "Read first-year calculus reflections, a farewell letter from Oxford and a study of Hong Kong MTR gates at blog.hachile.org. The archive also includes lithium dendrite simulations, bridge deflection measurements and humanoid walking tests.",
   "博客新增 21 篇文章": "21 new posts on Hachile Blog",
   "在 blog.hachile.org 读校园论坛的变迁、毕业音乐会随笔和清醒梦论文，也可以查看 Transformer、鸢尾花分类等实验记录。文章按原稿创建日期归档。": "Read about campus forums, a graduation concert and lucid dreams at blog.hachile.org, or explore experiments with Transformers and iris classification. Each post is dated to the creation of its original document.",
   "工具导航换上星光光标": "A starlit cursor for Hachile Tools",
