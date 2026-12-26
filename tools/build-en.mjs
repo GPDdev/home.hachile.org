@@ -1,6 +1,8 @@
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const translations = {
+  "社群首页支持按用途找群": "Find QQ groups by purpose on the community homepage",
+  "在 groups.hachile.org 首页搜索群名、用途或群号，也可以组合关键词并按分类筛选。重点社群展览列出同济 AI 各群的用途，点击群号即可复制。": "Search groups.hachile.org by group name, purpose or QQ number. Combine keywords and filter by category. The showcase explains what each Tongji AI group is for. Select a group number to copy it.",
   "小马国地图支持八种语言": "The Equestria map now speaks eight languages",
   "在 sky.hachile.org 点击地名或城镇插画即可打开对应入口。地图补齐了 56 处地名，云朵、飞艇和彩虹瀑布有了新动效，列车转弯时保持车厢原形。左下角可播放、暂停和切换五首歌。": "Select a place name or a town on sky.hachile.org to open its destination. The map now labels 56 locations, animates the clouds, airship and Rainbow Falls, and keeps each carriage rigid on bends. Play, pause or skip through five songs in the lower left.",
   "社群图谱只显示隐藏数量": "Hidden groups now appear as a count",
