@@ -540,6 +540,8 @@ const en = { ...translations, ...englishLabels, ...englishUI,
   '点击复制': 'click to copy',
   "小马国地图换上独角光标": "A unicorn horn cursor for Equestria",
   "在 sky.hachile.org 用天蓝色独角指向城镇，地标旁会闪出星光。标题和弹窗移除了徽标，海鸟飞过天角海，林间也有了萤火。": "Point the sky-blue horn at a town on sky.hachile.org to see stars twinkle beside it. The title and dialogs no longer show the crest. Gulls glide over the Celestial Sea and fireflies light up the woods.",
+  '云中城小屋换上新布置': 'A new look for the Cloudsdale cottage',
+  '在 cloud.hachile.org 拖动视角，看看窗边的书桌和右侧的镜柜。点击左墙，镜头会推近画作，选中任意一幅就能看大图。右上角可以切换日景和夜景。': 'Drag to look around the desk by the window and the dresser on the right at cloud.hachile.org. Select the left wall to move closer, then pick a picture to see it full size. Switch between day and night in the upper right.',
   '主页新增八种语言和点击特效': 'Eight languages and a new click effect',
   'Home 和 Hachile 门户现可切换八种语言。点击页面会出现短暂的像素火花，开启减少动态效果后自动关闭。新版门户保留简历、个人主页、Sky 和个人介绍入口。': 'Switch between eight languages on Home and the Hachile portal. A click sends out a few pixel sparks unless you prefer reduced motion. The redesigned portal keeps the links to my CV, homepage, Sky and personal profile.'
 };
