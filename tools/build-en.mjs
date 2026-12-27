@@ -533,6 +533,8 @@ const source = load('index.html').replaceAll('\r\n', '\n')
   .replace(/<link rel="alternate" [^\n]+\n  /g, '');
 const escape = text => text.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
 const en = { ...translations, ...englishLabels, ...englishUI,
+  "同济野史新增人物索引和时间线": "A people index and timeline for Tongji Wild",
+  "在 tjwild.hachile.org 从四篇精选读起，或按人物、年代和主题找文章。检索时可组合栏目、年代、文体和置信度。长文加了提要、随页目录和字号按钮。": "Start with four picks on tjwild.hachile.org or explore by person, decade and theme. Combine filters for section, decade, format and confidence. Features now include a summary, a contents panel that stays in view and text size controls.",
   'Gunpowder 的个人主页：作品、文章、常用站点、社群、联系方式与讨论区。': 'Gunpowder Central brings together my projects, writing, communities and contact details.',
   '更新日志': 'Changelog',
   '搜索本站': 'Search',
