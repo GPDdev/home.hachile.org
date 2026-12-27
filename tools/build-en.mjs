@@ -1,6 +1,8 @@
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const translations = {
+  "《最后一班嘉松线》上线 Dev": "Last Bus on the Jiasong Line is now on Dev",
+  "23:47，末班车停在嘉松大学门口，车外的公用电话响了。在 dev.hachile.org 进入这款第一人称校园恐怖游戏，沿着线索找回车票，探索三种结局。也可以从 GitHub 下载离线版。": "At 23:47 the last bus stops outside Jiasong University. A payphone starts ringing. Follow the clues to recover a missing ticket and discover three endings in this first-person horror game in Chinese. Play on dev.hachile.org or download the offline edition from GitHub.",
   "同济野史新增 1000 则校园掌故": "1,000 new campus stories in Tongji Wild",
   "台风天搬到嘉定的学生领到了什么？校猫受伤后谁送医？从 1002 份公开资料里找答案。八个栏目的新条目逐段标注出处，可在本辑按关键词和置信度筛选。": "What did students receive when they moved to Jiading in a typhoon? Who took injured campus cats to the vet? Explore eight sections drawn from 1,002 public sources. Each paragraph links to its sources. Filter this issue by keyword and confidence level.",
   "公开资料与联系入口更新": "Public profiles and contact links",
