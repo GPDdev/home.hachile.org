@@ -1,6 +1,8 @@
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const translations = {
+  "开发项目页收录帧序 Studio": "Zhenxu Studio joins the project gallery",
+  "在 dev.hachile.org 查看帧序的实机界面和源码。输入选题或导入讲稿，逐镜修改旁白、试听中文配音，再在 Windows 本机导出带字幕的横屏或竖屏视频。": "Visit dev.hachile.org for a screenshot and the source code. Start with a topic or a script, edit the narration scene by scene, preview Mandarin voices and export a captioned video in landscape or portrait on Windows.",
   "《站长：1998—2026》上线开发项目页": "BBS Sysop 1998–2026 is now playable on Dev",
   "1998 年，九号楼机房里只剩一台旧电脑。你会给毕业生保留账号吗？在 dev.hachile.org 经营一座校园论坛，翻看十年前的回帖，走向九种结局之一。游戏也可下载到本地离线游玩。": "It’s 1998, and one old computer is left in the lab. Will you keep accounts for graduates? Run a campus forum on dev.hachile.org, revisit decade-old threads and discover nine possible endings. The game is in Chinese and is also available as an offline download.",
   "开发项目页收录拾简工具箱": "Shijian Toolkit joins the project gallery",
