@@ -1,6 +1,8 @@
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const translations = {
+  "开发项目页收录拾简工具箱": "Shijian Toolkit joins the project gallery",
+  "在 dev.hachile.org 查看拾简工具箱的源码，或下载 Windows 版。十个本地工具可以比对名单、绘制实验图、核验备份，也能把单双周课表导入日历。每项都附有样例。": "Visit dev.hachile.org for the source code or the Windows download. Ten local tools let you compare rosters, plot lab data, verify backups, and export alternating class weeks to a calendar. Each tool includes sample files.",
   "《最后一班嘉松线》上线 Dev": "Last Bus on the Jiasong Line is now on Dev",
   "23:47，末班车停在嘉松大学门口，车外的公用电话响了。在 dev.hachile.org 进入这款第一人称校园恐怖游戏，沿着线索找回车票，探索三种结局。也可以从 GitHub 下载离线版。": "At 23:47 the last bus stops outside Jiasong University. A payphone starts ringing. Follow the clues to recover a missing ticket and discover three endings in this first-person horror game in Chinese. Play on dev.hachile.org or download the offline edition from GitHub.",
   "同济野史新增 1000 则校园掌故": "1,000 new campus stories in Tongji Wild",
