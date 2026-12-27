@@ -23,4 +23,216 @@
       }
     });
   });
+
+  // Home-only, progressive enhancement: content stays readable without animation.
+  if (!document.querySelector('.hero')) return;
+  const root = document.documentElement;
+  const english = root.lang === 'en';
+  const themeButton = document.querySelector('.theme-toggle');
+  function applyTheme(theme) {
+    const light = theme === 'light';
+    const label = light ? (english ? 'Dark mode' : '暗色模式') : (english ? 'Light mode' : '亮色模式');
+    root.dataset.theme = theme;
+    themeButton.querySelector('span').textContent = label;
+    themeButton.setAttribute('aria-label', label);
+    document.querySelector('meta[name="theme-color"]').content = light ? '#f7f9f9' : '#0b1016';
+  }
+  applyTheme(root.dataset.theme);
+  themeButton.addEventListener('click', () => {
+    applyTheme(root.dataset.theme === 'light' ? 'dark' : 'light');
+    try { localStorage.setItem('home-theme', root.dataset.theme); } catch { /* storage disabled */ }
+    document.dispatchEvent(new Event('home-theme-change'));
+  });
+
+  const language = document.querySelector('.language-link');
+  const navItems = [...document.querySelectorAll('.side-nav a')];
+  const sections = navItems.map(item => document.querySelector(item.hash));
+  function syncFragment() {
+    language.hash = location.hash;
+    if (location.hash === '#changelog') document.getElementById('changelog').open = true;
+  }
+  syncFragment();
+  window.addEventListener('hashchange', syncFragment);
+
+  let current;
+  function updateNav() {
+    let active = navItems[0];
+    for (let i = 1; i < sections.length; i++) {
+      if (sections[i].getBoundingClientRect().top > Math.min(innerHeight * .32, 245)) break;
+      if (navItems[i].getClientRects().length) active = navItems[i];
+    }
+    if (innerHeight + scrollY >= root.scrollHeight - 2) active = navItems.at(-1);
+    if (current === active) return;
+    navItems.forEach(item => item.removeAttribute('aria-current'));
+    active.setAttribute('aria-current', 'location');
+    current = active;
+  }
+  updateNav();
+  window.addEventListener('scroll', updateNav, { passive: true });
+  window.addEventListener('resize', updateNav);
+
+  // Collapse lists only after JS is ready. The full directory link always stays visible.
+  const toggles = new Map();
+  for (const toggle of document.querySelectorAll('.more')) {
+    const list = document.getElementById(toggle.getAttribute('aria-controls'));
+    const firstLabel = toggle.textContent;
+    const count = list.id === 'group-list' ? 7 : 8;
+    const extras = [...list.children].slice(count).filter(row => !row.classList.contains('featured'));
+    function expand(open) {
+      for (const item of extras) item.hidden = !open;
+      toggle.textContent = open ? (english ? 'Show fewer' : '收起') : firstLabel;
+      toggle.setAttribute('aria-expanded', String(open));
+    }
+    toggle.hidden = !extras.length;
+    expand(false);
+    toggle.addEventListener('click', () => {
+      const wasOpen = toggle.getAttribute('aria-expanded') === 'true';
+      expand(!wasOpen);
+      if (wasOpen) list.scrollIntoView({ block: 'start' });
+      else extras[0]?.focus({ preventScroll: true });
+    });
+    toggles.set(list, expand);
+  }
+
+  const dialog = document.querySelector('.search');
+  if (dialog.showModal) {
+    const trigger = document.querySelector('.search-trigger');
+    const input = dialog.querySelector('input');
+    const results = dialog.querySelector('.results');
+    const status = dialog.querySelector('p');
+    const entries = [];
+    // Index only the public items displayed on this page, never discussion text or drafts.
+    const selector = 'section[id], .works a, .stories a, .site-grid a, .resource-list a, .group-card, .contact-card, .social-grid > *, .identity-item, .terminal, .changelog';
+    for (const target of document.querySelectorAll(selector)) {
+      const heading = target.closest('section')?.querySelector('h2')?.textContent;
+      const section = target.matches('section');
+      const title = section ? heading : target.querySelector('h3, strong, .identity-item span')?.textContent;
+      let label = target.id === 'changelog' ? 'Changelog' : title || target.textContent.trim();
+      if (target.matches('.contact-card')) label = target.querySelector('span').textContent + '  ' + label;
+      const value = target.dataset.copy || '';
+      const category = section ? (english ? 'Section' : '栏目') : heading || 'Home';
+      const text = [label, category, value, target.hostname];
+      if (!section && target.id !== 'changelog') text.push(target.textContent);
+      entries.push({ target, label, category, text: text.join(' ').toLowerCase() });
+    }
+    function renderResults() {
+      results.replaceChildren();
+      const q = input.value.trim().toLowerCase();
+      const terms = q.split(/\s+/);
+      const found = entries.filter(entry => q
+        ? terms.every(part => entry.text.includes(part))
+        : entry.target.matches('section'));
+      if (q) found.sort((a, b) => Number(b.label.toLowerCase().includes(q)) - Number(a.label.toLowerCase().includes(q)));
+      for (const { target, label, category } of found) {
+        const item = document.createElement('button');
+        const kind = document.createElement('small');
+        item.type = 'button';
+        kind.textContent = category;
+        item.append(label, kind);
+        item.addEventListener('click', () => {
+          dialog.close();
+          if (target.hidden) toggles.get(target.parentElement)?.(true);
+          if (target.id === 'changelog') target.open = true;
+          const anchor = target.id || target.closest('section')?.id || 'top';
+          if (anchor && location.hash !== '#' + anchor) {
+            history.replaceState(null, '', '#' + anchor);
+            syncFragment();
+          }
+          if (target.tabIndex < 0) target.tabIndex = -1;
+          target.focus({ preventScroll: true });
+          target.scrollIntoView({ block: target.matches('section, details') ? 'start' : 'center' });
+        });
+        results.append(item);
+      }
+      results.scrollTop = 0;
+      status.textContent = found.length
+        ? (english ? 'Enter to locate an item on the page' : '按 Enter 定位到页面中的对应位置')
+        : (english ? 'No results. Try another keyword.' : '没有找到，换个关键词试试。');
+    }
+    function openSearch() {
+      input.value = '';
+      renderResults();
+      dialog.showModal();
+      input.focus();
+    }
+    trigger.hidden = false;
+    trigger.addEventListener('click', openSearch);
+    input.addEventListener('input', renderResults);
+    dialog.querySelector('.search-bar button').addEventListener('click', () => dialog.close());
+    dialog.addEventListener('click', event => {
+      if (event.target === dialog) dialog.close();
+    });
+    dialog.addEventListener('keydown', event => {
+      if (event.isComposing) return;
+      if (event.key === 'Escape') {
+        event.preventDefault();
+        dialog.close();
+        return;
+      }
+      if (event.key === 'Enter' && event.target === input) {
+        event.preventDefault();
+        results.firstElementChild?.click();
+      }
+      if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
+        event.preventDefault();
+        const row = event.target.closest('.results button');
+        const next = event.key === 'ArrowDown'
+          ? (row?.nextElementSibling || results.firstElementChild)
+          : (row?.previousElementSibling || input);
+        next?.focus();
+      }
+    });
+    document.addEventListener('keydown', event => {
+      if ((event.ctrlKey || event.metaKey) && event.key.toLowerCase() === 'k') {
+        event.preventDefault();
+        if (dialog.open) dialog.close();
+        else openSearch();
+      }
+    });
+  }
+
+  const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)');
+  if (reducedMotion.matches || !('IntersectionObserver' in window) || !Element.prototype.animate) return;
+
+  const running = new Set();
+  const observer = new IntersectionObserver((entries) => {
+    const batches = new Map();
+    entries.forEach(({ target, isIntersecting }) => {
+      if (!isIntersecting) return;
+      observer.unobserve(target);
+      // Stagger only cards entering together; later rows never wait for earlier rows.
+      const parent = target.parentElement;
+      const order = batches.get(parent) || 0;
+      batches.set(parent, order + 1);
+      const animation = target.animate([
+        { opacity: 0, translate: '0 18px' },
+        { opacity: 1, translate: '0 0' }
+      ], {
+        duration: 520,
+        delay: Math.min(order * 55, 165),
+        easing: 'cubic-bezier(.22, 1, .36, 1)',
+        fill: 'backwards'
+      });
+      running.add(animation);
+      animation.finished.then(() => running.delete(animation), () => running.delete(animation));
+    });
+  }, { threshold: 0, rootMargin: '0px 0px -24px 0px' });
+
+  document.querySelectorAll(
+    '.head, .intro-panel, .stories a, .subsection > h3, ' +
+    '.site-grid > a, .resource-list > a, .group-grid > *, .contact-grid > *, ' +
+    '.social-grid > *, .identity-list > *, .discussion > .lead, ' +
+    '.discussion-grid, .changelog'
+  ).forEach((element) => observer.observe(element));
+
+  // Keyboard and in-page navigation should never wait for a reveal.
+  const finishReveals = () => running.forEach((animation) => animation.finish());
+  document.addEventListener('focusin', finishReveals);
+  window.addEventListener('hashchange', finishReveals);
+  reducedMotion.addEventListener('change', ({ matches }) => {
+    if (!matches) return;
+    observer.disconnect();
+    running.forEach((animation) => animation.cancel());
+    running.clear();
+  });
 })();

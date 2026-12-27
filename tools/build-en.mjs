@@ -1,6 +1,27 @@
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const translations = {
+  '跳到正文': 'Skip to content', '首页': 'Home', '作品': 'Work', '社群': 'Groups', '联系': 'Contact', '留言': 'Discuss',
+  '搜索本站': 'Search',
+  '我在同济学机器人，关注具身智能和世界模型。': 'I study robotics at Tongji, with a focus on embodied AI and world models.',
+  '课余写代码、做游戏，也运营着 100 多个社群。': 'I also write code, make games and run over 100 communities.',
+  '研究经历': 'Experience',
+  '精选作品': 'Selected work', '更多项目': 'More projects',
+  '网页游戏 / 在线试玩': 'Browser game / Play in Chinese',
+  '最后一班嘉松线': 'Last Bus on the Jiasong Line',
+  '23:47，你在空无一人的末班车上醒来。雨还在下，电话响了。': 'At 23:47 you wake up alone on the last bus. It’s still raining. A phone rings.',
+  '实验笔记 / 计算机视觉': 'Lab notes / Computer vision',
+  '用 AprilTag 看一座轻量化斜拉桥的挠度': 'Measuring bridge deflection with an AprilTag',
+  '车过桥时，桥面往下弯了多少？我们搭了一座 1.6 米长的桥，用视频量了量。': 'How far does a bridge bend as a vehicle crosses it? We built a 1.6-metre model and measured it on video.',
+  '文章选读': 'Selected writing', '全部文章': 'All posts',
+  '人因工程': 'Ergonomics', '校园随笔': 'Campus life',
+  '排到港铁闸机前，乘客知道能用哪种支付方式吗？': 'At the MTR gates, do passengers know how they can pay?',
+  '人形机器人怎样在仿真中稳住身体？': 'How does a humanoid robot keep its balance in simulation?',
+  '开始使用 Gunpowder': 'I started going by Gunpowder',
+  '中学': 'School days', '信息学竞赛': 'Competitive programming', '现在': 'Now',
+  '展开全部 23 个群聊': 'Show all 23 groups', '展开全部社交媒体': 'Show all social profiles',
+  "Gunpowder Central 2.0 上线": "Gunpowder Central 2.0 is live",
+  "在 home.hachile.org 看上海像素街景随明暗模式切换，试玩《最后一班嘉松线》，读一篇斜拉桥实验笔记。按 Ctrl + K 搜索站点和社群，也可以问右下角的 Hachi。中英文桌面版和手机版同步更新。": "Switch between day and night in the pixel skyline of Shanghai at home.hachile.org. Play The Last Bus on the Jiasong Line or read about our model bridge experiment. Press Ctrl + K to find sites and communities, or ask Hachi in the bottom right. Available in Chinese and English on desktop and mobile.",
   "开发项目页收录帧序 Studio": "Zhenxu Studio joins the project gallery",
   "在 dev.hachile.org 查看帧序的实机界面和源码。输入选题或导入讲稿，逐镜修改旁白、试听中文配音，再在 Windows 本机导出带字幕的横屏或竖屏视频。": "Visit dev.hachile.org for a screenshot and the source code. Start with a topic or a script, edit the narration scene by scene, preview Mandarin voices and export a captioned video in landscape or portrait on Windows.",
   "《站长：1998—2026》上线开发项目页": "BBS Sysop 1998–2026 is now playable on Dev",
@@ -229,8 +250,8 @@ const translations = {
   '开发项目入口接入 Forkfolio': 'Development project links added for Forkfolio',
   '将 Home 首页的 Dev 快捷入口指向 gpddev.forkfolio.dev，并在个人站点中新增 Forkfolio 卡片，同步中英文和手机版。': 'Pointed Home’s Dev shortcut to gpddev.forkfolio.dev and added a Forkfolio card under Personal sites on Chinese, English, and mobile pages.',
   '目录': 'Menu', '导航 / CONTENTS': 'NAVIGATION / CONTENTS',
-  '自我介绍': 'About me', '关于我': 'Who I am', '兴趣与方向': 'Interests and goals',
-  '我的常用网站': 'My websites', '常用站点': 'Frequent sites', '个人站点': 'Personal sites', '社群与工具': 'Communities and tools',
+  '自我介绍': 'About me', '关于我': 'About me', '兴趣与方向': 'Interests',
+  '我的常用网站': 'My websites', '常用站点': 'Sites', '个人站点': 'Personal sites', '社群与工具': 'Communities and tools',
   '我的社群': 'My communities', '校园与兴趣': 'Campus and interests',
   '小五代管': 'Managed by Xiao Wu', '中学时期': 'School years', '我的联系方式': 'Contact me',
   '联系方式': 'Contact', '直接联系': 'Direct contact', '社交媒体': 'Social media', '其他身份': 'Other identities',
@@ -259,7 +280,7 @@ const translations = {
   '同济未来技术学院交流群': 'Tongji School of Future Technology Community', '同济安徽同学群': 'Tongji Anhui Students',
   'Minecraft 好望角服务器交流群': 'Minecraft Cape of Good Hope Server Community',
   '点击查看所有社群': 'View all communities', '点击复制微信号': 'Click to copy WeChat ID',
-  '同济大学国豪书院 25 级学生群': 'Tongji Guohao College Class of 2025', '暂不开放加入': 'Not accepting new members',
+  '同济大学国豪书院 25 级学生群': 'Tongji Guohao College 2025 Cohort', '暂不开放加入': 'Not accepting new members',
   '同济国豪联谊会': 'Tongji Guohao Social Club', '同济 AI 与大模型交流群': 'Tongji AI and LLM Community',
   '香港理工大学研学交换互助群': 'PolyU Study Exchange Support', '数学建模竞赛交流与组队群': 'Math Modeling Competition Team-up',
   '同济国豪竞赛信息交流与组队群': 'Tongji Guohao Competition Team-up', '铜陵同济校友会': 'Tongling–Tongji Alumni',
@@ -488,17 +509,30 @@ const translations = {
   '正在加载讨论…': 'Loading discussions…', '返回顶部': 'Back to top'
 };
 
-let html = readFileSync(new URL('../index.html', import.meta.url), 'utf8');
-html = html.replace('<html lang="zh-CN">', '<html lang="en">')
-  .replace('content="Gunpowder 的个人主页：介绍、常用站点、社群、联系方式与讨论区。"', 'content="Gunpowder Central: personal sites, communities, contact information, and discussions."')
+const source = readFileSync(new URL('../index.html', import.meta.url), 'utf8');
+const englishLabels = {
+  '主导航': 'Main navigation',
+  '搜索本站': 'Search this site',
+  '搜作品、文章、网站、群名或账号': 'Search projects, posts, sites, groups or accounts',
+  '关闭搜索': 'Close search',
+  '切换亮色或暗色模式': 'Toggle light or dark mode',
+  '雨夜中的嘉松线末班车': 'The last bus on the Jiasong Line on a rainy night',
+  '用桐木条和蜡线搭出的双塔斜拉桥模型': 'Our model cable-stayed bridge made of paulownia wood and waxed thread',
+  '怎么称呼你？': 'What should we call you?',
+  '想聊些什么？': 'What is on your mind?',
+  '写下你的想法…': 'Share your thoughts…'
+};
+let html = source.replace('<html lang="zh-CN">', '<html lang="en">')
+  .replace(/<meta name="description" content="[^"]+">/, '<meta name="description" content="Gunpowder Central brings together my projects, writing, communities and contact details.">')
   .replace('https://site.hachile.org/terms/#discussion', 'https://site.hachile.org/terms/en/#discussion')
-  .replace('href="./assets/', 'href="../assets/')
-  .replaceAll('src="./assets/', 'src="../assets/')
+  .replaceAll('href="https://dev.hachile.org/"', 'href="https://dev.hachile.org/en/"')
+  .replace('href="https://hachile.org/"', 'href="https://hachile.org/en/"')
+  .replaceAll('="./assets/', '="../assets/')
   .replace('href="/en/" lang="en">English', 'href="/" lang="zh-CN">中文')
-  .replace('aria-label="切换亮色或暗色模式"', 'aria-label="Toggle light or dark mode"')
-  .replace('placeholder="怎么称呼你？"', 'placeholder="What should we call you?"')
-  .replace('placeholder="想聊些什么？"', 'placeholder="What is on your mind?"')
-  .replace('placeholder="写下你的想法…"', 'placeholder="Share your thoughts…"');
+  .replace(/(aria-label|alt|placeholder)="([^"]+)"/g, (full, attr, label) => {
+    if (/[^\x00-\x7f]/.test(label) && !englishLabels[label]) throw new Error('Missing label: ' + label);
+    return englishLabels[label] ? `${attr}="${englishLabels[label]}"` : full;
+  });
 html = html.replace(/>([^<>]+)</g, (full, inner) => {
   const text = inner.trim();
   const translated = translations[text] ?? text.replace(/点击复制$/, 'click to copy');
@@ -509,22 +543,14 @@ if (left.length) throw new Error(`Untranslated visible text: ${[...new Set(left)
 mkdirSync(new URL('../en/', import.meta.url), { recursive: true });
 writeFileSync(new URL('../en/index.html', import.meta.url), html);
 
+// Keep identical markup at both widths. The /m/ routes also show the phone layout on large screens.
 function mobilePage(page, english) {
-  const menuStart = page.indexOf('  <button class="menu-button"');
-  const shellStart = page.indexOf('  <div class="site-shell"', menuStart);
-  if (menuStart < 0 || shellStart < 0) throw new Error('Mobile layout: sidebar markers not found');
-  page = page.slice(0, menuStart) + page.slice(shellStart);
-  const scriptStart = page.indexOf("    const menu = document.getElementById('menu-button');");
-  const themeStart = page.indexOf('    const themeButton =', scriptStart);
-  if (scriptStart < 0 || themeStart < 0) throw new Error('Mobile layout: menu script markers not found');
-  page = page.slice(0, scriptStart) + page.slice(themeStart);
-  return page.replace('<body>', '<body class="mobile-page">')
-    .replace('<header class="topbar"><div class="topbar-actions">', '<header class="topbar"><a class="brand" href="#top"><img class="brand-icon" src="/icon.png" alt=""><span><strong>Gunpowder Central</strong><small>home.hachile.org</small></span></a><div class="topbar-actions">')
+  return page.replace('<body id="top">', '<body id="top" class="mobile-page">')
     .replaceAll('="./assets/', '="/assets/')
     .replaceAll('="../assets/', '="/assets/')
     .replace(english ? 'href="/" lang="zh-CN">中文' : 'href="/en/" lang="en">English', english ? 'href="/m/" lang="zh-CN">中文' : 'href="/m/en/" lang="en">English');
 }
 
 mkdirSync(new URL('../m/en/', import.meta.url), { recursive: true });
-writeFileSync(new URL('../m/index.html', import.meta.url), mobilePage(readFileSync(new URL('../index.html', import.meta.url), 'utf8'), false));
+writeFileSync(new URL('../m/index.html', import.meta.url), mobilePage(source, false));
 writeFileSync(new URL('../m/en/index.html', import.meta.url), mobilePage(html, true));

@@ -3,71 +3,126 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0b0d12">
-  <meta name="description" content="Gunpowder Central: personal sites, communities, contact information, and discussions.">
+  <meta name="theme-color" content="#0b1016">
+  <meta name="description" content="Gunpowder Central brings together my projects, writing, communities and contact details.">
   <title>Gunpowder Central</title>
-  <link rel="icon" type="image/png" href="/icon.png">
-  <link rel="stylesheet" href="../assets/home.css">
-  <script>document.documentElement.dataset.theme = localStorage.getItem('home-theme') || 'dark';</script>
+  <link rel="icon" type="image/png" href="/火药.png">
+  <link rel="stylesheet" href="../assets/home.css?v=2.0">
+  <script>
+    try {
+      document.documentElement.dataset.theme = localStorage.getItem('home-theme') === 'light' ? 'light' : 'dark';
+    } catch { document.documentElement.dataset.theme = 'dark'; }
+  </script>
 </head>
-<body>
-  <button class="menu-button" id="menu-button" type="button" aria-controls="sidebar" aria-expanded="false">☰ <span>Menu</span></button>
-  <div class="sidebar-scrim" id="sidebar-scrim" hidden></div>
-  <aside class="sidebar" id="sidebar" aria-label="站点目录">
-    <div class="sidebar-inner">
-      <a class="brand" href="#top"><img class="brand-icon" src="/icon.png" alt=""><span><strong>Gunpowder Central</strong><small>home.hachile.org</small></span></a>
-      <p class="sidebar-label">NAVIGATION / CONTENTS</p>
-      <nav class="side-nav" aria-label="主导航">
-        <details open><summary><span>01</span>About me</summary><div><a href="#about">Who I am</a><a href="#interests">Interests and goals</a></div></details>
-        <details open><summary><span>02</span>Frequent sites</summary><div><a href="#my-sites">Personal sites</a><a href="#my-projects">Communities and tools</a></div></details>
-        <a class="nav-root" href="#groups-school"><span>03</span>My communities</a>
-        <details><summary><span>04</span>Contact</summary><div><a href="#contact">Direct contact</a><a href="#social">Social media</a></div></details>
-        <a class="nav-root" href="#identities"><span>05</span>Other identities</a>
-        <a class="nav-root" href="#discussion"><span>06</span>Discussion</a>
-      </nav>
-      <div class="sidebar-bottom"><span class="status-light"></span> Version 1.43.15 <a href="https://hachile.org/">visit hachile.org</a></div>
+<body id="top">
+  <a class="skip" href="#main">Skip to content</a>
+  <aside class="sidebar">
+    <a class="brand" href="#top"><img src="/火药.png" width="46" height="46" alt=""><span><b>Gunpowder Central</b><small>home.hachile.org</small></span></a>
+    <nav class="side-nav" aria-label="Main navigation">
+      <a href="#top" aria-current="location"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10 12 3l9 7v10H15v-7H9v7H3Z"/></svg>Home</a>
+      <a href="#featured"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 22 7v10l-10 5-10-5V7z M2 7l10 5 10-5M12 12v10M7 4.5 17 9.5"/></svg>Work</a>
+      <a href="#about"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21a9 7 0 0 1 18 0 M12 3a4 4 0 1 0 .01 0"/></svg>About me</a>
+      <a href="#groups-school"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 20a7 6 0 0 1 14 0M9 4a3.5 3.5 0 1 0 .001 0M16 4a3.5 3.5 0 0 1 0 7M17 14q5 1.5 5 6"/></svg>Groups</a>
+      <a href="#contact"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3z M3 6l9 7 9-7"/></svg>Contact</a>
+      <a href="#discussion"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 16a3 3 0 0 1-3 3h-7l-6 3V6a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3zM8 9h8m-8 4h5"/></svg>Discuss</a>
+    </nav>
+    <div class="util">
+      <a href="https://github.com/GPDdev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 22v-3Q2 19 2 11q0-2 2-4Q3 4 4 2q3 0 5 2 3-1 6 0 2-2 5-2 1 2 0 5 2 2 2 4 0 8-6 8v3M8 21q-4 1-6-3"/></svg>GitHub</a>
+      <a href="https://x.com/GPDdev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h5l13 18h-5Z M3 21l7-8m4-3 6-7"/></svg>@GPDdev</a>
+    </div>
+    <div class="settings">
+      <button class="search-trigger" type="button" aria-label="Search this site" aria-keyshortcuts="Control+k Meta+k" aria-haspopup="dialog" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 10a8 8 0 1 1-16 0 8 8 0 1 1 16 0M16 16l6 6"/></svg><span>Search</span><kbd>Ctrl K</kbd></button>
+      <button class="theme-toggle" type="button" aria-label="Toggle light or dark mode"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 0 .01 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5m13 13L20 20M4 20l1.5-1.5m13-13L20 4"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15a9 9 0 0 1-11-12 9 9 0 1 0 11 12Z"/></svg><span>Light mode</span></button>
+      <a class="language-link" href="/" lang="zh-CN">中文</a>
     </div>
   </aside>
 
-  <div class="site-shell" id="top">
-    <header class="topbar"><div class="topbar-actions"><button class="theme-toggle" type="button" aria-label="Toggle light or dark mode">◐ <span>Light mode</span></button><a class="language-link" href="/" lang="zh-CN">中文</a></div></header>
-    <main class="content">
-      <section class="hero">
-        <div class="hero-copy"><p class="eyebrow"><span class="status-light"></span> HELLO, INTERNET</p><h1>Hi, I'm<br><em>Gunpowder</em></h1><p>Robotics undergraduate at Tongji University. Here you will find my websites, favorite tools, communities, and ideas I am exploring.</p><div class="hero-actions"><a class="button primary" href="https://terminal.hachile.org/">Terminal Me</a></div></div>
-        <div class="hero-art" aria-hidden="true"><img src="/火药.png" alt=""></div>
-      </section>
-      <div class="site-grid quick-sites">
-        <a href="https://blog.hachile.org/"><b>✎</b><strong>Blog</strong><small>Articles and notes</small><span>blog.hachile.org</span></a>
-        <a href="https://dev.hachile.org/"><b>&lt;/&gt;</b><strong>Dev</strong><small>Development projects</small><span>dev.hachile.org</span></a>
-        <a href="https://research.hachile.org/"><b>⌕</b><strong>Research</strong><small>Research and work</small><span>research.hachile.org</span></a>
-        <a href="#discussion"><b>◌</b><strong>Discussion</strong><small>Leave a message here</small><span>On-site discussion</span></a>
+  <div class="site-shell">
+    <main class="content" id="main" tabindex="-1">
+      <header class="hero">
+        <canvas class="hero-art" aria-hidden="true"></canvas>
+        <div class="hero-copy">
+          <div class="kicker">HELLO, INTERNET</div>
+          <h1>Hi, I'm<span>Gunpowder</span></h1>
+          <p>I study robotics at Tongji, with a focus on embodied AI and world models.<br> I also write code, make games and run over 100 communities.</p>
+          <a class="terminal button primary" href="https://terminal.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 5 7 7-7 7m8 0h8"/></svg>Terminal Me</a>
+        </div>
+      </header>
+
+      <div class="shortcuts">
+        <a href="https://blog.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h9M4 4v16h16v-9M9 15l1-4L19 2l3 3-9 9zM16 5l3 3"/></svg><b>Blog</b><small>Articles and notes</small></a>
+        <a href="https://dev.hachile.org/en/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></svg><b>Dev</b><small>Development projects</small></a>
+        <a href="https://research.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M7 21v-3M5 15h9M11 2l5 2-4 9-5-2zM16 9c7 2 5 12-3 12M9 12l-1 2"/></svg><b>Research</b><small>Experience</small></a>
+        <a href="#my-sites"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg><b>Sites</b></a>
       </div>
 
-      <section class="page-section" id="about"><header class="section-heading"><span>01 / ABOUT</span><h2>About me</h2><p>A little about me and what I am working on.</p></header>
-        <div class="intro-panel"><div><small>WHO AM I</small><h3>From a small-town student and OIer<br>to exploring robotics and embodied AI.</h3><p>I studied physics, chemistry, and biology while enjoying history, politics, and geography. Now I study robotics at Tongji University and explore embodied AI and world models. I have used the Gunpowder name and avatar since 2020. I also have more than a dozen online identities, now brought together under the Hachile network.</p></div><dl><div><dt>University</dt><dd>Tongji University</dd></div><div><dt>Major</dt><dd>Guohao College Future Technology Class (Robotics)</dd></div><div><dt>Focus</dt><dd>Embodied AI, world models</dd></div><div><dt>Social</dt><dd>I run more than 100 online communities</dd></div></dl></div>
-        <div class="subsection" id="interests"><h3>Interests and goals <small>INTERESTS</small></h3><p>I enjoy history, current affairs, and human geography;</p><p>I sometimes play rhythm games, Paradox games, and io games;</p><p>I am also interested in military studies, urban planning, philosophy, rail transit, digital art, and composition.</p></div>
+      <section id="featured">
+        <div class="head"><h2>Selected work</h2><small>SELECTED WORK</small><a href="https://dev.hachile.org/en/">More projects</a></div>
+        <div class="works">
+          <a href="https://dev.hachile.org/games/last-bus/">
+            <figure><img src="../assets/featured/last-bus.jpg" alt="The last bus on the Jiasong Line on a rainy night"></figure>
+            <small class="kind">Browser game / Play in Chinese</small>
+            <h3>Last Bus on the Jiasong Line</h3>
+            <p>At 23:47 you wake up alone on the last bus. It’s still raining. A phone rings.</p>
+          </a>
+          <a href="https://blog.hachile.org/posts/apriltag-bridge-deflection/">
+            <figure><img src="../assets/featured/bridge.webp" alt="Our model cable-stayed bridge made of paulownia wood and waxed thread"></figure>
+            <small class="kind">Lab notes / Computer vision</small>
+            <h3>Measuring bridge deflection with an AprilTag</h3>
+            <p>How far does a bridge bend as a vehicle crosses it? We built a 1.6-metre model and measured it on video.</p>
+          </a>
+        </div>
       </section>
 
-      <section class="page-section" id="my-sites"><header class="section-heading"><span>02 / MY WEBSITES</span><h2>My websites</h2><p>Sites I build, maintain, or visit often.</p></header>
+      <section class="page-section" id="writing">
+        <div class="head"><h2>Selected writing</h2><small>WRITING</small><a href="https://blog.hachile.org/">All posts</a></div>
+        <div class="stories">
+          <a href="https://blog.hachile.org/posts/mtr-fare-gate-ergonomics/"><span>Ergonomics</span><strong>At the MTR gates, do passengers know how they can pay?</strong><time datetime="2026-07-24">2026 / 07 / 24</time></a>
+          <a href="https://blog.hachile.org/posts/openloong-walking-simulation/"><span>Robotics</span><strong>How does a humanoid robot keep its balance in simulation?</strong><time datetime="2026-06-01">2026 / 06 / 01</time></a>
+          <a href="https://blog.hachile.org/posts/a-wire-a-card-and-a-key/"><span>Campus life</span><strong>A lost card, a key and a piece of wire</strong><time datetime="2025-12-18">2025 / 12 / 18</time></a>
+        </div>
+      </section>
+
+      <section class="page-section" id="about">
+        <div class="head"><h2>About me</h2><small>ABOUT ME</small></div>
+        <div class="intro-panel">
+          <div>
+            <h3>From a small-town student and OIer<br>to exploring robotics and embodied AI.</h3><p>I studied physics, chemistry, and biology while enjoying history, politics, and geography. Now I study robotics at Tongji University and explore embodied AI and world models. I have used the Gunpowder name and avatar since 2020. I also have more than a dozen online identities, now brought together under the Hachile network.</p>
+            <div class="subsection" id="interests"><h3>Interests <small>INTERESTS</small></h3><p>I enjoy history, current affairs, and human geography;</p><p>I sometimes play rhythm games, Paradox games, and io games;</p><p>I am also interested in military studies, urban planning, philosophy, rail transit, digital art, and composition.</p></div>
+          </div>
+          <ol class="journey">
+            <li><small>2020</small><strong>I started going by Gunpowder</strong></li>
+            <li><small>School days</small><strong>Competitive programming</strong></li>
+            <li><small>2025</small><strong>Tongji University</strong><span>Guohao College Future Technology Class (Robotics)</span></li>
+            <li><small>Now</small><strong>Embodied AI, world models</strong><span>I run more than 100 online communities</span></li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="page-section" id="my-sites">
+        <div class="head"><h2>My websites</h2><small>MY WEBSITES</small></div>
+        <p class="lead">Sites I build, maintain, or visit often.</p>
         <div class="subsection"><h3>Personal sites <small>HACHILE NETWORK</small></h3><div class="site-grid">
-          <a href="https://blog.hachile.org/"><b>✎</b><strong>Blog</strong><small>Articles and notes</small><span>blog.hachile.org</span></a>
-          <a href="https://dev.hachile.org/"><b>&lt;/&gt;</b><strong>Dev</strong><small>Development projects</small><span>dev.hachile.org</span></a>
-          <a href="https://gpddev.forkfolio.dev/"><b>&lt;/&gt;</b><strong>Forkfolio</strong><small>Development portfolio</small><span>gpddev.forkfolio.dev</span></a>
-          <a href="https://research.hachile.org/"><b>⌕</b><strong>Research</strong><small>Research and work</small><span>research.hachile.org</span></a>
-          <a href="https://tools.hachile.org/"><b>⚙</b><strong>Tools</strong><small>Everyday online tools</small><span>tools.hachile.org</span></a>
-          <a href="https://status.hachile.org/"><b>◈</b><strong>Hachile Status</strong><small>Network status, directory and changelog</small><span>status.hachile.org</span></a>
+          <a href="https://blog.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h9M4 4v16h16v-9M9 15l1-4L19 2l3 3-9 9zM16 5l3 3"/></svg><strong>Blog</strong><small>Articles and notes</small><span>blog.hachile.org</span></a>
+          <a href="https://dev.hachile.org/en/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></svg><strong>Dev</strong><small>Development projects</small><span>dev.hachile.org</span></a>
+          <a href="https://gpddev.forkfolio.dev/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v17H5zM9 3v17M12 8h4m-4 4h3"/></svg><strong>Forkfolio</strong><small>Development portfolio</small><span>gpddev.forkfolio.dev</span></a>
+          <a href="https://research.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M7 21v-3M5 15h9M11 2l5 2-4 9-5-2zM16 9c7 2 5 12-3 12M9 12l-1 2"/></svg><strong>Research</strong><small>Research and work</small><span>research.hachile.org</span></a>
+          <a href="https://tools.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16v12H4zM9 8V4h6v4M4 12h16M10 12v2h4v-2"/></svg><strong>Tools</strong><small>Everyday online tools</small><span>tools.hachile.org</span></a>
+          <a href="https://status.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h5l3-8 4 16 3-8h5"/></svg><strong>Hachile Status</strong><small>Network status, directory and changelog</small><span>status.hachile.org</span></a>
         </div></div>
         <div class="subsection" id="my-projects"><h3>Communities and tools <small>PROJECTS & TOOLS</small></h3><div class="resource-list">
-          <a data-icon="🎓" href="https://ghc.hachile.org/"><strong>GHC</strong><span>Guohao College site</span><small>ghc.hachile.org</small></a>
-          <a data-icon="📡" href="https://iasrcloud.streamlit.app/"><strong>IASR Cloud</strong><span>Web app for integrated air-situation recognition</span><small>iasrcloud.streamlit.app</small></a>
-          <a data-icon="📰" href="https://news.hachile.org/"><strong>HACH News</strong><span>AI Morning Brief and HACH Daily</span><small>news.hachile.org</small></a>
+          <a href="https://ghc.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5zM6 11v6q6 5 12 0v-6M22 9v8"/></svg><strong>GHC</strong><span>Guohao College site</span><small>ghc.hachile.org</small></a>
+          <a href="https://iasrcloud.streamlit.app/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12l8-8M14 3a9 9 0 1 0 7 7M12 7a5 5 0 1 0 5 5"/></svg><strong>IASR Cloud</strong><span>Web app for integrated air-situation recognition</span><small>iasrcloud.streamlit.app</small></a>
+          <a href="https://news.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h14v15q0 2 2 2H5q-2 0-2-2zM17 9h4v10q0 2-2 2M7 8h6M7 12h6M7 16h3"/></svg><strong>HACH News</strong><span>AI Morning Brief and HACH Daily</span><small>news.hachile.org</small></a>
         </div></div>
       </section>
 
-      <section class="page-section" id="groups-school"><header class="section-heading"><span>03 / COMMUNITIES</span><h2>My communities</h2><p>I have founded and run over 100 online communities, reaching more than 10,000 students and 100,000 people online.</p></header>
-        <div class="group-grid">
+      <section class="page-section" id="groups-school">
+        <div class="head"><h2>My communities</h2><small>COMMUNITIES</small></div>
+        <p class="lead">I have founded and run over 100 online communities, reaching more than 10,000 students and 100,000 people online.</p>
+        <div class="group-grid" id="group-list">
           <button class="group-card copy-card" data-copy="1093103829"><strong>Gunpowder Central</strong><span>1093103829 click to copy</span></button>
-          <div class="group-card"><strong>Tongji Guohao College Class of 2025</strong><span>Not accepting new members</span></div>
+          <div class="group-card"><strong>Tongji Guohao College 2025 Cohort</strong><span>Not accepting new members</span></div>
           <button class="group-card copy-card" data-copy="959672765"><strong>Tongji Guohao Social Club</strong><span>959672765 click to copy</span></button>
           <button class="group-card copy-card" data-copy="1103021149"><strong>Tongji AI and LLM Community</strong><span>1103021149 click to copy</span></button>
           <button class="group-card copy-card" data-copy="1048413641"><strong>PolyU Study Exchange Support</strong><span>1048413641 click to copy</span></button>
@@ -91,43 +146,52 @@
           <button class="group-card copy-card" data-icon="🎒" data-copy="751079198"><strong>USTC Youth Class Prep</strong><span>751079198 click to copy</span></button>
           <a class="group-card featured" href="https://groups.hachile.org/"><strong>View all communities</strong><span>groups.hachile.org</span></a>
         </div>
+        <button type="button" class="more" aria-expanded="false" aria-controls="group-list" hidden>Show all 23 groups</button>
       </section>
 
-      <section class="page-section" id="contact"><header class="section-heading"><span>04 / CONTACT</span><h2>Contact</h2><p>Feel free to exchange site links, meow QAQ</p></header>
-        <div class="contact-grid"><button class="contact-card copy-card" data-copy="1213956808"><img src="../assets/social/qq.svg" alt=""><span>QQ</span><strong>1213956808</strong><small>Click to copy</small></button><button class="contact-card copy-card" data-copy="gpddev"><img src="../assets/social/wechat.svg" alt=""><span>WeChat</span><strong>gpddev</strong><small>Click to copy WeChat ID</small></button><a class="contact-card" href="mailto:hejiale.ai@outlook.com"><img src="../assets/social/outlook.svg" alt=""><span>EMAIL</span><strong>hejiale.ai@outlook.com</strong><small>Send email</small></a></div>
-        <div class="subsection" id="social"><h3>Social media <small>SOCIAL</small></h3><div class="social-grid">
-          <a href="https://space.bilibili.com/535607835"><img src="../assets/social/bilibili.png" alt="">Bilibili</a>
-          <a href="https://www.zhihu.com/people/gunpowder-92"><img src="../assets/social/zhihu.png" alt="">Zhihu</a>
-          <a href="https://f.yourtj.de/u/61"><img src="../assets/social/yourtj.png" alt="">YourTJ</a>
-          <a href="https://github.com/GPDdev"><img src="../assets/social/github.svg" alt="">GitHub</a>
-          <a href="https://x.com/GPDdev" target="_blank" rel="noopener noreferrer"><img src="../assets/social/x.png" alt=""><span class="social-text"><strong>X / Twitter</strong><small>@GPDdev</small></span></a>
-          <a href="https://www.instagram.com/Gpdinst/"><img src="../assets/social/instagram.png" alt="">Instagram</a>
-          <a href="https://www.reddit.com/u/Gunpowderedd"><img src="../assets/social/reddit.png" alt="">Reddit</a>
-          <a href="https://steamcommunity.com/profiles/76561199868768518"><img src="../assets/social/steam.png" alt="">Steam</a>
-          <a href="https://www.luogu.com.cn/user/316855"><img src="../assets/social/luogu.png" alt="">Luogu</a>
-          <a href="https://www.cnblogs.com/gunpowder/"><img src="../assets/social/cnblogs.svg" alt="">CNBlogs</a>
-          <button class="copy-card" data-copy="42283614369"><img src="../assets/social/xiaohongshu.svg" alt="">Xiaohongshu ID: 42283614369</button>
-          <button class="copy-card" data-copy="79492713231"><img src="../assets/social/douyin.png" alt="">Douyin ID: 79492713231</button>
-          <a href="https://t.me/anontjer" target="_blank" rel="noopener noreferrer"><img src="../assets/social/telegram.svg" alt=""><span class="social-text"><strong>Telegram</strong><small>t.me/anontjer</small></span></a>
-          <a href="https://vk.ru/id763045144" target="_blank" rel="noopener noreferrer"><img src="../assets/social/vk.png" alt=""><span class="social-text"><strong>VK</strong><small>vk.ru/id763045144</small></span></a>
-          <a href="https://www.youtube.com/@Gunpowderytb" target="_blank" rel="noopener noreferrer"><img src="../assets/social/youtube.png" alt=""><span class="social-text"><strong>YouTube</strong><small>@Gunpowderytb</small></span></a>
-          <a href="https://www.facebook.com/profile.php?id=61579197617564" target="_blank" rel="noopener noreferrer"><img src="../assets/social/facebook.png" alt=""><span class="social-text"><strong>Facebook</strong><small>61579197617564</small></span></a>
-          <a href="https://www.threads.com/@gpdinst" target="_blank" rel="noopener noreferrer"><img src="../assets/social/threads.png" alt=""><span class="social-text"><strong>Threads</strong><small>@gpdinst</small></span></a>
-        </div></div>
+      <section class="page-section" id="contact">
+        <div class="head"><h2>Contact</h2><small>CONTACT</small></div>
+        <p class="lead">Feel free to exchange site links, meow QAQ</p>
+        <div class="contact-grid"><button class="contact-card copy-card" data-copy="1213956808"><img loading="lazy" src="../assets/social/qq.svg" alt=""><span>QQ</span><strong>1213956808</strong><small>Click to copy</small></button><button class="contact-card copy-card" data-copy="gpddev"><img loading="lazy" src="../assets/social/wechat.svg" alt=""><span>WeChat</span><strong>gpddev</strong><small>Click to copy WeChat ID</small></button><a class="contact-card" href="mailto:hejiale.ai@outlook.com"><img loading="lazy" src="../assets/social/outlook.svg" alt=""><span>EMAIL</span><strong>hejiale.ai@outlook.com</strong><small>Send email</small></a></div>
+        <div class="subsection" id="social"><h3>Social media <small>SOCIAL</small></h3><div class="social-grid" id="social-list">
+          <a href="https://space.bilibili.com/535607835"><img loading="lazy" src="../assets/social/bilibili.png" alt="">Bilibili</a>
+          <a href="https://www.zhihu.com/people/gunpowder-92"><img loading="lazy" src="../assets/social/zhihu.png" alt="">Zhihu</a>
+          <a href="https://f.yourtj.de/u/61"><img loading="lazy" src="../assets/social/yourtj.png" alt="">YourTJ</a>
+          <a href="https://github.com/GPDdev"><img loading="lazy" src="../assets/social/github.svg" alt="">GitHub</a>
+          <a href="https://x.com/GPDdev" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="../assets/social/x.png" alt=""><span class="social-text"><strong>X / Twitter</strong><small>@GPDdev</small></span></a>
+          <a href="https://www.instagram.com/Gpdinst/"><img loading="lazy" src="../assets/social/instagram.png" alt="">Instagram</a>
+          <a href="https://www.reddit.com/u/Gunpowderedd"><img loading="lazy" src="../assets/social/reddit.png" alt="">Reddit</a>
+          <a href="https://steamcommunity.com/profiles/76561199868768518"><img loading="lazy" src="../assets/social/steam.png" alt="">Steam</a>
+          <a href="https://www.luogu.com.cn/user/316855"><img loading="lazy" src="../assets/social/luogu.png" alt="">Luogu</a>
+          <a href="https://www.cnblogs.com/gunpowder/"><img loading="lazy" src="../assets/social/cnblogs.svg" alt="">CNBlogs</a>
+          <button class="copy-card" data-copy="42283614369"><img loading="lazy" src="../assets/social/xiaohongshu.svg" alt="">Xiaohongshu ID: 42283614369</button>
+          <button class="copy-card" data-copy="79492713231"><img loading="lazy" src="../assets/social/douyin.png" alt="">Douyin ID: 79492713231</button>
+          <a href="https://t.me/anontjer" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="../assets/social/telegram.svg" alt=""><span class="social-text"><strong>Telegram</strong><small>t.me/anontjer</small></span></a>
+          <a href="https://vk.ru/id763045144" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="../assets/social/vk.png" alt=""><span class="social-text"><strong>VK</strong><small>vk.ru/id763045144</small></span></a>
+          <a href="https://www.youtube.com/@Gunpowderytb" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="../assets/social/youtube.png" alt=""><span class="social-text"><strong>YouTube</strong><small>@Gunpowderytb</small></span></a>
+          <a href="https://www.facebook.com/profile.php?id=61579197617564" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="../assets/social/facebook.png" alt=""><span class="social-text"><strong>Facebook</strong><small>61579197617564</small></span></a>
+          <a href="https://www.threads.com/@gpdinst" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="../assets/social/threads.png" alt=""><span class="social-text"><strong>Threads</strong><small>@gpdinst</small></span></a>
+        </div>
+          <button type="button" class="more" aria-expanded="false" aria-controls="social-list" hidden>Show all social profiles</button>
+        </div>
       </section>
 
-      <section class="page-section" id="identities"><header class="section-heading"><span>05 / IDENTITIES</span><h2>Other identities</h2><p>Other accounts I use in different communities and projects.</p></header>
+      <section class="page-section" id="identities">
+        <div class="head"><h2>Other identities</h2><small>IDENTITIES</small></div>
+        <p class="lead">Other accounts I use in different communities and projects.</p>
         <div class="identity-list"><button class="identity-item copy-card" data-icon="💻" data-copy="3696952445"><span>GPDdev</span><strong>Let information flow!</strong><small>QQ 3696952445 · click to copy</small></button><button class="identity-item copy-card" data-icon="🧠" data-copy="3783862560"><span>TJAI Admin</span><strong>Tongji AI and LLM Community admin</strong><small>QQ 3783862560 · click to copy</small></button><button class="identity-item copy-card" data-icon="🤖" data-copy="4017722384"><span>hachile bot</span><strong>Official QQ Bot</strong><small>QQ 4017722384 · click to copy</small></button><button class="identity-item copy-card" data-icon="🛡️" data-copy="2472813533"><span>Xiao Wu</span><strong>Community management bot</strong><small>QQ 2472813533 · click to copy</small></button><a class="identity-item" data-icon="❓️" href="https://id.hachile.org/"><span>???</span><strong>More identities yet to be unlocked…</strong><small>id.hachile.org</small></a></div>
         <p class="community-more">To see bot accounts, visit <a href="https://bot.hachile.org/">bot.hachile.org</a></p>
       </section>
 
-      <section class="page-section discussion" id="discussion"><span>06 / DISCUSSION</span><h2>Join the conversation</h2><p>Share site feedback, discuss projects, request a link exchange, or just say hello. No account is needed. Your name and message are public; your deletion key stays in this browser.</p>
+      <section class="page-section discussion" id="discussion">
+        <div class="head"><h2>Join the conversation</h2><small>DISCUSSION</small></div>
+        <p class="lead">Share site feedback, discuss projects, request a link exchange, or just say hello. No account is needed. Your name and message are public; your deletion key stays in this browser.</p>
         <div class="discussion-grid">
           <div class="discussion-composer"><h3 id="discussion-form-title">Start a new topic</h3><p id="reply-target" hidden></p><form id="discussion-form">
             <label>Name <input name="author" required minlength="2" maxlength="32" autocomplete="nickname" placeholder="What should we call you?"></label>
             <label id="topic-title-field">Title <input name="title" required minlength="4" maxlength="100" placeholder="What is on your mind?"></label>
             <label>Message <textarea name="body" required minlength="2" maxlength="2000" rows="5" placeholder="Share your thoughts…"></textarea></label>
-            <p style="font-size:.925rem;line-height:1.6">Posts are public. Your deletion key stays on this device. <a href="https://site.hachile.org/terms/en/#discussion" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline">Discussion terms and privacy</a></p>
+            <p class="privacy">Posts are public. Your deletion key stays on this device. <a href="https://site.hachile.org/terms/en/#discussion" target="_blank" rel="noopener noreferrer">Discussion terms and privacy</a></p>
             <div id="discussion-turnstile"></div><div class="discussion-form-actions"><button class="button primary" type="submit">Post</button><button class="button quiet" id="cancel-reply" type="button" hidden>Cancel reply</button></div>
             <p class="discussion-form-status" id="discussion-form-status" role="status"></p>
           </form></div>
@@ -135,6 +199,7 @@
         </div>
       </section>
       <details class="changelog" id="changelog"><summary><span><strong>Changelog</strong><small>HACHILE.ORG</small></span><span class="changelog-toggle">Expand changelog</span></summary><div class="changelog-body">
+        <div class="release"><div><strong>v2.0</strong><time datetime="2026-12-28">2026 / 12 / 28</time></div><div><h4>Gunpowder Central 2.0 is live</h4><p>Switch between day and night in the pixel skyline of Shanghai at home.hachile.org. Play The Last Bus on the Jiasong Line or read about our model bridge experiment. Press Ctrl + K to find sites and communities, or ask Hachi in the bottom right. Available in Chinese and English on desktop and mobile.</p></div></div>
         <div class="release"><div><strong>v1.43.15</strong><time datetime="2026-12-27">2026 / 12 / 27</time></div><div><h4>Zhenxu Studio joins the project gallery</h4><p>Visit dev.hachile.org for a screenshot and the source code. Start with a topic or a script, edit the narration scene by scene, preview Mandarin voices and export a captioned video in landscape or portrait on Windows.</p></div></div>
         <div class="release"><div><strong>v1.43.14</strong><time datetime="2026-12-27">2026 / 12 / 27</time></div><div><h4>BBS Sysop 1998–2026 is now playable on Dev</h4><p>It’s 1998, and one old computer is left in the lab. Will you keep accounts for graduates? Run a campus forum on dev.hachile.org, revisit decade-old threads and discover nine possible endings. The game is in Chinese and is also available as an offline download.</p></div></div>
         <div class="release"><div><strong>v1.43.13</strong><time datetime="2026-12-27">2026 / 12 / 27</time></div><div><h4>Shijian Toolkit joins the project gallery</h4><p>Visit dev.hachile.org for the source code or the Windows download. Ten local tools let you compare rosters, plot lab data, verify backups, and export alternating class weeks to a calendar. Each tool includes sample files.</p></div></div>
@@ -302,36 +367,27 @@
         <div class="release"><div><strong>v1.0.0</strong><time datetime="2026-09-23">2026 / 09 / 23</time></div><div><h4>First formal release</h4><p>The first formal release of the Hachile.org network. Home adopts a documentation-style layout and brings together my introduction, sites, resources, communities, contact details, and discussion board.</p></div></div>
         <p class="changelog-note">The earliest version has moved to <a href="http://old.hachile.org/">old.hachile.org</a>。</p>
       </div></details>
-      <footer class="footer"><span>© 2026 GPDdev · Gunpowder Central</span><span>Version 1.43.15 <i>/</i> <a href="#top">Back to top</a></span></footer>
+      <footer class="footer">
+        <span>© 2026 GPDdev · Gunpowder Central</span>
+        <a href="https://hachile.org/en/">visit hachile.org</a>
+        <a href="#top">Back to top</a>
+      </footer>
     </main>
   </div>
+
+  <dialog class="search" aria-label="Search this site">
+    <div class="search-bar">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 10a8 8 0 1 1-16 0 8 8 0 1 1 16 0M16 16l6 6"/></svg>
+      <input type="search" aria-label="Search this site" autocomplete="off" placeholder="Search projects, posts, sites, groups or accounts" autofocus>
+      <button type="button" aria-label="Close search"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M5 19 19 5"/></svg></button>
+    </div>
+    <div class="results"></div>
+    <p role="status"></p>
+  </dialog>
   <div class="toast" aria-live="polite"></div>
-  <script src="../assets/app.js"></script>
-  <script src="../assets/discussion.js" defer></script>
-  <script>
-    const menu = document.getElementById('menu-button');
-    const sidebar = document.getElementById('sidebar');
-    const scrim = document.getElementById('sidebar-scrim');
-    function closeMenu() { menu.setAttribute('aria-expanded', 'false'); sidebar.classList.remove('is-open'); scrim.hidden = true; }
-    menu.addEventListener('click', () => { const open = menu.getAttribute('aria-expanded') !== 'true'; menu.setAttribute('aria-expanded', String(open)); sidebar.classList.toggle('is-open', open); scrim.hidden = !open; });
-    scrim.addEventListener('click', closeMenu);
-    sidebar.querySelectorAll('a[href^="#"]').forEach(link => link.addEventListener('click', closeMenu));
-    document.addEventListener('keydown', event => { if (event.key === 'Escape') closeMenu(); });
-    const themeButton = document.querySelector('.theme-toggle');
-    function updateThemeButton() {
-      const light = document.documentElement.dataset.theme === 'light';
-      themeButton.firstChild.textContent = light ? '☀ ' : '◐ ';
-      themeButton.querySelector('span').textContent = document.documentElement.lang === 'en' ? (light ? 'Light mode' : 'Dark mode') : (light ? '亮色模式' : '暗色模式');
-    }
-    themeButton.addEventListener('click', () => {
-      const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
-      document.documentElement.dataset.theme = next;
-      localStorage.setItem('home-theme', next);
-      updateThemeButton();
-      document.dispatchEvent(new Event('home-theme-change'));
-    });
-    updateThemeButton();
-  </script>
+  <script src="../assets/app.js?v=2.0"></script>
+  <script src="../assets/shanghai.js?v=2.0" defer></script>
+  <script src="../assets/discussion.js?v=2.0" defer></script>
   <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"3c0896dc45254390b07fa67a037d1e5d"}'></script>
   <script defer src="https://site.hachile.org/guide/embed-v1.js" integrity="sha384-Jwi9i9OC1APZ2h+zSwaFtfD6y4o9ZO8B/gTj1KJpLCWQmmEM4Kt9HVjHb44LIB/c" crossorigin="anonymous" referrerpolicy="origin"></script>
 </body>

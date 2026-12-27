@@ -3,51 +3,124 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#0b0d12">
-  <meta name="description" content="Gunpowder 的个人主页：介绍、常用站点、社群、联系方式与讨论区。">
+  <meta name="theme-color" content="#0b1016">
+  <meta name="description" content="Gunpowder 的个人主页：作品、文章、常用站点、社群、联系方式与讨论区。">
   <title>Gunpowder Central</title>
-  <link rel="icon" type="image/png" href="/icon.png">
-  <link rel="stylesheet" href="/assets/home.css">
-  <script>document.documentElement.dataset.theme = localStorage.getItem('home-theme') || 'dark';</script>
+  <link rel="icon" type="image/png" href="/火药.png">
+  <link rel="stylesheet" href="/assets/home.css?v=2.0">
+  <script>
+    try {
+      document.documentElement.dataset.theme = localStorage.getItem('home-theme') === 'light' ? 'light' : 'dark';
+    } catch { document.documentElement.dataset.theme = 'dark'; }
+  </script>
 </head>
-<body class="mobile-page">
-  <div class="site-shell" id="top">
-    <header class="topbar"><a class="brand" href="#top"><img class="brand-icon" src="/icon.png" alt=""><span><strong>Gunpowder Central</strong><small>home.hachile.org</small></span></a><div class="topbar-actions"><button class="theme-toggle" type="button" aria-label="切换亮色或暗色模式">◐ <span>亮色模式</span></button><a class="language-link" href="/m/en/" lang="en">English</a></div></header>
-    <main class="content">
-      <section class="hero">
-        <div class="hero-copy"><p class="eyebrow"><span class="status-light"></span> HELLO, INTERNET</p><h1>你好，我是<br><em>Gunpowder</em></h1><p>同济大学机器人专业本科生。这里收着我的网站、常用工具、运营的社群，以及一些正在探索的方向。</p><div class="hero-actions"><a class="button primary" href="https://terminal.hachile.org/">Terminal Me</a></div></div>
-        <div class="hero-art" aria-hidden="true"><img src="/火药.png" alt=""></div>
-      </section>
-      <div class="site-grid quick-sites">
-        <a href="https://blog.hachile.org/"><b>✎</b><strong>Blog</strong><small>文章与笔记</small><span>blog.hachile.org</span></a>
-        <a href="https://dev.hachile.org/"><b>&lt;/&gt;</b><strong>Dev</strong><small>开发项目</small><span>dev.hachile.org</span></a>
-        <a href="https://research.hachile.org/"><b>⌕</b><strong>Research</strong><small>研究与作品</small><span>research.hachile.org</span></a>
-        <a href="#discussion"><b>◌</b><strong>讨论区</strong><small>在这里留言交流</small><span>站内讨论</span></a>
+<body id="top" class="mobile-page">
+  <a class="skip" href="#main">跳到正文</a>
+  <aside class="sidebar">
+    <a class="brand" href="#top"><img src="/火药.png" width="46" height="46" alt=""><span><b>Gunpowder Central</b><small>home.hachile.org</small></span></a>
+    <nav class="side-nav" aria-label="主导航">
+      <a href="#top" aria-current="location"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10 12 3l9 7v10H15v-7H9v7H3Z"/></svg>首页</a>
+      <a href="#featured"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 22 7v10l-10 5-10-5V7z M2 7l10 5 10-5M12 12v10M7 4.5 17 9.5"/></svg>作品</a>
+      <a href="#about"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21a9 7 0 0 1 18 0 M12 3a4 4 0 1 0 .01 0"/></svg>关于我</a>
+      <a href="#groups-school"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 20a7 6 0 0 1 14 0M9 4a3.5 3.5 0 1 0 .001 0M16 4a3.5 3.5 0 0 1 0 7M17 14q5 1.5 5 6"/></svg>社群</a>
+      <a href="#contact"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3z M3 6l9 7 9-7"/></svg>联系</a>
+      <a href="#discussion"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 16a3 3 0 0 1-3 3h-7l-6 3V6a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3zM8 9h8m-8 4h5"/></svg>留言</a>
+    </nav>
+    <div class="util">
+      <a href="https://github.com/GPDdev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 22v-3Q2 19 2 11q0-2 2-4Q3 4 4 2q3 0 5 2 3-1 6 0 2-2 5-2 1 2 0 5 2 2 2 4 0 8-6 8v3M8 21q-4 1-6-3"/></svg>GitHub</a>
+      <a href="https://x.com/GPDdev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h5l13 18h-5Z M3 21l7-8m4-3 6-7"/></svg>@GPDdev</a>
+    </div>
+    <div class="settings">
+      <button class="search-trigger" type="button" aria-label="搜索本站" aria-keyshortcuts="Control+k Meta+k" aria-haspopup="dialog" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 10a8 8 0 1 1-16 0 8 8 0 1 1 16 0M16 16l6 6"/></svg><span>搜索本站</span><kbd>Ctrl K</kbd></button>
+      <button class="theme-toggle" type="button" aria-label="切换亮色或暗色模式"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 0 .01 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5m13 13L20 20M4 20l1.5-1.5m13-13L20 4"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15a9 9 0 0 1-11-12 9 9 0 1 0 11 12Z"/></svg><span>亮色模式</span></button>
+      <a class="language-link" href="/m/en/" lang="en">English</a>
+    </div>
+  </aside>
+
+  <div class="site-shell">
+    <main class="content" id="main" tabindex="-1">
+      <header class="hero">
+        <canvas class="hero-art" aria-hidden="true"></canvas>
+        <div class="hero-copy">
+          <div class="kicker">HELLO, INTERNET</div>
+          <h1>你好，我是<span>Gunpowder</span></h1>
+          <p>我在同济学机器人，关注具身智能和世界模型。<br> 课余写代码、做游戏，也运营着 100 多个社群。</p>
+          <a class="terminal button primary" href="https://terminal.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 5 7 7-7 7m8 0h8"/></svg>Terminal Me</a>
+        </div>
+      </header>
+
+      <div class="shortcuts">
+        <a href="https://blog.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h9M4 4v16h16v-9M9 15l1-4L19 2l3 3-9 9zM16 5l3 3"/></svg><b>Blog</b><small>文章与笔记</small></a>
+        <a href="https://dev.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></svg><b>Dev</b><small>开发项目</small></a>
+        <a href="https://research.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M7 21v-3M5 15h9M11 2l5 2-4 9-5-2zM16 9c7 2 5 12-3 12M9 12l-1 2"/></svg><b>Research</b><small>研究经历</small></a>
+        <a href="#my-sites"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg><b>常用站点</b></a>
       </div>
 
-      <section class="page-section" id="about"><header class="section-heading"><span>01 / ABOUT</span><h2>自我介绍</h2><p>关于我，以及我正在做的事。</p></header>
-        <div class="intro-panel"><div><small>WHO AM I</small><h3>从小镇做题家和 OIer，<br>到机器人与具身智能的探索者。</h3><p>曾经选科物化生、热衷政史地；现在就读于同济大学机器人专业，正在探索具身智能、世界模型等科研方向。Gunpowder 这个头像和网名从 2020 年开始使用。除此之外，我还有十几个不同的网络身份，现在被统一归入 Hachile 网站。</p></div><dl><div><dt>学校</dt><dd>同济大学</dd></div><div><dt>专业</dt><dd>国豪书院未来技术班（机器人方向）</dd></div><div><dt>关注</dt><dd>具身智能、世界模型</dd></div><div><dt>社交</dt><dd>运营着100+个网络社群</dd></div></dl></div>
-        <div class="subsection" id="interests"><h3>兴趣与方向 <small>INTERESTS</small></h3><p>喜欢历史、时政、人文地理；</p><p>偶尔打音游、P 社游戏和 io 小游戏；</p><p>也对军事、城市规划、哲学、轨道交通、板绘与作曲感兴趣。</p></div>
+      <section id="featured">
+        <div class="head"><h2>精选作品</h2><small>SELECTED WORK</small><a href="https://dev.hachile.org/">更多项目</a></div>
+        <div class="works">
+          <a href="https://dev.hachile.org/games/last-bus/">
+            <figure><img src="/assets/featured/last-bus.jpg" alt="雨夜中的嘉松线末班车"></figure>
+            <small class="kind">网页游戏 / 在线试玩</small>
+            <h3>最后一班嘉松线</h3>
+            <p>23:47，你在空无一人的末班车上醒来。雨还在下，电话响了。</p>
+          </a>
+          <a href="https://blog.hachile.org/posts/apriltag-bridge-deflection/">
+            <figure><img src="/assets/featured/bridge.webp" alt="用桐木条和蜡线搭出的双塔斜拉桥模型"></figure>
+            <small class="kind">实验笔记 / 计算机视觉</small>
+            <h3>用 AprilTag 看一座轻量化斜拉桥的挠度</h3>
+            <p>车过桥时，桥面往下弯了多少？我们搭了一座 1.6 米长的桥，用视频量了量。</p>
+          </a>
+        </div>
       </section>
 
-      <section class="page-section" id="my-sites"><header class="section-heading"><span>02 / MY WEBSITES</span><h2>我的常用网站</h2><p>我写的、维护的，或经常打开的站点。</p></header>
+      <section class="page-section" id="writing">
+        <div class="head"><h2>文章选读</h2><small>WRITING</small><a href="https://blog.hachile.org/">全部文章</a></div>
+        <div class="stories">
+          <a href="https://blog.hachile.org/posts/mtr-fare-gate-ergonomics/"><span>人因工程</span><strong>排到港铁闸机前，乘客知道能用哪种支付方式吗？</strong><time datetime="2026-07-24">2026 / 07 / 24</time></a>
+          <a href="https://blog.hachile.org/posts/openloong-walking-simulation/"><span>机器人</span><strong>人形机器人怎样在仿真中稳住身体？</strong><time datetime="2026-06-01">2026 / 06 / 01</time></a>
+          <a href="https://blog.hachile.org/posts/a-wire-a-card-and-a-key/"><span>校园随笔</span><strong>一根铁丝捞回的饭卡和钥匙</strong><time datetime="2025-12-18">2025 / 12 / 18</time></a>
+        </div>
+      </section>
+
+      <section class="page-section" id="about">
+        <div class="head"><h2>自我介绍</h2><small>ABOUT ME</small></div>
+        <div class="intro-panel">
+          <div>
+            <h3>从小镇做题家和 OIer，<br>到机器人与具身智能的探索者。</h3><p>曾经选科物化生、热衷政史地；现在就读于同济大学机器人专业，正在探索具身智能、世界模型等科研方向。Gunpowder 这个头像和网名从 2020 年开始使用。除此之外，我还有十几个不同的网络身份，现在被统一归入 Hachile 网站。</p>
+            <div class="subsection" id="interests"><h3>兴趣与方向 <small>INTERESTS</small></h3><p>喜欢历史、时政、人文地理；</p><p>偶尔打音游、P 社游戏和 io 小游戏；</p><p>也对军事、城市规划、哲学、轨道交通、板绘与作曲感兴趣。</p></div>
+          </div>
+          <ol class="journey">
+            <li><small>2020</small><strong>开始使用 Gunpowder</strong></li>
+            <li><small>中学</small><strong>信息学竞赛</strong></li>
+            <li><small>2025</small><strong>同济大学</strong><span>国豪书院未来技术班（机器人方向）</span></li>
+            <li><small>现在</small><strong>具身智能、世界模型</strong><span>运营着100+个网络社群</span></li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="page-section" id="my-sites">
+        <div class="head"><h2>我的常用网站</h2><small>MY WEBSITES</small></div>
+        <p class="lead">我写的、维护的，或经常打开的站点。</p>
         <div class="subsection"><h3>个人站点 <small>HACHILE NETWORK</small></h3><div class="site-grid">
-          <a href="https://blog.hachile.org/"><b>✎</b><strong>Blog</strong><small>文章与笔记</small><span>blog.hachile.org</span></a>
-          <a href="https://dev.hachile.org/"><b>&lt;/&gt;</b><strong>Dev</strong><small>开发项目</small><span>dev.hachile.org</span></a>
-          <a href="https://gpddev.forkfolio.dev/"><b>&lt;/&gt;</b><strong>Forkfolio</strong><small>开发项目展示</small><span>gpddev.forkfolio.dev</span></a>
-          <a href="https://research.hachile.org/"><b>⌕</b><strong>Research</strong><small>研究与作品</small><span>research.hachile.org</span></a>
-          <a href="https://tools.hachile.org/"><b>⚙</b><strong>Tools</strong><small>常用在线工具</small><span>tools.hachile.org</span></a>
-          <a href="https://status.hachile.org/"><b>◈</b><strong>Hachile Status</strong><small>站群运行状态、目录与更新日志</small><span>status.hachile.org</span></a>
+          <a href="https://blog.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h9M4 4v16h16v-9M9 15l1-4L19 2l3 3-9 9zM16 5l3 3"/></svg><strong>Blog</strong><small>文章与笔记</small><span>blog.hachile.org</span></a>
+          <a href="https://dev.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></svg><strong>Dev</strong><small>开发项目</small><span>dev.hachile.org</span></a>
+          <a href="https://gpddev.forkfolio.dev/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v17H5zM9 3v17M12 8h4m-4 4h3"/></svg><strong>Forkfolio</strong><small>开发项目展示</small><span>gpddev.forkfolio.dev</span></a>
+          <a href="https://research.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M7 21v-3M5 15h9M11 2l5 2-4 9-5-2zM16 9c7 2 5 12-3 12M9 12l-1 2"/></svg><strong>Research</strong><small>研究与作品</small><span>research.hachile.org</span></a>
+          <a href="https://tools.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16v12H4zM9 8V4h6v4M4 12h16M10 12v2h4v-2"/></svg><strong>Tools</strong><small>常用在线工具</small><span>tools.hachile.org</span></a>
+          <a href="https://status.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h5l3-8 4 16 3-8h5"/></svg><strong>Hachile Status</strong><small>站群运行状态、目录与更新日志</small><span>status.hachile.org</span></a>
         </div></div>
         <div class="subsection" id="my-projects"><h3>社群与工具 <small>PROJECTS & TOOLS</small></h3><div class="resource-list">
-          <a data-icon="🎓" href="https://ghc.hachile.org/"><strong>GHC</strong><span>国豪相关站点</span><small>ghc.hachile.org</small></a>
-          <a data-icon="📡" href="https://iasrcloud.streamlit.app/"><strong>IASR Cloud</strong><span>综合空情识别系统网页版</span><small>iasrcloud.streamlit.app</small></a>
-          <a data-icon="📰" href="https://news.hachile.org/"><strong>HACH News</strong><span>AI 早报与 HACH 日报</span><small>news.hachile.org</small></a>
+          <a href="https://ghc.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5zM6 11v6q6 5 12 0v-6M22 9v8"/></svg><strong>GHC</strong><span>国豪相关站点</span><small>ghc.hachile.org</small></a>
+          <a href="https://iasrcloud.streamlit.app/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12l8-8M14 3a9 9 0 1 0 7 7M12 7a5 5 0 1 0 5 5"/></svg><strong>IASR Cloud</strong><span>综合空情识别系统网页版</span><small>iasrcloud.streamlit.app</small></a>
+          <a href="https://news.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h14v15q0 2 2 2H5q-2 0-2-2zM17 9h4v10q0 2-2 2M7 8h6M7 12h6M7 16h3"/></svg><strong>HACH News</strong><span>AI 早报与 HACH 日报</span><small>news.hachile.org</small></a>
         </div></div>
       </section>
 
-      <section class="page-section" id="groups-school"><header class="section-heading"><span>03 / COMMUNITIES</span><h2>我的社群</h2><p>我创建并运营100+个网络社群，触及10000+人的学生群体和100000+人的网络群体。</p></header>
-        <div class="group-grid">
+      <section class="page-section" id="groups-school">
+        <div class="head"><h2>我的社群</h2><small>COMMUNITIES</small></div>
+        <p class="lead">我创建并运营100+个网络社群，触及10000+人的学生群体和100000+人的网络群体。</p>
+        <div class="group-grid" id="group-list">
           <button class="group-card copy-card" data-copy="1093103829"><strong>Gunpowder Central</strong><span>1093103829 点击复制</span></button>
           <div class="group-card"><strong>同济大学国豪书院 25 级学生群</strong><span>暂不开放加入</span></div>
           <button class="group-card copy-card" data-copy="959672765"><strong>同济国豪联谊会</strong><span>959672765 点击复制</span></button>
@@ -73,43 +146,52 @@
           <button class="group-card copy-card" data-icon="🎒" data-copy="751079198"><strong>中科大少年班备考交流群</strong><span>751079198 点击复制</span></button>
           <a class="group-card featured" href="https://groups.hachile.org/"><strong>点击查看所有社群</strong><span>groups.hachile.org</span></a>
         </div>
+        <button type="button" class="more" aria-expanded="false" aria-controls="group-list" hidden>展开全部 23 个群聊</button>
       </section>
 
-      <section class="page-section" id="contact"><header class="section-heading"><span>04 / CONTACT</span><h2>联系方式</h2><p>欢迎交换友链谢谢喵QAQ</p></header>
-        <div class="contact-grid"><button class="contact-card copy-card" data-copy="1213956808"><img src="/assets/social/qq.svg" alt=""><span>QQ</span><strong>1213956808</strong><small>点击复制号码</small></button><button class="contact-card copy-card" data-copy="gpddev"><img src="/assets/social/wechat.svg" alt=""><span>微信</span><strong>gpddev</strong><small>点击复制微信号</small></button><a class="contact-card" href="mailto:hejiale.ai@outlook.com"><img src="/assets/social/outlook.svg" alt=""><span>EMAIL</span><strong>hejiale.ai@outlook.com</strong><small>发送邮件</small></a></div>
-        <div class="subsection" id="social"><h3>社交媒体 <small>SOCIAL</small></h3><div class="social-grid">
-          <a href="https://space.bilibili.com/535607835"><img src="/assets/social/bilibili.png" alt="">Bilibili</a>
-          <a href="https://www.zhihu.com/people/gunpowder-92"><img src="/assets/social/zhihu.png" alt="">知乎</a>
-          <a href="https://f.yourtj.de/u/61"><img src="/assets/social/yourtj.png" alt="">YourTJ</a>
-          <a href="https://github.com/GPDdev"><img src="/assets/social/github.svg" alt="">GitHub</a>
-          <a href="https://x.com/GPDdev" target="_blank" rel="noopener noreferrer"><img src="/assets/social/x.png" alt=""><span class="social-text"><strong>X / Twitter</strong><small>@GPDdev</small></span></a>
-          <a href="https://www.instagram.com/Gpdinst/"><img src="/assets/social/instagram.png" alt="">Instagram</a>
-          <a href="https://www.reddit.com/u/Gunpowderedd"><img src="/assets/social/reddit.png" alt="">Reddit</a>
-          <a href="https://steamcommunity.com/profiles/76561199868768518"><img src="/assets/social/steam.png" alt="">Steam</a>
-          <a href="https://www.luogu.com.cn/user/316855"><img src="/assets/social/luogu.png" alt="">洛谷</a>
-          <a href="https://www.cnblogs.com/gunpowder/"><img src="/assets/social/cnblogs.svg" alt="">博客园</a>
-          <button class="copy-card" data-copy="42283614369"><img src="/assets/social/xiaohongshu.svg" alt="">小红书号：42283614369</button>
-          <button class="copy-card" data-copy="79492713231"><img src="/assets/social/douyin.png" alt="">抖音号：79492713231</button>
-          <a href="https://t.me/anontjer" target="_blank" rel="noopener noreferrer"><img src="/assets/social/telegram.svg" alt=""><span class="social-text"><strong>Telegram</strong><small>t.me/anontjer</small></span></a>
-          <a href="https://vk.ru/id763045144" target="_blank" rel="noopener noreferrer"><img src="/assets/social/vk.png" alt=""><span class="social-text"><strong>VK</strong><small>vk.ru/id763045144</small></span></a>
-          <a href="https://www.youtube.com/@Gunpowderytb" target="_blank" rel="noopener noreferrer"><img src="/assets/social/youtube.png" alt=""><span class="social-text"><strong>YouTube</strong><small>@Gunpowderytb</small></span></a>
-          <a href="https://www.facebook.com/profile.php?id=61579197617564" target="_blank" rel="noopener noreferrer"><img src="/assets/social/facebook.png" alt=""><span class="social-text"><strong>Facebook</strong><small>61579197617564</small></span></a>
-          <a href="https://www.threads.com/@gpdinst" target="_blank" rel="noopener noreferrer"><img src="/assets/social/threads.png" alt=""><span class="social-text"><strong>Threads</strong><small>@gpdinst</small></span></a>
-        </div></div>
+      <section class="page-section" id="contact">
+        <div class="head"><h2>联系方式</h2><small>CONTACT</small></div>
+        <p class="lead">欢迎交换友链谢谢喵QAQ</p>
+        <div class="contact-grid"><button class="contact-card copy-card" data-copy="1213956808"><img loading="lazy" src="/assets/social/qq.svg" alt=""><span>QQ</span><strong>1213956808</strong><small>点击复制号码</small></button><button class="contact-card copy-card" data-copy="gpddev"><img loading="lazy" src="/assets/social/wechat.svg" alt=""><span>微信</span><strong>gpddev</strong><small>点击复制微信号</small></button><a class="contact-card" href="mailto:hejiale.ai@outlook.com"><img loading="lazy" src="/assets/social/outlook.svg" alt=""><span>EMAIL</span><strong>hejiale.ai@outlook.com</strong><small>发送邮件</small></a></div>
+        <div class="subsection" id="social"><h3>社交媒体 <small>SOCIAL</small></h3><div class="social-grid" id="social-list">
+          <a href="https://space.bilibili.com/535607835"><img loading="lazy" src="/assets/social/bilibili.png" alt="">Bilibili</a>
+          <a href="https://www.zhihu.com/people/gunpowder-92"><img loading="lazy" src="/assets/social/zhihu.png" alt="">知乎</a>
+          <a href="https://f.yourtj.de/u/61"><img loading="lazy" src="/assets/social/yourtj.png" alt="">YourTJ</a>
+          <a href="https://github.com/GPDdev"><img loading="lazy" src="/assets/social/github.svg" alt="">GitHub</a>
+          <a href="https://x.com/GPDdev" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="/assets/social/x.png" alt=""><span class="social-text"><strong>X / Twitter</strong><small>@GPDdev</small></span></a>
+          <a href="https://www.instagram.com/Gpdinst/"><img loading="lazy" src="/assets/social/instagram.png" alt="">Instagram</a>
+          <a href="https://www.reddit.com/u/Gunpowderedd"><img loading="lazy" src="/assets/social/reddit.png" alt="">Reddit</a>
+          <a href="https://steamcommunity.com/profiles/76561199868768518"><img loading="lazy" src="/assets/social/steam.png" alt="">Steam</a>
+          <a href="https://www.luogu.com.cn/user/316855"><img loading="lazy" src="/assets/social/luogu.png" alt="">洛谷</a>
+          <a href="https://www.cnblogs.com/gunpowder/"><img loading="lazy" src="/assets/social/cnblogs.svg" alt="">博客园</a>
+          <button class="copy-card" data-copy="42283614369"><img loading="lazy" src="/assets/social/xiaohongshu.svg" alt="">小红书号：42283614369</button>
+          <button class="copy-card" data-copy="79492713231"><img loading="lazy" src="/assets/social/douyin.png" alt="">抖音号：79492713231</button>
+          <a href="https://t.me/anontjer" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="/assets/social/telegram.svg" alt=""><span class="social-text"><strong>Telegram</strong><small>t.me/anontjer</small></span></a>
+          <a href="https://vk.ru/id763045144" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="/assets/social/vk.png" alt=""><span class="social-text"><strong>VK</strong><small>vk.ru/id763045144</small></span></a>
+          <a href="https://www.youtube.com/@Gunpowderytb" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="/assets/social/youtube.png" alt=""><span class="social-text"><strong>YouTube</strong><small>@Gunpowderytb</small></span></a>
+          <a href="https://www.facebook.com/profile.php?id=61579197617564" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="/assets/social/facebook.png" alt=""><span class="social-text"><strong>Facebook</strong><small>61579197617564</small></span></a>
+          <a href="https://www.threads.com/@gpdinst" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="/assets/social/threads.png" alt=""><span class="social-text"><strong>Threads</strong><small>@gpdinst</small></span></a>
+        </div>
+          <button type="button" class="more" aria-expanded="false" aria-controls="social-list" hidden>展开全部社交媒体</button>
+        </div>
       </section>
 
-      <section class="page-section" id="identities"><header class="section-heading"><span>05 / IDENTITIES</span><h2>其他身份</h2><p>在不同社群和项目里使用的其他账号。</p></header>
+      <section class="page-section" id="identities">
+        <div class="head"><h2>其他身份</h2><small>IDENTITIES</small></div>
+        <p class="lead">在不同社群和项目里使用的其他账号。</p>
         <div class="identity-list"><button class="identity-item copy-card" data-icon="💻" data-copy="3696952445"><span>GPDdev</span><strong>让信息流动！</strong><small>QQ 3696952445 · 点击复制</small></button><button class="identity-item copy-card" data-icon="🧠" data-copy="3783862560"><span>TJAI Admin</span><strong>同济 AI 大模型交流群管理员</strong><small>QQ 3783862560 · 点击复制</small></button><button class="identity-item copy-card" data-icon="🤖" data-copy="4017722384"><span>hachile bot</span><strong>QQ 官方 Bot</strong><small>QQ 4017722384 · 点击复制</small></button><button class="identity-item copy-card" data-icon="🛡️" data-copy="2472813533"><span>小五</span><strong>社群管理 Bot</strong><small>QQ 2472813533 · 点击复制</small></button><a class="identity-item" data-icon="❓️" href="https://id.hachile.org/"><span>？？？</span><strong>还有更多尚未解锁……</strong><small>id.hachile.org</small></a></div>
         <p class="community-more">查看机器人账号请访问 <a href="https://bot.hachile.org/">bot.hachile.org</a></p>
       </section>
 
-      <section class="page-section discussion" id="discussion"><span>06 / DISCUSSION</span><h2>来聊聊？</h2><p>网站建议、项目交流、友链申请，或只是打个招呼，都可以直接在这里发帖，无需账号。昵称和内容会公开；删除密钥只留在当前浏览器。</p>
+      <section class="page-section discussion" id="discussion">
+        <div class="head"><h2>来聊聊？</h2><small>DISCUSSION</small></div>
+        <p class="lead">网站建议、项目交流、友链申请，或只是打个招呼，都可以直接在这里发帖，无需账号。昵称和内容会公开；删除密钥只留在当前浏览器。</p>
         <div class="discussion-grid">
           <div class="discussion-composer"><h3 id="discussion-form-title">发布新主题</h3><p id="reply-target" hidden></p><form id="discussion-form">
             <label>昵称 <input name="author" required minlength="2" maxlength="32" autocomplete="nickname" placeholder="怎么称呼你？"></label>
             <label id="topic-title-field">标题 <input name="title" required minlength="4" maxlength="100" placeholder="想聊些什么？"></label>
             <label>内容 <textarea name="body" required minlength="2" maxlength="2000" rows="5" placeholder="写下你的想法…"></textarea></label>
-            <p style="font-size:.925rem;line-height:1.6">留言会公开，删除凭证仅保存在本机。 <a href="https://site.hachile.org/terms/#discussion" target="_blank" rel="noopener noreferrer" style="color:inherit;text-decoration:underline">讨论区使用与隐私说明</a></p>
+            <p class="privacy">留言会公开，删除凭证仅保存在本机。 <a href="https://site.hachile.org/terms/#discussion" target="_blank" rel="noopener noreferrer">讨论区使用与隐私说明</a></p>
             <div id="discussion-turnstile"></div><div class="discussion-form-actions"><button class="button primary" type="submit">发布</button><button class="button quiet" id="cancel-reply" type="button" hidden>取消回复</button></div>
             <p class="discussion-form-status" id="discussion-form-status" role="status"></p>
           </form></div>
@@ -117,6 +199,7 @@
         </div>
       </section>
       <details class="changelog" id="changelog"><summary><span><strong>Changelog</strong><small>HACHILE.ORG</small></span><span class="changelog-toggle">展开查看更新日志</span></summary><div class="changelog-body">
+        <div class="release"><div><strong>v2.0</strong><time datetime="2026-12-28">2026 / 12 / 28</time></div><div><h4>Gunpowder Central 2.0 上线</h4><p>在 home.hachile.org 看上海像素街景随明暗模式切换，试玩《最后一班嘉松线》，读一篇斜拉桥实验笔记。按 Ctrl + K 搜索站点和社群，也可以问右下角的 Hachi。中英文桌面版和手机版同步更新。</p></div></div>
         <div class="release"><div><strong>v1.43.15</strong><time datetime="2026-12-27">2026 / 12 / 27</time></div><div><h4>开发项目页收录帧序 Studio</h4><p>在 dev.hachile.org 查看帧序的实机界面和源码。输入选题或导入讲稿，逐镜修改旁白、试听中文配音，再在 Windows 本机导出带字幕的横屏或竖屏视频。</p></div></div>
         <div class="release"><div><strong>v1.43.14</strong><time datetime="2026-12-27">2026 / 12 / 27</time></div><div><h4>《站长：1998—2026》上线开发项目页</h4><p>1998 年，九号楼机房里只剩一台旧电脑。你会给毕业生保留账号吗？在 dev.hachile.org 经营一座校园论坛，翻看十年前的回帖，走向九种结局之一。游戏也可下载到本地离线游玩。</p></div></div>
         <div class="release"><div><strong>v1.43.13</strong><time datetime="2026-12-27">2026 / 12 / 27</time></div><div><h4>开发项目页收录拾简工具箱</h4><p>在 dev.hachile.org 查看拾简工具箱的源码，或下载 Windows 版。十个本地工具可以比对名单、绘制实验图、核验备份，也能把单双周课表导入日历。每项都附有样例。</p></div></div>
@@ -284,28 +367,27 @@
         <div class="release"><div><strong>v1.0.0</strong><time datetime="2026-09-23">2026 / 09 / 23</time></div><div><h4>第一个正式版</h4><p>Hachile.org 个人站群的第一个正式版。Home 采用深色文档式布局，汇总个人介绍、站点导航、常用资源、社群资料、联系方式和讨论入口。</p></div></div>
         <p class="changelog-note">最早的版本已转移至 <a href="http://old.hachile.org/">old.hachile.org</a>。</p>
       </div></details>
-      <footer class="footer"><span>© 2026 GPDdev · Gunpowder Central</span><span>Version 1.43.15 <i>/</i> <a href="#top">返回顶部</a></span></footer>
+      <footer class="footer">
+        <span>© 2026 GPDdev · Gunpowder Central</span>
+        <a href="https://hachile.org/">visit hachile.org</a>
+        <a href="#top">返回顶部</a>
+      </footer>
     </main>
   </div>
+
+  <dialog class="search" aria-label="搜索本站">
+    <div class="search-bar">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 10a8 8 0 1 1-16 0 8 8 0 1 1 16 0M16 16l6 6"/></svg>
+      <input type="search" aria-label="搜索本站" autocomplete="off" placeholder="搜作品、文章、网站、群名或账号" autofocus>
+      <button type="button" aria-label="关闭搜索"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M5 19 19 5"/></svg></button>
+    </div>
+    <div class="results"></div>
+    <p role="status"></p>
+  </dialog>
   <div class="toast" aria-live="polite"></div>
-  <script src="/assets/app.js"></script>
-  <script src="/assets/discussion.js" defer></script>
-  <script>
-    const themeButton = document.querySelector('.theme-toggle');
-    function updateThemeButton() {
-      const light = document.documentElement.dataset.theme === 'light';
-      themeButton.firstChild.textContent = light ? '☀ ' : '◐ ';
-      themeButton.querySelector('span').textContent = document.documentElement.lang === 'en' ? (light ? 'Light mode' : 'Dark mode') : (light ? '亮色模式' : '暗色模式');
-    }
-    themeButton.addEventListener('click', () => {
-      const next = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
-      document.documentElement.dataset.theme = next;
-      localStorage.setItem('home-theme', next);
-      updateThemeButton();
-      document.dispatchEvent(new Event('home-theme-change'));
-    });
-    updateThemeButton();
-  </script>
+  <script src="/assets/app.js?v=2.0"></script>
+  <script src="/assets/shanghai.js?v=2.0" defer></script>
+  <script src="/assets/discussion.js?v=2.0" defer></script>
   <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"3c0896dc45254390b07fa67a037d1e5d"}'></script>
   <script defer src="https://site.hachile.org/guide/embed-v1.js" integrity="sha384-Jwi9i9OC1APZ2h+zSwaFtfD6y4o9ZO8B/gTj1KJpLCWQmmEM4Kt9HVjHb44LIB/c" crossorigin="anonymous" referrerpolicy="origin"></script>
 </body>
