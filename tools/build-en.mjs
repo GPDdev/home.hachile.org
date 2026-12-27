@@ -1,6 +1,8 @@
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const translations = {
+  "《站长：1998—2026》上线开发项目页": "BBS Sysop 1998–2026 is now playable on Dev",
+  "1998 年，九号楼机房里只剩一台旧电脑。你会给毕业生保留账号吗？在 dev.hachile.org 经营一座校园论坛，翻看十年前的回帖，走向九种结局之一。游戏也可下载到本地离线游玩。": "It’s 1998, and one old computer is left in the lab. Will you keep accounts for graduates? Run a campus forum on dev.hachile.org, revisit decade-old threads and discover nine possible endings. The game is in Chinese and is also available as an offline download.",
   "开发项目页收录拾简工具箱": "Shijian Toolkit joins the project gallery",
   "在 dev.hachile.org 查看拾简工具箱的源码，或下载 Windows 版。十个本地工具可以比对名单、绘制实验图、核验备份，也能把单双周课表导入日历。每项都附有样例。": "Visit dev.hachile.org for the source code or the Windows download. Ten local tools let you compare rosters, plot lab data, verify backups, and export alternating class weeks to a calendar. Each tool includes sample files.",
   "《最后一班嘉松线》上线 Dev": "Last Bus on the Jiasong Line is now on Dev",
