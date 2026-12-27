@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1016">
+  <meta name="description" content="Gunpowder 的個人首頁，收錄作品、文章、常用網站、社群、聯絡方式與討論區。">
+  <link rel="alternate" hreflang="zh-CN" href="https://home.hachile.org/m/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://home.hachile.org/m/fz/">
+  <link rel="alternate" hreflang="en" href="https://home.hachile.org/m/en/">
+  <link rel="alternate" hreflang="ja" href="https://home.hachile.org/m/ja/">
+  <link rel="alternate" hreflang="ko" href="https://home.hachile.org/m/ko/">
+  <link rel="alternate" hreflang="de" href="https://home.hachile.org/m/de/">
+  <link rel="alternate" hreflang="fr" href="https://home.hachile.org/m/fr/">
+  <link rel="alternate" hreflang="it" href="https://home.hachile.org/m/it/">
+  <title>Gunpowder Central</title>
+  <link rel="icon" type="image/png" href="/火药.png">
+  <link rel="stylesheet" href="/assets/home.css?v=2.0.1">
+  <script>
+    try {
+      document.documentElement.dataset.theme = localStorage.getItem('home-theme') === 'light' ? 'light' : 'dark';
+    } catch { document.documentElement.dataset.theme = 'dark'; }
+  </script>
+</head>
+<body id="top" class="mobile-page">
+  <a class="skip" href="#main">跳至主要內容</a>
+  <aside class="sidebar">
+    <a class="brand" href="#top"><img src="/火药.png" width="46" height="46" alt=""><span><b>Gunpowder Central</b><small>home.hachile.org</small></span></a>
+    <nav class="side-nav" aria-label="主選單">
+      <a href="#top" aria-current="location"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10 12 3l9 7v10H15v-7H9v7H3Z"/></svg>首頁</a>
+      <a href="#featured"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 22 7v10l-10 5-10-5V7z M2 7l10 5 10-5M12 12v10M7 4.5 17 9.5"/></svg>作品</a>
+      <a href="#about"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21a9 7 0 0 1 18 0 M12 3a4 4 0 1 0 .01 0"/></svg>關於我</a>
+      <a href="#groups-school"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 20a7 6 0 0 1 14 0M9 4a3.5 3.5 0 1 0 .001 0M16 4a3.5 3.5 0 0 1 0 7M17 14q5 1.5 5 6"/></svg>社群</a>
+      <a href="#contact"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3z M3 6l9 7 9-7"/></svg>聯絡</a>
+      <a href="#discussion"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 16a3 3 0 0 1-3 3h-7l-6 3V6a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3zM8 9h8m-8 4h5"/></svg>留言</a>
+    </nav>
+    <div class="util">
+      <a href="https://github.com/GPDdev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 22v-3Q2 19 2 11q0-2 2-4Q3 4 4 2q3 0 5 2 3-1 6 0 2-2 5-2 1 2 0 5 2 2 2 4 0 8-6 8v3M8 21q-4 1-6-3"/></svg>GitHub</a>
+    </div>
+    <div class="settings">
+      <button class="search-trigger" type="button" aria-label="搜尋本站" aria-keyshortcuts="Control+k Meta+k" aria-haspopup="dialog" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 10a8 8 0 1 1-16 0 8 8 0 1 1 16 0M16 16l6 6"/></svg><span>搜尋本站</span><kbd>Ctrl K</kbd></button>
+      <button class="theme-toggle" type="button" aria-label="切換淺色或深色模式"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 0 .01 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5m13 13L20 20M4 20l1.5-1.5m13-13L20 4"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15a9 9 0 0 1-11-12 9 9 0 1 0 11 12Z"/></svg><span>淺色模式</span></button>
+      <!-- language:start --><label class="locale" title="切換語言"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.5" ry="9.5"/><path d="M2.5 12h19"/></svg><span>繁體中文</span><svg aria-hidden="true" viewBox="0 0 12 12"><path d="m2 4 4 4 4-4"/></svg><select aria-label="切換語言"><option lang="zh-CN" value="/m/">简体中文</option><option lang="zh-Hant" value="/m/fz/" selected>繁體中文</option><option lang="en" value="/m/en/">English</option><option lang="ja" value="/m/ja/">日本語</option><option lang="ko" value="/m/ko/">한국어</option><option lang="de" value="/m/de/">Deutsch</option><option lang="fr" value="/m/fr/">Français</option><option lang="it" value="/m/it/">Italiano</option></select></label><!-- language:end -->
+    </div>
+  </aside>
+
+  <div class="site-shell">
+    <main class="content" id="main" tabindex="-1">
+      <header class="hero">
+        <canvas class="hero-art" aria-hidden="true"></canvas>
+        <div class="hero-copy">
+          <div class="kicker">HELLO, INTERNET</div>
+          <h1>你好，我是<span>Gunpowder</span></h1>
+          <p>我在同濟大學學習機器人技術，關注具身智慧與世界模型。<br> 課餘寫程式、做遊戲，也經營著 100 多個社群。</p>
+          <a class="terminal button primary" href="https://terminal.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 5 7 7-7 7m8 0h8"/></svg>Terminal Me</a>
+        </div>
+      </header>
+
+      <div class="shortcuts">
+        <a href="https://blog.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h9M4 4v16h16v-9M9 15l1-4L19 2l3 3-9 9zM16 5l3 3"/></svg><b>Blog</b><small>文章與筆記</small></a>
+        <a href="https://dev.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></svg><b>Dev</b><small>開發專案</small></a>
+        <a href="https://research.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M7 21v-3M5 15h9M11 2l5 2-4 9-5-2zM16 9c7 2 5 12-3 12M9 12l-1 2"/></svg><b>Research</b><small>研究經歷</small></a>
+        <a href="#my-sites"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg><b>常用網站</b></a>
+      </div>
+
+      <section id="featured">
+        <div class="head"><h2>精選作品</h2><small>SELECTED WORK</small><a href="https://dev.hachile.org/">更多專案</a></div>
+        <div class="works">
+          <a href="https://dev.hachile.org/games/last-bus/">
+            <figure><img src="/assets/featured/last-bus.jpg" alt="雨夜中的嘉松線末班車"></figure>
+            <small class="kind">網頁遊戲 / 線上試玩</small>
+            <h3>最後一班嘉松線</h3>
+            <p>23:47，你在空無一人的末班車上醒來。雨還在下，電話響了。</p>
+          </a>
+          <a href="https://blog.hachile.org/posts/apriltag-bridge-deflection/">
+            <figure><img src="/assets/featured/bridge.webp" alt="用桐木條和蠟線搭出的雙塔斜拉橋模型"></figure>
+            <small class="kind">實驗筆記 / 電腦視覺</small>
+            <h3>用 AprilTag 觀察輕量化斜拉橋的撓度</h3>
+            <p>車過橋時，橋面往下彎了多少？我們搭了一座 1.6 公尺長的橋，從影片裡量了量。</p>
+          </a>
+        </div>
+      </section>
+
+      <section class="page-section" id="writing">
+        <div class="head"><h2>文章選讀</h2><small>WRITING</small><a href="https://blog.hachile.org/">全部文章</a></div>
+        <div class="stories">
+          <a href="https://blog.hachile.org/posts/mtr-fare-gate-ergonomics/"><span>人因工程</span><strong>排到港鐵閘機前，乘客知道可以用哪些方式付款嗎？</strong><time datetime="2026-07-24">2026 / 07 / 24</time></a>
+          <a href="https://blog.hachile.org/posts/openloong-walking-simulation/"><span>機器人</span><strong>人形機器人如何在模擬環境中保持平衡？</strong><time datetime="2026-06-01">2026 / 06 / 01</time></a>
+          <a href="https://blog.hachile.org/posts/a-wire-a-card-and-a-key/"><span>校園隨筆</span><strong>一根鐵絲撈回的飯卡和鑰匙</strong><time datetime="2025-12-18">2025 / 12 / 18</time></a>
+        </div>
+      </section>
+
+      <section class="page-section" id="about">
+        <div class="head"><h2>自我介紹</h2><small>ABOUT ME</small></div>
+        <div class="intro-panel">
+          <div>
+            <h3>從小鎮做題家和 OIer，<br>到機器人與具身智慧的探索者。</h3><p>高中選修物理、化學和生物，也熱愛政治、歷史和地理。現在就讀同濟大學機器人專業，正在探索具身智慧、世界模型等研究方向。從 2020 年起，我就用 Gunpowder 這個網名和頭像。除此之外，我還有十幾個不同的網路身分，如今都收在 Hachile 網站裡。</p>
+            <div class="subsection" id="interests"><h3>興趣與方向 <small>INTERESTS</small></h3><p>喜歡歷史、時事和人文地理。</p><p>偶爾玩音樂遊戲、P 社遊戲和 io 小遊戲。</p><p>也對軍事、城市規劃、哲學、軌道交通、板繪與作曲感興趣。</p></div>
+          </div>
+          <ol class="journey">
+            <li><small>2020</small><strong>開始使用 Gunpowder</strong></li>
+            <li><small>中學</small><strong>資訊學競賽</strong></li>
+            <li><small>2025</small><strong>同濟大學</strong><span>國豪書院未來技術班（機器人方向）</span></li>
+            <li><small>現在</small><strong>具身智慧、世界模型</strong><span>經營著 100 多個網路社群</span></li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="page-section" id="my-sites">
+        <div class="head"><h2>我的常用網站</h2><small>MY WEBSITES</small></div>
+        <p class="lead">我自己寫的、負責維護的，或是經常造訪的網站。</p>
+        <div class="subsection"><h3>個人網站 <small>HACHILE NETWORK</small></h3><div class="site-grid">
+          <a href="https://blog.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h9M4 4v16h16v-9M9 15l1-4L19 2l3 3-9 9zM16 5l3 3"/></svg><strong>Blog</strong><small>文章與筆記</small><span>blog.hachile.org</span></a>
+          <a href="https://dev.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></svg><strong>Dev</strong><small>開發專案</small><span>dev.hachile.org</span></a>
+          <a href="https://gpddev.forkfolio.dev/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v17H5zM9 3v17M12 8h4m-4 4h3"/></svg><strong>Forkfolio</strong><small>開發專案展示</small><span>gpddev.forkfolio.dev</span></a>
+          <a href="https://research.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M7 21v-3M5 15h9M11 2l5 2-4 9-5-2zM16 9c7 2 5 12-3 12M9 12l-1 2"/></svg><strong>Research</strong><small>研究與作品</small><span>research.hachile.org</span></a>
+          <a href="https://tools.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16v12H4zM9 8V4h6v4M4 12h16M10 12v2h4v-2"/></svg><strong>Tools</strong><small>常用線上工具</small><span>tools.hachile.org</span></a>
+          <a href="https://status.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h5l3-8 4 16 3-8h5"/></svg><strong>Hachile Status</strong><small>各站運作狀態、網站目錄與更新紀錄</small><span>status.hachile.org</span></a>
+        </div></div>
+        <div class="subsection" id="my-projects"><h3>社群與工具 <small>PROJECTS & TOOLS</small></h3><div class="resource-list">
+          <a href="https://ghc.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5zM6 11v6q6 5 12 0v-6M22 9v8"/></svg><strong>GHC</strong><span>國豪相關網站</span><small>ghc.hachile.org</small></a>
+          <a href="https://iasrcloud.streamlit.app/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12l8-8M14 3a9 9 0 1 0 7 7M12 7a5 5 0 1 0 5 5"/></svg><strong>IASR Cloud</strong><span>綜合空情識別系統網頁版</span><small>iasrcloud.streamlit.app</small></a>
+          <a href="https://news.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h14v15q0 2 2 2H5q-2 0-2-2zM17 9h4v10q0 2-2 2M7 8h6M7 12h6M7 16h3"/></svg><strong>HACH News</strong><span>AI 早報與 HACH 日報</span><small>news.hachile.org</small></a>
+        </div></div>
+      </section>
+
+      <section class="page-section" id="groups-school">
+        <div class="head"><h2>我的社群</h2><small>COMMUNITIES</small></div>
+        <p class="lead">我創立並經營 100 多個網路社群，觸及超過 10,000 名學生和 100,000 名網友。</p>
+        <div class="group-grid" id="group-list">
+          <button class="group-card copy-card" data-copy="1093103829"><strong>Gunpowder Central</strong><span>1093103829 點選複製</span></button>
+          <div class="group-card"><strong>同濟大學國豪書院 25 級學生群</strong><span>暫不開放加入</span></div>
+          <button class="group-card copy-card" data-copy="959672765"><strong>同濟國豪聯誼會</strong><span>959672765 點選複製</span></button>
+          <button class="group-card copy-card" data-copy="1103021149"><strong>同濟 AI 與大模型交流群</strong><span>1103021149 點選複製</span></button>
+          <button class="group-card copy-card" data-copy="1048413641"><strong>香港理工大學研學交換互助群</strong><span>1048413641 點選複製</span></button>
+          <button class="group-card copy-card" data-copy="275358079"><strong>數學建模競賽交流與組隊群</strong><span>275358079 點選複製</span></button>
+          <button class="group-card copy-card" data-copy="612716470"><strong>同濟國豪競賽信息交流與組隊群</strong><span>612716470 點選複製</span></button>
+          <button class="group-card copy-card" data-copy="1056591162"><strong>銅陵同濟校友會</strong><span>1056591162 點選複製</span></button>
+          <button class="group-card copy-card" data-copy="1079121860"><strong>主義主義哲學研究中心</strong><span>1079121860 點選複製</span></button>
+          <button class="group-card copy-card" data-copy="956114875"><strong>XCPC 集訓營</strong><span>956114875 點選複製</span></button>
+          <button class="group-card copy-card" data-copy="1059689430"><strong>同濟未來技術學院交流群</strong><span>1059689430 點選複製</span></button>
+          <button class="group-card copy-card" data-copy="812158779"><strong>同濟安徽同學群</strong><span>812158779 點選複製</span></button>
+          <button class="group-card copy-card" data-icon="🤖" data-copy="984780741"><strong>濟星公社 J-Star Commune</strong><span>984780741 點選複製</span></button>
+          <button class="group-card copy-card" data-icon="🤖" data-copy="1101135584"><strong>同舟共濟會</strong><span>1101135584 點選複製</span></button>
+          <button class="group-card copy-card" data-icon="🤖" data-copy="1058537029"><strong>長三角大學生交流群</strong><span>1058537029 點選複製</span></button>
+          <button class="group-card copy-card" data-icon="🤖" data-copy="1031490587"><strong>銅陵學生交流群</strong><span>1031490587 點選複製</span></button>
+          <button class="group-card copy-card" data-icon="🤖" data-copy="1025032254"><strong>HTML 學習交流群</strong><span>1025032254 點選複製</span></button>
+          <button class="group-card copy-card" data-icon="🤖" data-copy="742369846"><strong>Minecraft 好望角服務器交流群</strong><span>742369846 點選複製</span></button>
+          <button class="group-card copy-card" data-icon="🤖" data-copy="934139029"><strong>同濟體育鍛煉群</strong><span>934139029 點選複製</span></button>
+          <button class="group-card copy-card" data-icon="🤖" data-copy="972970419"><strong>俄烏衝突交流群</strong><span>972970419 點選複製</span></button>
+          <button class="group-card copy-card" data-icon="🤖" data-copy="567832207"><strong>OIer 集訓交流群</strong><span>567832207 點選複製</span></button>
+          <button class="group-card copy-card" data-icon="🎒" data-copy="1013781138"><strong>西安交通大學少年班備考群</strong><span>1013781138 點選複製</span></button>
+          <button class="group-card copy-card" data-icon="🎒" data-copy="751079198"><strong>中科大少年班備考交流群</strong><span>751079198 點選複製</span></button>
+          <a class="group-card featured" href="https://groups.hachile.org/"><strong>查看所有社群</strong><span>groups.hachile.org</span></a>
+        </div>
+        <button type="button" class="more" aria-expanded="false" aria-controls="group-list" hidden>展開全部 23 個群組</button>
+      </section>
+
+      <section class="page-section" id="contact">
+        <div class="head"><h2>聯絡方式</h2><small>CONTACT</small></div>
+        <p class="lead">歡迎交換友情連結，謝謝喵 QAQ</p>
+        <div class="contact-grid"><button class="contact-card copy-card" data-copy="1213956808"><img loading="lazy" src="/assets/social/qq.svg" alt=""><span>QQ</span><strong>1213956808</strong><small>點選複製號碼</small></button><button class="contact-card copy-card" data-copy="gpddev"><img loading="lazy" src="/assets/social/wechat.svg" alt=""><span>微信</span><strong>gpddev</strong><small>點選複製微信號</small></button><a class="contact-card" href="mailto:hejiale.ai@outlook.com"><img loading="lazy" src="/assets/social/outlook.svg" alt=""><span>EMAIL</span><strong>hejiale.ai@outlook.com</strong><small>寄送郵件</small></a></div>
+        <div class="subsection" id="social"><h3>社群媒體 <small>SOCIAL</small></h3><div class="social-grid" id="social-list">
+          <a href="https://space.bilibili.com/535607835"><img loading="lazy" src="/assets/social/bilibili.png" alt="">Bilibili</a>
+          <a href="https://www.zhihu.com/people/gunpowder-92"><img loading="lazy" src="/assets/social/zhihu.png" alt="">知乎</a>
+          <a href="https://f.yourtj.de/u/61"><img loading="lazy" src="/assets/social/yourtj.png" alt="">YourTJ</a>
+          <a href="https://github.com/GPDdev"><img loading="lazy" src="/assets/social/github.svg" alt="">GitHub</a>
+          <a href="https://x.com/GPDdev" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="/assets/social/x.png" alt=""><span class="social-text"><strong>X / Twitter</strong><small>@GPDdev</small></span></a>
+          <a href="https://www.instagram.com/Gpdinst/"><img loading="lazy" src="/assets/social/instagram.png" alt="">Instagram</a>
+          <a href="https://www.reddit.com/u/Gunpowderedd"><img loading="lazy" src="/assets/social/reddit.png" alt="">Reddit</a>
+          <a href="https://steamcommunity.com/profiles/76561199868768518"><img loading="lazy" src="/assets/social/steam.png" alt="">Steam</a>
+          <a href="https://www.luogu.com.cn/user/316855"><img loading="lazy" src="/assets/social/luogu.png" alt="">洛谷</a>
+          <a href="https://www.cnblogs.com/gunpowder/"><img loading="lazy" src="/assets/social/cnblogs.svg" alt="">博客園</a>
+          <button class="copy-card" data-copy="42283614369"><img loading="lazy" src="/assets/social/xiaohongshu.svg" alt="">小紅書號：42283614369</button>
+          <button class="copy-card" data-copy="79492713231"><img loading="lazy" src="/assets/social/douyin.png" alt="">抖音號：79492713231</button>
+          <a href="https://t.me/anontjer" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="/assets/social/telegram.svg" alt=""><span class="social-text"><strong>Telegram</strong><small>t.me/anontjer</small></span></a>
+          <a href="https://vk.ru/id763045144" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="/assets/social/vk.png" alt=""><span class="social-text"><strong>VK</strong><small>vk.ru/id763045144</small></span></a>
+          <a href="https://www.youtube.com/@Gunpowderytb" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="/assets/social/youtube.png" alt=""><span class="social-text"><strong>YouTube</strong><small>@Gunpowderytb</small></span></a>
+          <a href="https://www.facebook.com/profile.php?id=61579197617564" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="/assets/social/facebook.png" alt=""><span class="social-text"><strong>Facebook</strong><small>61579197617564</small></span></a>
+          <a href="https://www.threads.com/@gpdinst" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="/assets/social/threads.png" alt=""><span class="social-text"><strong>Threads</strong><small>@gpdinst</small></span></a>
+        </div>
+          <button type="button" class="more" aria-expanded="false" aria-controls="social-list" hidden>展開所有社群媒體</button>
+        </div>
+      </section>
+
+      <section class="page-section" id="identities">
+        <div class="head"><h2>其他身分</h2><small>IDENTITIES</small></div>
+        <p class="lead">我在不同社群和專案裡使用的其他帳號。</p>
+        <div class="identity-list"><button class="identity-item copy-card" data-icon="💻" data-copy="3696952445"><span>GPDdev</span><strong>讓資訊流動！</strong><small>QQ 3696952445 點選複製</small></button><button class="identity-item copy-card" data-icon="🧠" data-copy="3783862560"><span>TJAI Admin</span><strong>同濟 AI 大模型交流群管理員</strong><small>QQ 3783862560 點選複製</small></button><button class="identity-item copy-card" data-icon="🤖" data-copy="4017722384"><span>hachile bot</span><strong>QQ 官方 Bot</strong><small>QQ 4017722384 點選複製</small></button><button class="identity-item copy-card" data-icon="🛡️" data-copy="2472813533"><span>小五</span><strong>社群管理 Bot</strong><small>QQ 2472813533 點選複製</small></button><a class="identity-item" data-icon="❓️" href="https://id.hachile.org/"><span>？？？</span><strong>還有更多尚未解鎖……</strong><small>id.hachile.org</small></a></div>
+        <p class="community-more">查看機器人帳號請前往 <a href="https://bot.hachile.org/">bot.hachile.org</a></p>
+      </section>
+
+      <section class="page-section discussion" id="discussion">
+        <div class="head"><h2>來聊聊？</h2><small>DISCUSSION</small></div>
+        <p class="lead">想給網站提建議、聊聊專案、交換友情連結，或只是打個招呼，都可以直接在這裡發文，無需註冊。暱稱和內容會公開，刪除金鑰只會留在這個瀏覽器裡。</p>
+        <div class="discussion-grid">
+          <div class="discussion-composer"><h3 id="discussion-form-title">發表新主題</h3><p id="reply-target" hidden></p><form id="discussion-form">
+            <label>暱稱 <input name="author" required minlength="2" maxlength="32" autocomplete="nickname" placeholder="怎麼稱呼你？"></label>
+            <label id="topic-title-field">標題 <input name="title" required minlength="4" maxlength="100" placeholder="想聊些什麼？"></label>
+            <label>內容 <textarea name="body" required minlength="2" maxlength="2000" rows="5" placeholder="寫下你的想法…"></textarea></label>
+            <p class="privacy">留言會公開，刪除憑證只會儲存在本機。 <a href="https://site.hachile.org/terms/#discussion" target="_blank" rel="noopener noreferrer">討論區使用與隱私說明</a></p>
+            <div id="discussion-turnstile"></div><div class="discussion-form-actions"><button class="button primary" type="submit">發表</button><button class="button quiet" id="cancel-reply" type="button" hidden>取消回覆</button></div>
+            <p class="discussion-form-status" id="discussion-form-status" role="status"></p>
+          </form></div>
+          <div class="discussion-board"><div class="discussion-board-head"><h3 id="discussion-board-title">最近的討論</h3><button id="discussion-refresh" type="button">重新整理</button></div><p id="discussion-status" role="status">正在載入討論…</p><div id="discussion-threads"></div><div id="discussion-detail" hidden></div></div>
+        </div>
+      </section>
+      <details class="changelog" id="changelog"><summary><span><strong>更新紀錄</strong><small>HACHILE.ORG</small></span><span class="changelog-toggle">展開查看更新紀錄</span></summary><div class="changelog-body">
+        <div class="release"><div><strong>v2.0.1</strong><time datetime="2026-12-28">2026 / 12 / 28</time></div><div><h4>首頁新增八種語言與點擊特效</h4><p>Home 和 Hachile 入口網站現可切換八種語言。點擊頁面時會閃現像素火花，開啟「減少動態效果」後會自動停用。新版入口網站保留了履歷、個人首頁、Sky 和自我介紹的連結。</p></div></div>
+        <div class="release"><div><strong>v2.0</strong><time datetime="2026-12-28">2026 / 12 / 28</time></div><div><h4>Gunpowder Central 2.0 上線</h4><p>在 home.hachile.org 看上海像素街景隨明暗模式切換，試玩《最後一班嘉松線》，讀一篇斜拉橋實驗筆記。按 Ctrl + K 搜索站點和社群，也可以問右下角的 Hachi。中英文桌面版和手機版同步更新。</p></div></div>
+        <div class="release"><div><strong>v1.43.15</strong><time datetime="2026-12-27">2026 / 12 / 27</time></div><div><h4>開發項目頁收錄幀序 Studio</h4><p>在 dev.hachile.org 查看幀序的實機界面和源碼。輸入選題或導入講稿，逐鏡修改旁白、試聽中文配音，再在 Windows 本機導出帶字幕的橫屏或豎屏視頻。</p></div></div>
+        <div class="release"><div><strong>v1.43.14</strong><time datetime="2026-12-27">2026 / 12 / 27</time></div><div><h4>《站長：1998—2026》上線開發項目頁</h4><p>1998 年，九號樓機房裡只剩一臺舊電腦。你會給畢業生保留賬號嗎？在 dev.hachile.org 經營一座校園論壇，翻看十年前的回帖，走向九種結局之一。遊戲也可下載到本地離線遊玩。</p></div></div>
+        <div class="release"><div><strong>v1.43.13</strong><time datetime="2026-12-27">2026 / 12 / 27</time></div><div><h4>開發項目頁收錄拾簡工具箱</h4><p>在 dev.hachile.org 查看拾簡工具箱的源碼，或下載 Windows 版。十個本地工具可以比對名單、繪製實驗圖、核驗備份，也能把單雙週課表導入日曆。每項都附有樣例。</p></div></div>
+        <div class="release"><div><strong>v1.43.12</strong><time datetime="2026-12-27">2026 / 12 / 27</time></div><div><h4>《最後一班嘉松線》上線 Dev</h4><p>23:47，末班車停在嘉松大學門口，車外的公用電話響了。在 dev.hachile.org 進入這款第一人稱校園恐怖遊戲，沿著線索找回車票，探索三種結局。也可以從 GitHub 下載離線版。</p></div></div>
+        <div class="release"><div><strong>v1.43.11</strong><time datetime="2026-12-27">2026 / 12 / 27</time></div><div><h4>同濟野史新增 1000 則校園掌故</h4><p>颱風天搬到嘉定的學生領到了什麼？校貓受傷後誰送醫？從 1002 份公開資料裡找答案。八個欄目的新條目逐段標註出處，可在本輯按關鍵詞和置信度篩選。</p></div></div>
+        <div class="release"><div><strong>v1.43.10</strong><time datetime="2026-12-27">2026 / 12 / 27</time></div><div><h4>公開資料與聯繫入口更新</h4><p>精簡中英文簡歷和舊文裡的個人資料，調整一篇校園隨筆的標題，停用失效的聯繫入口。終端索引同步更新。</p></div></div>
+        <div class="release"><div><strong>v1.43.9</strong><time datetime="2026-12-27">2026 / 12 / 27</time></div><div><h4>一根鐵絲撈回的飯卡和鑰匙</h4><p>博客新增一篇校園隨筆，記下四位後勤工作人員幫忙打撈飯卡和鑰匙的經過。另按原始文檔的創建時間校正了 11 篇舊稿的歸檔日期。</p></div></div>
+        <div class="release"><div><strong>v1.43.8</strong><time datetime="2026-12-27">2026 / 12 / 27</time></div><div><h4>博客補錄 24 篇舊稿</h4><p>在 blog.hachile.org 翻看大一的數學分析小結、牛津告別信和港鐵閘機調研，也能讀到鋰枝晶模擬、橋樑撓度測量與人形機器人步行實驗。</p></div></div>
+        <div class="release"><div><strong>v1.43.7</strong><time datetime="2026-12-27">2026 / 12 / 27</time></div><div><h4>博客新增 21 篇文章</h4><p>在 blog.hachile.org 讀校園論壇的變遷、畢業音樂會隨筆和清醒夢論文，也可以查看 Transformer、鳶尾花分類等實驗記錄。文章按原稿創建日期歸檔。</p></div></div>
+        <div class="release"><div><strong>v1.43.6</strong><time datetime="2026-12-27">2026 / 12 / 27</time></div><div><h4>工具導航換上星光光標</h4><p>在 tools.hachile.org 移動鼠標，箭頭會拖出一小段星光，卡片邊緣隨指針亮起。點擊頁面會散開彩色星星，點擊收藏星標時則是金色。</p></div></div>
+        <div class="release"><div><strong>v1.43.5</strong><time datetime="2026-12-26">2026 / 12 / 26</time></div><div><h4>社群首頁支持按用途找群</h4><p>在 groups.hachile.org 首頁搜索群名、用途或群號，也可以組合關鍵詞並按分類篩選。重點社群展覽列出同濟 AI 各群的用途，點擊群號即可複製。</p></div></div>
+        <div class="release"><div><strong>v1.43.4</strong><time datetime="2026-12-20">2026 / 12 / 20</time></div><div><h4>小馬國地圖支持八種語言</h4><p>在 sky.hachile.org 點擊地名或城鎮插畫即可打開對應入口。地圖補齊了 56 處地名，雲朵、飛艇和彩虹瀑布有了新動效，列車轉彎時保持車廂原形。左下角可播放、暫停和切換五首歌。</p></div></div>
+        <div class="release"><div><strong>v1.43.3</strong><time datetime="2026-12-16">2026 / 12 / 16</time></div><div><h4>社群圖譜只顯示隱藏數量</h4><p>圖譜和列表在原位置標明已隱藏的 30 個社群，不提供展開入口。搜索、隨機探索和加入圖譜時只顯示其餘 81 個社群。</p></div></div>
+        <div class="release"><div><strong>v1.43.2</strong><time datetime="2026-12-16">2026 / 12 / 16</time></div><div><h4>目錄隱藏條目僅顯示數量</h4><p>站點和群聊目錄在原位置標明隱藏數量，不提供展開或跳轉入口。隱藏項仍計入總數，搜索只匹配公開條目。</p></div></div>
+        <div class="release"><div><strong>v1.43.1</strong><time datetime="2026-12-16">2026 / 12 / 16</time></div><div><h4>同步主頁與終端的展示範圍</h4><p>個人主頁的更新日誌和終端搜索同步調整了站點展示範圍。站點目錄保留完整更新記錄。</p></div></div>
+        <div class="release"><div><strong>v1.43</strong><time datetime="2026-12-16">2026 / 12 / 16</time></div><div><h4>站點與社群目錄調整</h4><p>部分興趣站點和社群默認摺疊，仍計入目錄總數。</p></div></div>
+        <div class="release"><div><strong>v1.42.1</strong><time datetime="2026-12-16">2026 / 12 / 16</time></div><div><h4>整理個人主頁入口與社群圖譜</h4><p>兩版個人主頁精簡了站點和社交賬號入口，終端同步調整目錄和搜索結果。社群圖譜中的部分同好社群默認收起，點擊即可展開。</p></div></div>
+        <div class="release"><div><strong>v1.42</strong><time datetime="2026-12-16">2026 / 12 / 16</time></div><div><h4>同濟維權網上線</h4><p>在 maywind.hachile.org 按主題和進展查閱同濟學生的權益訴求與校方回應。八種語言均可查看原文出處和校內反饋渠道，也可通過五月風電臺 QQ 群投稿。</p></div></div>
+        <div class="release"><div><strong>v1.41</strong><time datetime="2026-12-16">2026 / 12 / 16</time></div><div><h4>同濟健身網上線</h4><p>在 muscle.hachile.org 查詢四個校區的場館開放時間，查看體育課指南和健身技巧，或複製同濟薄肌俱樂部 QQ 群號。網站支持八種語言，登錄 UniGun 可同步收藏。</p></div></div>
+        <div class="release"><div><strong>v1.40</strong><time datetime="2026-12-16">2026 / 12 / 16</time></div><div><h4>濟星公社官網上線</h4><p>在 jstar.hachile.org 複製濟星公社 QQ 群號，或通過邀請鏈接加入 Telegram 群和 Discord 服務器。官網支持八種語言。</p></div></div>
+        <div class="release"><div><strong>v1.39.4</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>UniGun 應用中心聚焦校園服務</h4><p>工作臺默認展示活動日曆、常用工具、同濟野史和國豪書院。應用中心移除個人展示和興趣站點，已移除的應用不再佔用固定名額。</p></div></div>
+        <div class="release"><div><strong>v1.39.3</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>Hachile Vote 支持八種界面語言</h4><p>在 vote.hachile.org 右上角切換簡體中文、繁體中文、英語、日語、韓語、德語、法語或意大利語。分享鏈接保留所選語言，切換語言後仍可查看同一場投票。</p></div></div>
+        <div class="release"><div><strong>v1.39.2</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>Hachile Bench 支持八種語言</h4><p>在 bench.hachile.org 右上角切換簡體中文、繁體中文、英語、日語、韓語、德語、法語和意大利語。切換時保留對比模型與權重，自測記錄按語言分別保存。移除主站、站點目錄和跨站助手入口。</p></div></div>
+        <div class="release"><div><strong>v1.39.1</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>Vote、Ideas 和 Bench 接入 UniGun</h4><p>在工作臺分別授權三個站點，跨設備收藏投票鏈接、創意和模型。選票、合作申請和自測記錄不參與同步。</p></div></div>
+        <div class="release"><div><strong>v1.39</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>Hachile Ideas 創意廣場上線</h4><p>在 ideas.hachile.org 瀏覽六個開發點子，為感興趣的創意投票，也可以提交新點子或申請合作。網站提供八種語言，投稿與申請可在原瀏覽器查看和撤回。</p></div></div>
+        <div class="release"><div><strong>v1.38.1</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>補充投票、社群圖譜和評測榜單的使用說明</h4><p>投票頁說明鏈接可見性和刪除投票的權限，社群圖譜解釋匿名統計與撤回方式，模型榜單註明評分侷限和自測記錄的保存位置。</p></div></div>
+        <div class="release"><div><strong>v1.38</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>個人互聯網博物館上線</h4><p>在 museum.hachile.org 翻看 Gunpowder 從 2020 年起用過的頭像、做過的網站和作品。首批 12 件館藏可按分類或時間軸瀏覽，還能切換對照八月首版主頁與九月存檔。</p></div></div>
+        <div class="release"><div><strong>v1.37</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>Hachile Build 項目開發看板上線</h4><p>在 build.hachile.org 查看九個項目的開發進度、路線圖和更新日誌。可以按步驟試用同濟空教室、同濟組隊廣場和 Hachile Campus，通過郵件或 GitHub 反饋結果。</p></div></div>
+        <div class="release"><div><strong>v1.36</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>友人簿 Hachile Friends 上線</h4><p>在 friends.hachile.org 逛逛友鏈，看看我和夥伴們一起做的三個項目。想交換友鏈的話，可以複製我的站點名片，再發郵件或去主頁留言。</p></div></div>
+        <div class="release"><div><strong>v1.35</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>Hachile Bench 大模型能力排行榜上線</h4><p>在 bench.hachile.org 查看 47 個大模型的七項能力得分，調整權重，最多同時對比四個模型。還可以複製 12 道中文題，在瀏覽器裡給模型的回答打分。</p></div></div>
+        <div class="release"><div><strong>v1.34</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>Hachile Graph 社群關係圖譜上線</h4><p>在 graph.hachile.org 按六個主題瀏覽 111 個公開 QQ 群，搜索群名或切換到社群列表。你可以自願選擇所在的群，為圖譜補充社群間的聯繫，之後可在原瀏覽器修改或撤回。</p></div></div>
+        <div class="release"><div><strong>v1.33.1</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>校訂同濟校園站點的多語種文案</h4><p>補全同濟野史與國豪野史首頁的史料導語和日期翻譯，修正同濟導航英文文案、TJAI 群號複製按鈕和循濟下載二維碼的輔助標籤。</p></div></div>
+        <div class="release"><div><strong>v1.33</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>Hachile Vote 社群投票上線</h4><p>在 vote.hachile.org 發起匿名單選或多選投票，設置截止時間，分享鏈接邀請大家參與。結果可以實時公開，也可以等投票結束後再公佈。</p></div></div>
+        <div class="release"><div><strong>v1.32.1</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>UniGun 接入八個同濟校園站點</h4><p>組隊廣場、機會站、社團志、失物招領、空教室、飯糰和接力支持分別授權、同步收藏。同濟大學模擬器支持手動備份和恢復存檔。</p></div></div>
+        <div class="release"><div><strong>v1.32</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>同濟大學模擬器上線</h4><p>在 tjsim.hachile.org 從新生報到玩到畢業。八個學期裡可以選課、搶課、參加競賽、談戀愛和申請保研。21 個隨機校園事件和你的選擇會影響結局。遊戲支持八種語言，共有 12 種結局。</p></div></div>
+        <div class="release"><div><strong>v1.31.1</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>同濟學生服務新增八種語言入口</h4><p>通過語言菜單訪問簡體中文、繁體中文、英語、日語、韓語、德語、法語和意大利語版本。校園站提供獨立的使用說明，保留原始資料的核對入口。</p></div></div>
+        <div class="release"><div><strong>v1.31</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>同濟飯糰上線</h4><p>在 tjfood.hachile.org 按校區、食堂和預算篩選菜品，打分、記錄實付價格，或從篩選結果裡隨機選一餐。頁面支持八種語言。</p></div></div>
+        <div class="release"><div><strong>v1.30.2</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>Hachile 站群狀態頁改版</h4><p>在 status.hachile.org 按名稱或域名查找站點，查看最近檢查時間、最近 24 次檢查結果，以及故障發生和恢復的時間。</p></div></div>
+        <div class="release"><div><strong>v1.30.1</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>Hachi 接入聊天和校園服務站點</h4><p>在 Gunpowder Chat 網頁版、同濟接力、空教室、社團志、失物招領和機會站可以直接詢問使用方法。Hachi 的對話獨立於 Gunpowder Chat，不讀取聊天記錄和 API 密鑰。</p></div></div>
+        <div class="release"><div><strong>v1.30</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>Hachile 虛擬校園上線</h4><p>在 campus.hachile.org 的六個校區間漫遊，切換鳥瞰圖和總平面圖，查找 120 處中英雙語地標。到圖書館讀博客，去工坊看開發項目，還能下載帶地名索引的校園地圖。</p></div></div>
+        <div class="release"><div><strong>v1.29</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>同濟機會站上線</h4><p>在 opp.hachile.org 查找科研項目、實習崗位和海外交流機會，收藏感興趣的項目，把截止日期加入日曆。網站提供簡體中文、繁體中文、英語、日語、韓語、德語、法語和意大利語八種版本。</p></div></div>
+        <div class="release"><div><strong>v1.28</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>同濟失物招領上線</h4><p>在 lost.hachile.org 按校區、分類和關鍵詞查找失物，發佈尋物或招領啟事，查看可能匹配的物品並私下提交線索。支持簡體中文、繁體中文、英語、日語、韓語、德語、法語和意大利語。</p></div></div>
+        <div class="release"><div><strong>v1.27</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>同濟社團志上線</h4><p>在 club.hachile.org 按興趣、名稱或編號查找 133 個同濟學生社團，收藏心儀的社團，查看招新指南和活動回顧。支持簡體中文、繁體中文、英語、日語、韓語、德語、法語和意大利語。</p></div></div>
+        <div class="release"><div><strong>v1.26</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>同濟接力上線</h4><p>在 relay.hachile.org 按年級、專業和課程查找同濟學習與校園經驗，收藏文章，也可以接著上一屆的分享投稿。首頁和九篇文章提供簡體中文、繁體中文、英語、日語、韓語、德語、法語和意大利語版本。</p></div></div>
+        <div class="release"><div><strong>v1.25</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>同濟空教室上線</h4><p>在 room.hachile.org 查詢 216 間教室和 5 處圖書館自習空間，查看 2026 年秋季學期的部分課表。可收藏常用地點、上報現場空位、評價自習環境，支持八種語言。</p></div></div>
+        <div class="release"><div><strong>v1.24.2</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>像素車站加入自定義光標和滾動動畫</h4><p>打開 2.hachile.org，列車從遠處進站，向下滾動時沿軌道駛出。站點、社群和聯繫方式逐項出現。鼠標在正文、鏈接和按鈕之間移動時會切換像素光標。</p></div></div>
+        <div class="release"><div><strong>v1.24.1</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>同濟組隊廣場支持八種語言</h4><p>點擊 team.hachile.org 頁眉的地球圖標，在簡體中文、繁體中文、英語、日語、韓語、德語、法語和意大利語之間切換。表單和組隊模板隨語言切換，招募和申請保留原文。</p></div></div>
+        <div class="release"><div><strong>v1.24</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>Gunpowder Chat 上線</h4><p>在 chat.hachile.org 填入自己的 API Key，和 Gunpowder 的 AI 分身聊天。消息直髮所選模型服務，也可以下載單文件 HTML 在本地打開。</p></div></div>
+        <div class="release"><div><strong>v1.23</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>UniGun Portal 個人儀表盤上線</h4><p>在 unigun.hachile.org 用通行密鑰創建賬號，管理常用應用和待辦。分別授權同濟活動日曆與 Hachile Tools 後，可以在工作臺查看、同步兩站的收藏。</p></div></div>
+        <div class="release"><div><strong>v1.22.1</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>Hachi 站點助手上線</h4><p>點擊右下角的小機器人，瞭解當前站點、查找文章或詢問使用方法。Hachi 會隨站點換裝，在同一瀏覽器中記住最近 24 輪對話，最長 30 天，隨時可以清空。</p></div></div>
+        <div class="release"><div><strong>v1.22</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>Hachile OS 上線</h4><p>在 os.hachile.org 的像素桌面上打開博客、項目和社群。文件管理器和終端共用站點目錄，還可以聽音樂、寫便箋，找找藏在桌面裡的彩蛋。</p></div></div>
+        <div class="release"><div><strong>v1.21.2</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>各站補充使用條款與隱私說明</h4><p>在留言、地圖標記和郵箱申請前查看公開範圍、資料用途及撤回方式。站點目錄提供中英文說明，校園服務和 AI 示例另附使用須知。</p></div></div>
+        <div class="release"><div><strong>v1.21.1</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>循濟 1.2.0 正式發佈</h4><p>在 tap.hachile.org 查看連點、Wi-Fi 定時和隨步調速的新版界面，下載 Android 安裝包。Android 10 及以上版本可在定時提醒中打開系統面板，確認 Wi-Fi 開關。</p></div></div>
+        <div class="release"><div><strong>v1.21</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>同濟組隊廣場上線</h4><p>在 team.hachile.org 為競賽、科研、大創、創業或課程作業尋找隊友。發佈招募或申請加入隊伍，隊長通過申請後，雙方可查看彼此的聯繫方式。</p></div></div>
+        <div class="release"><div><strong>v1.20</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>Gunpowder Central 像素車站版上線</h4><p>在 2.hachile.org 切換上海的晝夜景色，沿著車站線路瀏覽個人主頁。移動鼠標會留下星光，點擊或輕觸會綻開像素火花。原創配樂《末班車》循環播放，右上角可以暫停。</p></div></div>
+        <div class="release"><div><strong>v1.19.1</strong><time datetime="2026-12-12">2026 / 12 / 12</time></div><div><h4>同濟野史增設四個欄目，刊出八篇專題</h4><p>校刊與廣播、校務與學生參與、學運現場、賽道與車隊四欄收錄 32 則掌故。8 篇專題引用學生報刊、當事人回憶、1947 年《申報》和中外賽會資料，各段附講述者、出處與置信度。</p></div></div>
+        <div class="release"><div><strong>v1.19</strong><time datetime="2026-12-12">2026 / 12 / 12</time></div><div><h4>同濟 AI 大模型交流群官網上線</h4><p>在 tjai.hachile.org 按用途查找五個 QQ 群並複製群號。五群 1137486284 用於商業推廣，社群檔案也加入了官網入口。</p></div></div>
+        <div class="release"><div><strong>v1.18.6</strong><time datetime="2026-12-12">2026 / 12 / 12</time></div><div><h4>新增三個同濟社群</h4><p>在 groups.hachile.org 加入同濟AI大模型交流群五群 1137486284、同濟2060企劃交流群 1138763509、同濟token供應群 1132243706，並在 AI 社群展覽頁補充五群入口。QQ群目錄增至 113 個，網絡社群總數增至 119 個。</p></div></div>
+        <div class="release"><div><strong>v1.18.5</strong><time datetime="2026-12-11">2026 / 12 / 11</time></div><div><h4>同濟野史增補三百則校園掌故與四篇專題</h4><p>新增 300 則同濟校園掌故，引用 282 份中、英、德文資料。四篇專題跟讀交換生的課表、學生提案與答覆、甜愛路的學生刊物和測量學生的畢業設計。</p></div></div>
+        <div class="release"><div><strong>v1.18.4</strong><time datetime="2026-12-11">2026 / 12 / 11</time></div><div><h4>Home 新增 X 社交賬號</h4><p>在 Home 社交媒體的 GitHub 後加入 X 賬號 @GPDdev，指向 x.com/GPDdev，同步中英文和手機版。</p></div></div>
+        <div class="release"><div><strong>v1.18.3</strong><time datetime="2026-12-02">2026 / 12 / 02</time></div><div><h4>新增同濟代課跑腿群</h4><p>在 groups.hachile.org 的校園與興趣分類加入同濟代課跑腿群 1134094213，分類增至 35 個，目錄增至 110 個 QQ 群，網絡社群總數更新為 116 個。</p></div></div>
+        <div class="release"><div><strong>v1.18.2</strong><time datetime="2026-11-30">2026 / 11 / 30</time></div><div><h4>Hachmail 新增英文申請頁</h4><p>在 mail.hachile.org 右上角可切換中英文。英文版地址為 mail.hachile.org/en/，申請表、提交提示和手動申請郵件模板均提供英文。</p></div></div>
+        <div class="release"><div><strong>v1.18.1</strong><time datetime="2026-11-30">2026 / 11 / 30</time></div><div><h4>Hachmail 支持站內提交郵箱申請</h4><p>在 mail.hachile.org 填寫想申請的地址和聯繫郵箱即可提交。申請由 Cloudflare 投遞給維護者，維護者可直接回復申請人。</p></div></div>
+        <div class="release"><div><strong>v1.18</strong><time datetime="2026-11-30">2026 / 11 / 30</time></div><div><h4>Hachmail 開放郵箱申請</h4><p>在 mail.hachile.org 填寫想申請的 @hachile.org 地址，通過自己的郵箱寄出申請。獨立郵箱接入托管後再通知開通安排。</p></div></div>
+        <div class="release"><div><strong>v1.17.12</strong><time datetime="2026-11-30">2026 / 11 / 30</time></div><div><h4>Dev 加入 Hachmail</h4><p>在 dev.hachile.org 加入 Hachmail 網頁郵箱項目，提供中英文介紹、信封主題封面和 mail.hachile.org 入口。同步更新 IASR 倉庫地址，並刷新 21 個項目的 GitHub Star 排序。</p></div></div>
+        <div class="release"><div><strong>v1.17.11</strong><time datetime="2026-11-30">2026 / 11 / 30</time></div><div><h4>Tools 加入 Hachmail</h4><p>在 tools.hachile.org 的辦公與生活欄目加入 Hachmail 郵箱入口，指向 mail.hachile.org。</p></div></div>
+        <div class="release"><div><strong>v1.17.10</strong><time datetime="2026-11-30">2026 / 11 / 30</time></div><div><h4>同濟 AI 大模型交流社群人數更新</h4><p>將 groups.hachile.org 首頁與展覽頁中的同濟AI大模型交流社群人數更新為 3000 人。</p></div></div>
+        <div class="release"><div><strong>v1.17.9</strong><time datetime="2026-11-30">2026 / 11 / 30</time></div><div><h4>Dev 英文版啟用獨立網址</h4><p>英文版可通過 dev.hachile.org/en 直接訪問，語言入口在中英文網址之間切換。刷新或分享鏈接會保持對應語言，並同步更新項目 Star 排序。</p></div></div>
+        <div class="release"><div><strong>v1.17.8</strong><time datetime="2026-11-29">2026 / 11 / 29</time></div><div><h4>同濟野史增補一百則校園掌故</h4><p>新增 100 則校園掌故，收錄吳淞學生運動、校友回憶和學代會提案。各條標明出處和置信度，可從四個欄目閱讀。</p></div></div>
+        <div class="release"><div><strong>v1.17.7</strong><time datetime="2026-11-26">2026 / 11 / 26</time></div><div><h4>同濟野史啟用同舟共濟會手寫標識</h4><p>同濟野史的全站頁首和瀏覽器標籤頁改用“同舟共濟會”五字手寫標識。</p></div></div>
+        <div class="release"><div><strong>v1.17.6</strong><time datetime="2026-11-26">2026 / 11 / 26</time></div><div><h4>同濟校園日曆更名為 Tongji Events</h4><p>在 events.hachile.org 可切換中文、英語、日語和德語，按學院查看競賽與評獎依據，並以所選語言導出日程。</p></div></div>
+        <div class="release"><div><strong>v1.17.5</strong><time datetime="2026-11-26">2026 / 11 / 26</time></div><div><h4>Dev 收錄活動日曆與生辰郵局</h4><p>在 dev.hachile.org 加入 Hachile Events 同濟活動日曆和生辰郵局 Birthday Post，補充雙語介紹與真實界面截圖，並刷新 20 個項目的 GitHub Star 排序。</p></div></div>
+        <div class="release"><div><strong>v1.17.4</strong><time datetime="2026-11-26">2026 / 11 / 26</time></div><div><h4>Tools 收錄十個項目並重整分類</h4><p>在 tools.hachile.org 加入 AI 視頻課堂、同濟野史、生辰郵局等十個項目的 GitHub 入口，將目錄調整為五個欄目，並同步兩處導航。</p></div></div>
+        <div class="release"><div><strong>v1.17.3</strong><time datetime="2026-11-26">2026 / 11 / 26</time></div><div><h4>同濟野史新增六篇學生與校園專題</h4><p>新增三好塢、嘉定班車、醫學院遷漢、兩次學生運動和2022年盒飯風波專題，按具體說法標註講述者、出處與置信度，並增設三個題材入口。</p></div></div>
+        <div class="release"><div><strong>v1.17.2</strong><time datetime="2026-11-26">2026 / 11 / 26</time></div><div><h4>同濟野史改版為專題閱讀</h4><p>以遷校與舊址、食住與通信、社團與舞臺、課堂與街坊四欄重編同濟野史，長文逐段列出來源，可從章節回查事件與原始記錄。</p></div></div>
+        <div class="release"><div><strong>v1.17.1</strong><time datetime="2026-11-25">2026 / 11 / 25</time></div><div><h4>同濟野史新增同舟共濟會群號</h4><p>在同濟野史各頁底部可查看“同濟大學校史、精神與文化交流群 同舟共濟會QQ群1101135584”。</p></div></div>
+        <div class="release"><div><strong>v1.17</strong><time datetime="2026-11-25">2026 / 11 / 25</time></div><div><h4>同濟校園活動與競賽日曆上線</h4><p>在 events.hachile.org 按學院查詢競賽與獎學金評審依據，查看校園活動和報名、比賽時間，收藏日程或訂閱日曆。</p></div></div>
+        <div class="release"><div><strong>v1.16.1</strong><time datetime="2026-11-25">2026 / 11 / 25</time></div><div><h4>Dev 收錄四個新項目</h4><p>在 dev.hachile.org 加入 AI 視頻課堂、同濟野史、AGI Relay 和序鈴 DayChime，補充雙語介紹、配圖與可用入口，並刷新 18 個項目的 GitHub Star 排序。</p></div></div>
+        <div class="release"><div><strong>v1.16</strong><time datetime="2026-11-25">2026 / 11 / 25</time></div><div><h4>Hachile 站群運行狀態頁上線</h4><p>在 status.hachile.org 查看各站點的可訪問性、最近檢查時間和故障記錄，也可以瀏覽 Hachile 的樹形站點目錄、宗旨和更新日誌。</p></div></div>
+        <div class="release"><div><strong>v1.15.1</strong><time datetime="2026-11-25">2026 / 11 / 25</time></div><div><h4>同濟野史增補百則校園掌故</h4><p>同濟野史新增 100 篇校園軼事，收錄吳淞時期的學生生活、四平路的小郵局和學生自制的網絡作品，每篇附有來源和置信度。</p></div></div>
+        <div class="release"><div><strong>v1.14</strong><time datetime="2026-11-25">2026 / 11 / 25</time></div><div><h4>Gunpowder Lab 上線</h4><p>在 1.hachile.org 瞭解 Gunpowder 的研究方向、開發項目和社群，也可以從作品介紹前往博客與其他個人站點。</p></div></div>
+        <div class="release"><div><strong>v1.13</strong><time datetime="2026-11-25">2026 / 11 / 25</time></div><div><h4>同濟野史上線</h4><p>在 tjwild.hachile.org 收錄 19 篇同濟校史與校園軼事，逐段列出 32 份中外來源，提供置信度說明、全文檢索和校史大事記。</p></div></div>
+        <div class="release"><div><strong>v1.12.2</strong><time datetime="2026-11-25">2026 / 11 / 25</time></div><div><h4>國豪野史擴寫與八一風波收錄</h4><p>擴寫 ghc.hachile.org 的33篇現有野史，補充時間節點、經過與史料邊界；依據匿名化群聊新增八一新生群風波，區分原群轉發、反串與道歉文本的傳播。</p></div></div>
+        <div class="release"><div><strong>v1.12.1</strong><time datetime="2026-11-24">2026 / 11 / 24</time></div><div><h4>Dev 補充循濟官網與交流群</h4><p>為 dev.hachile.org 的循濟 TongjiTap 項目加入 tap.hachile.org 官網入口和 QQ 交流群 934139029，同步中英文展示並刷新全部項目的 GitHub Star 排序。</p></div></div>
+        <div class="release"><div><strong>v1.12</strong><time datetime="2026-11-24">2026 / 11 / 24</time></div><div><h4>循濟 TongjiTap 官網發佈</h4><p>在 tap.hachile.org 查看循濟的四個 Android 界面、下載正式版 APK，並查閱點擊編排、音樂調速和 Wi-Fi 切換的使用指南。</p></div></div>
+        <div class="release"><div><strong>v1.11.1</strong><time datetime="2026-11-24">2026 / 11 / 24</time></div><div><h4>首頁加入 Terminal Me 按鈕</h4><p>將 Home 首頁兩個引導按鈕合併為指向 terminal.hachile.org 的 Terminal Me，並將頂部 Dev 入口恢復為 dev.hachile.org，同步中英文和手機版。</p></div></div>
+        <div class="release"><div><strong>v1.11</strong><time datetime="2026-11-24">2026 / 11 / 24</time></div><div><h4>站群命令行終端上線</h4><p>在 terminal.hachile.org 用 Linux 風格命令瀏覽站點目錄、閱讀公開文章和項目、跨站搜索正文，並打開原站與媒體鏈接。</p></div></div>
+        <div class="release"><div><strong>v1.10.22</strong><time datetime="2026-11-23">2026 / 11 / 23</time></div><div><h4>Dev 收錄 hanhua 漢化工具</h4><p>在 dev.hachile.org 加入 hanhua，提供遊戲與影視漢化介紹、《The Question》中文實機截圖和演示站入口，同步中英文文案並刷新 14 個項目的 GitHub Star 排序。</p></div></div>
+        <div class="release"><div><strong>v1.10.18</strong><time datetime="2026-11-23">2026 / 11 / 23</time></div><div><h4>Research 成果索引改版</h4><p>research.hachile.org 首頁採用鋰枝晶模擬圖。八項成果可在索引中展開展示，也可按國家級大創項目或在投論文篩選。</p></div></div>
+        <div class="release"><div><strong>v1.10.16</strong><time datetime="2026-11-23">2026 / 11 / 23</time></div><div><h4>Site 樹主題改版</h4><p>以植物手記風格重做 site.hachile.org，加入可點擊的樹形分組、枝條式站點目錄與年輪更新日誌，保留全部站點入口和宗旨原文，適配手機與鍵盤操作。</p></div></div>
+        <div class="release"><div><strong>v1.10.15</strong><time datetime="2026-11-22">2026 / 11 / 22</time></div><div><h4>Dev 更新 TapLoop 輕循</h4><p>在 dev.hachile.org 將 Tongji TapLoop 的空倉庫佔位更新為 Android 點擊輔助工具介紹，加入真實界面截圖，同步中英文文案並刷新項目 Star 排序。</p></div></div>
+        <div class="release"><div><strong>v1.10.14</strong><time datetime="2026-11-22">2026 / 11 / 22</time></div><div><h4>新增濟莫聚餐群</h4><p>在 groups.hachile.org 的校園與興趣分類加入濟莫聚餐群 1059104967，分類增至 34 個，目錄增至 109 個 QQ 群，網絡社群總數更新為 113 個。</p></div></div>
+        <div class="release"><div><strong>v1.10.13</strong><time datetime="2026-11-22">2026 / 11 / 22</time></div><div><h4>Dev 項目展示重製</h4><p>重製 dev.hachile.org 的項目展示，使用項目截圖與專屬封面；調整項目名單，取消 IASR 置頂，並在每次發佈時更新 GitHub Star、按數量排序。保留中英文切換與手機適配。</p></div></div>
+        <div class="release"><div><strong>v1.10.12</strong><time datetime="2026-11-20">2026 / 11 / 20</time></div><div><h4>CV 補充採訪報道與項目源碼</h4><p>在 cv.hachile.org 增加兩篇採訪與報道入口，為數字孿生、IASR、AegisDrive、座椅壓力分析、高校教師信息系統和鋰枝晶模擬項目補充 GitHub 鏈接，同步中英文頁面。</p></div></div>
+        <div class="release"><div><strong>v1.10.11</strong><time datetime="2026-11-20">2026 / 11 / 20</time></div><div><h4>Tools 增加站內搜索和學習資源</h4><p>將 Bing 搜索改為站內工具篩選，更新導航圖標，並收錄編程、人工智能、科研與校園開發資源。</p></div></div>
+        <div class="release"><div><strong>v1.10.10</strong><time datetime="2026-11-20">2026 / 11 / 20</time></div><div><h4>開發項目入口接入 Forkfolio</h4><p>將 Home 首頁的 Dev 快捷入口指向 gpddev.forkfolio.dev，並在個人站點中新增 Forkfolio 卡片，同步中英文和手機版。</p></div></div>
+        <div class="release"><div><strong>v1.10.9</strong><time datetime="2026-11-19">2026 / 11 / 19</time></div><div><h4>CV 補充大一綜合成績排名</h4><p>在 cv.hachile.org 的個人信息中補充大一階段學院排名前5%、專業排名前10%，並同步英文版。</p></div></div>
+        <div class="release"><div><strong>v1.10.8</strong><time datetime="2026-11-19">2026 / 11 / 19</time></div><div><h4>Tools 收錄 USAddressGen</h4><p>在 tools.hachile.org 的地圖與網絡欄目加入 USAddressGen，提供美國地址測試數據生成入口。</p></div></div>
+        <div class="release"><div><strong>v1.10.7</strong><time datetime="2026-11-10">2026 / 11 / 10</time></div><div><h4>發佈高校有償投票活動記錄</h4><p>在 blog.hachile.org 發佈高校有償投票活動的脫敏記錄，保留活動規則、作者觀察與建議，文章日期為 2026 年 3 月 15 日。</p></div></div>
+        <div class="release"><div><strong>v1.10.6</strong><time datetime="2026-11-10">2026 / 11 / 10</time></div><div><h4>發佈《外川沙行紀》</h4><p>在 blog.hachile.org 發佈《外川沙行紀——致願意追尋寧靜與偉大的我們》，保留正文、四張配圖和圖注，文章日期為 2025 年 11 月 22 日。</p></div></div>
+        <div class="release"><div><strong>v1.10.5</strong><time datetime="2026-11-10">2026 / 11 / 10</time></div><div><h4>發佈未來技術班公眾號停運公告存檔</h4><p>在 blog.hachile.org 存檔《同濟大學未來技術班公眾號將停止運營》，保留原發布日期、正文和配圖。</p></div></div>
+        <div class="release"><div><strong>v1.10.4</strong><time datetime="2026-11-03">2026 / 11 / 03</time></div><div><h4>Research 科研與項目成果頁改版</h4><p>將 research.hachile.org 重做為科研與項目成果展示頁，收錄八項成果，展示職責、技術方法、獎項與國家級大創項目狀態，標註論文在投，並提供九個項目倉庫鏈接與響應式成果目錄。</p></div></div>
+        <div class="release"><div><strong>v1.10.3</strong><time datetime="2026-11-03">2026 / 11 / 03</time></div><div><h4>CV 增加 Research 入口</h4><p>在 cv.hachile.org 的項目經歷中加入 research.hachile.org 入口，並同步中英文頁面。</p></div></div>
+        <div class="release"><div><strong>v1.10.2</strong><time datetime="2026-11-01">2026 / 11 / 01</time></div><div><h4>Tools 收錄 HACH News</h4><p>在 tools.hachile.org 的學習與寫作欄目加入 HACH News，提供 AI 早報與 HACH 日報入口。</p></div></div>
+        <div class="release"><div><strong>v1.10.1</strong><time datetime="2026-11-01">2026 / 11 / 01</time></div><div><h4>Home 加入 HACH News 入口</h4><p>在 Home 的社群與工具欄目加入 news.hachile.org，提供 AI 早報與 HACH 日報歸檔入口，並同步中英文和手機版。</p></div></div>
+        <div class="release"><div><strong>v1.10</strong><time datetime="2026-11-01">2026 / 11 / 01</time></div><div><h4>HACH News 日報歸檔站上線</h4><p>新建 news.hachile.org，提供 AI 早報與 HACH 日報的欄目和日期歸檔，為後續 Muse 自動發佈預留內容格式，支持文字條目、來源鏈接與日報長圖。當前保留空狀態，不發佈示例新聞。</p></div></div>
+        <div class="release"><div><strong>v1.9.9</strong><time datetime="2026-10-31">2026 / 10 / 31</time></div><div><h4>Tools 收錄 TypeBox</h4><p>在 tools.hachile.org 的學習與寫作欄目加入 TypeBox，提供 Markdown 編輯與格式工具入口。</p></div></div>
+        <div class="release"><div><strong>v1.9.8</strong><time datetime="2026-10-30">2026 / 10 / 30</time></div><div><h4>社群卡片連續排列</h4><p>移除 Home 社群分類標題與側邊欄子項，將 23 個群聊和全部社群入口合併為同一個連續網格，保持原有順序與圖標。</p></div></div>
+        <div class="release"><div><strong>v1.9.7</strong><time datetime="2026-10-30">2026 / 10 / 30</time></div><div><h4>主頁社群精選與微信號更新</h4><p>Home 的社群展示精簡為 23 個，更新社群介紹和三個群名，新增高亮的全部社群入口，並將微信號改為 gpddev。</p></div></div>
+        <div class="release"><div><strong>v1.9.6</strong><time datetime="2026-10-30">2026 / 10 / 30</time></div><div><h4>補充社群研究方向</h4><p>在 groups.hachile.org 首頁介紹中加入對社群民主實踐、QQ群正規化與高價值社群建設的研究方向，保留原有段落樣式。</p></div></div>
+        <div class="release"><div><strong>v1.9.5</strong><time datetime="2026-10-26">2026 / 10 / 26</time></div><div><h4>發佈鋰枝晶論文閱讀筆記</h4><p>在 blog.hachile.org 發佈《鋰枝晶三篇論文初步閱讀筆記》，保留相場模型、貝葉斯參數優化、機器學習輔助反向設計的閱讀理解、待學習問題和三篇論文的 DOI 鏈接。</p></div></div>
+        <div class="release"><div><strong>v1.9.4</strong><time datetime="2026-10-25">2026 / 10 / 25</time></div><div><h4>博客首頁精簡與博客園舊文遷移</h4><p>精簡 blog.hachile.org 的導航和首頁標題，縮小個人頭像，將主站入口指向 home.hachile.org，置頂文章改名為《歡迎來到我的博客》；遷移博客園全部 6 篇公開隨筆，保留原始發佈日期、代碼和 4 張插圖。</p></div></div>
+        <div class="release"><div><strong>v1.9.3</strong><time datetime="2026-10-25">2026 / 10 / 25</time></div><div><h4>發佈英國研學感言與牛津遊記</h4><p>在 blog.hachile.org 發佈《英國研學個人感言》和《草坪、彩虹，和一座沒有圍牆的大學》，保留遊記中的兩張風景照片。</p></div></div>
+        <div class="release"><div><strong>v1.9.2</strong><time datetime="2026-10-23">2026 / 10 / 23</time></div><div><h4>新增炒股群</h4><p>在 groups.hachile.org 的校園與興趣分類加入炒股群 1040957207，分類增至 33 個，目錄增至 108 個 QQ 群，網絡社群總數更新為 112 個。</p></div></div>
+        <div class="release"><div><strong>v1.9.1</strong><time datetime="2026-10-18">2026 / 10 / 18</time></div><div><h4>發佈反向傳播與 Transformer 筆記</h4><p>在 blog.hachile.org 發佈反向傳播與 Transformer 學習筆記，保留原文並按反向傳播、詞嵌入、注意力和多層感知器分節排版。</p></div></div>
+        <div class="release"><div><strong>v1.8.11</strong><time datetime="2026-10-18">2026 / 10 / 18</time></div><div><h4>國豪野史增加 QQ 交流群</h4><p>在 ghc.hachile.org 的頁腳及關於頁面公佈國豪野史 QQ 交流群 1109714588。</p></div></div>
+        <div class="release"><div><strong>v1.8.10</strong><time datetime="2026-10-18">2026 / 10 / 18</time></div><div><h4>新增同濟薄肌俱樂部</h4><p>在 groups.hachile.org 的校園與興趣分類加入同濟薄肌俱樂部 1128552670。</p></div></div>
+        <div class="release"><div><strong>v1.8.9</strong><time datetime="2026-10-18">2026 / 10 / 18</time></div><div><h4>發佈視頻異常檢測綜述筆記</h4><p>在 blog.hachile.org 發佈從 DNN 到 MLLM 的視頻異常檢測綜述閱讀筆記，整理方法分類、異常理解和待核對問題。</p></div></div>
+        <div class="release"><div><strong>v1.8.8</strong><time datetime="2026-10-16">2026 / 10 / 16</time></div><div><h4>新增同濟QQbot交流群</h4><p>在 groups.hachile.org 的校園與興趣分類加入同濟QQbot交流群 1128188987，分類增至 31 個，目錄增至 105 個 QQ 群，網絡社群總數更新為 109 個。</p></div></div>
+        <div class="release"><div><strong>v1.8.7</strong><time datetime="2026-10-15">2026 / 10 / 15</time></div><div><h4>補齊 AI 二群群號</h4><p>補齊同濟AI大模型交流二群群號 832504586，同步目錄與展覽頁的複製入口；三群（學術討論群）保留 689315680，四群保留 1127773531，社群總數不變。</p></div></div>
+        <div class="release"><div><strong>v1.8.5</strong><time datetime="2026-10-15">2026 / 10 / 15</time></div><div><h4>確認 AI 學術討論群群號</h4><p>確認 689315680 為同濟AI大模型交流三群（學術討論群），同步目錄和展覽頁；二群群號暫待補充，避免重複使用三群號碼。社群總數不變。</p></div></div>
+        <div class="release"><div><strong>v1.8.4</strong><time datetime="2026-10-15">2026 / 10 / 15</time></div><div><h4>社群分類整理與 AI 群用途更新</h4><p>調整校園與早期社群分類，新增兩個小五代管群，區分 AI 交流、學術討論與同濟內部群。</p></div></div>
+        <div class="release"><div><strong>v1.8.3</strong><time datetime="2026-10-13">2026 / 10 / 13</time></div><div><h4>重點社群展示更新與 AI 群擴展</h4><p>將 groups.hachile.org 的同濟國豪交流社群與同濟AI大模型交流社群均更新為 2000+ 人，補充組成介紹，第三項改為“拭目以待”；收錄 AI 二群和三群，合計 100 個 QQ 群、104 個網絡社群。</p></div></div>
+        <div class="release"><div><strong>v1.8.1</strong><time datetime="2026-10-11">2026 / 10 / 11</time></div><div><h4>新增同濟大學可愛南梁研究中心</h4><p>在 groups.hachile.org 加入同濟大學可愛南梁研究中心 1129801220，目錄增至 97 個 QQ 群，網絡社群總數更新為 101 個。</p></div></div>
+        <div class="release"><div><strong>v1.8</strong><time datetime="2026-10-11">2026 / 10 / 11</time></div><div><h4>同濟賬號證明精簡為獨立站點</h4><p>新建 tj.hachile.org，僅保留生成證明碼和驗證證明碼；不加入校園導航、搜索或其他欄目。複用匿名一次性證明的安全後端，認證待學校批准後開放；站點目錄入口同步調整。</p></div></div>
+        <div class="release"><div><strong>v1.7</strong><time datetime="2026-10-10">2026 / 10 / 10</time></div><div><h4>同濟導航與賬號證明模板上線</h4><p>新建 tongji.hachile.org，參考 USTC 導航整理校園服務、學習與社群入口，加入一次性同濟賬號證明的安全後端模板；正式認證等待學校應用接入批准後開放，並同步收錄到站點目錄。</p></div></div>
+        <div class="release"><div><strong>v1.6.17</strong><time datetime="2026-10-09">2026 / 10 / 09</time></div><div><h4>網絡社群總數更新為 100 個</h4><p>將微信公眾號、Discord 社群、Telegram 群和 QQ 頻道納入 groups.hachile.org 總數統計，合計 96 個 QQ 群與 4 個跨平臺社群。</p></div></div>
+        <div class="release"><div><strong>v1.6.16</strong><time datetime="2026-10-09">2026 / 10 / 09</time></div><div><h4>同濟 AI 大模型交流群人數更新</h4><p>將 groups.hachile.org 首頁與重點社群展覽中的同濟AI大模型交流群展示人數更新為 1000 人。</p></div></div>
+        <div class="release"><div><strong>v1.6.15</strong><time datetime="2026-10-09">2026 / 10 / 09</time></div><div><h4>新增 tongji.qq.life 開發群</h4><p>在 groups.hachile.org 的新增收錄目錄加入 tongji.qq.life開發群 1121262961。</p></div></div>
+        <div class="release"><div><strong>v1.6.13</strong><time datetime="2026-10-09">2026 / 10 / 09</time></div><div><h4>社群介紹格式調整</h4><p>調整 groups.hachile.org 介紹末句的文字與段落樣式。</p></div></div>
+        <div class="release"><div><strong>v1.6.12</strong><time datetime="2026-10-07">2026 / 10 / 07</time></div><div><h4>社群首頁補充個人介紹與宗旨</h4><p>在 groups.hachile.org 開頭加入網絡身份、社群與傳播規模介紹，並補充連接、連續性和自我數字化的個人表達。</p></div></div>
+        <div class="release"><div><strong>v1.6.11</strong><time datetime="2026-10-07">2026 / 10 / 07</time></div><div><h4>社群目錄補充九個 QQ 群</h4><p>在 groups.hachile.org 新增九個 QQ 群，並註明部分群雖已轉讓群主，仍由我實際管理。</p></div></div>
+        <div class="release"><div><strong>v1.6.10</strong><time datetime="2026-10-07">2026 / 10 / 07</time></div><div><h4>新增河大附中 QQ 頻道</h4><p>在 groups.hachile.org 加入河大附中 QQ 頻道，騰訊頻道號 hdfzpd2222。</p></div></div>
+        <div class="release"><div><strong>v1.6.9</strong><time datetime="2026-10-06">2026 / 10 / 06</time></div><div><h4>新增 wplace 交流群</h4><p>在 groups.hachile.org 的新增收錄目錄加入 wplace 交流群 1025330162。</p></div></div>
+        <div class="release"><div><strong>v1.6.8</strong><time datetime="2026-10-06">2026 / 10 / 06</time></div><div><h4>恢復原有中文字體設置</h4><p>撤銷 Home 全站中文字體統一改動，恢復此前的字體搭配；保留個人站點中的 Site 入口。</p></div></div>
+        <div class="release"><div><strong>v1.6.7</strong><time datetime="2026-10-06">2026 / 10 / 06</time></div><div><h4>個人站點加入 Site 並統一中文字體</h4><p>在 Home 的個人站點加入 site.hachile.org，並將全站中文統一為首頁介紹段落所用字體。</p></div></div>
+        <div class="release"><div><strong>v1.6.6</strong><time datetime="2026-10-05">2026 / 10 / 05</time></div><div><h4>其他身份卡片字號調整</h4><p>將 Home 其他身份卡片的說明和 QQ 號碼文字縮小至原大小的 60%，身份名稱保持不變。</p></div></div>
+        <div class="release"><div><strong>v1.6.4</strong><time datetime="2026-10-04">2026 / 10 / 04</time></div><div><h4>社群目錄新增清醒夢交流群</h4><p>在 groups.hachile.org 收錄清醒夢交流群。</p></div></div>
+        <div class="release"><div><strong>v1.6.2</strong><time datetime="2026-10-03">2026 / 10 / 03</time></div><div><h4>社群檔案加入朋友評價</h4><p>在 groups.hachile.org 首頁加入一段 2025 年的群聊評價，並註明當時的建群與活躍群數量。</p></div></div>
+        <div class="release"><div><strong>v1.5.13</strong><time datetime="2026-09-30">2026 / 09 / 30</time></div><div><h4>社群目錄補充國豪26級學生群</h4><p>在 groups.hachile.org 加入同濟大學國豪書院26級學生群，並標註暫不開放加入。</p></div></div>
+        <div class="release"><div><strong>v1.5.10</strong><time datetime="2026-09-28">2026 / 09 / 28</time></div><div><h4>Hachile 宗旨補充連續性</h4><p>在 The Hachile Project 的宗旨中加入維繫舊友聯繫、讓社群關係延續的理念。</p></div></div>
+        <div class="release"><div><strong>v1.5.8</strong><time datetime="2026-09-27">2026 / 09 / 27</time></div><div><h4>社群目錄新增交流群</h4><p>在 groups.hachile.org 補充五個 QQ 交流群。</p></div></div>
+        <div class="release"><div><strong>v1.5.7</strong><time datetime="2026-09-27">2026 / 09 / 27</time></div><div><h4>Hachile Bot 交流群入口</h4><p>在 bot.hachile.org 的 Hachile 卡片中加入 QQ 交流群 822082293，並支持點擊複製群號。</p></div></div>
+        <div class="release"><div><strong>v1.5.3</strong><time datetime="2026-09-27">2026 / 09 / 27</time></div><div><h4>Hachile 宗旨展示</h4><p>在 The Hachile Project 首頁加入網絡身份、社群與連接理念的宗旨說明。</p></div></div>
+        <div class="release"><div><strong>v1.5</strong><time datetime="2026-09-26">2026 / 09 / 26</time></div><div><h4>The Hachile Project 展示頁上線</h4><p>新建 site.hachile.org，彙總 Hachile 站群的站點介紹、訪問入口和 Home 更新日誌。</p></div></div>
+        <div class="release"><div><strong>v1.3.24</strong><time datetime="2026-09-26">2026 / 09 / 26</time></div><div><h4>門戶入口說明補充</h4><p>擴展 Hachile Portal 簡歷與個人主頁入口的說明文字，並適配卡片高度。</p></div></div>
+        <div class="release"><div><strong>v1.3.22</strong><time datetime="2026-09-26">2026 / 09 / 26</time></div><div><h4>Home 卡片排版調整</h4><p>統一常用站點卡片字號與文字間距，並將五張身份卡在桌面端排成一行。</p></div></div>
+        <div class="release"><div><strong>v1.3.21</strong><time datetime="2026-09-26">2026 / 09 / 26</time></div><div><h4>Bot 站點增加部署配置項目</h4><p>在 bot.hachile.org 的機器人展示下方加入 config-for-qq-bot 項目入口。</p></div></div>
+        <div class="release"><div><strong>v1.3.20</strong><time datetime="2026-09-26">2026 / 09 / 26</time></div><div><h4>門戶新增快速瞭解入口</h4><p>在 Hachile Portal 中英文桌面版與手機版增加通往 hachile.org/gunpowder 的入口，並恢復此前誤改的入口說明。</p></div></div>
+        <div class="release"><div><strong>v1.3.13</strong><time datetime="2026-09-26">2026 / 09 / 26</time></div><div><h4>獨立手機版上線</h4><p>新增無側邊欄的中英文手機版頁面，並在左上角站點名稱下方顯示 home.hachile.org。</p></div></div>
+        <div class="release"><div><strong>v1.3.12</strong><time datetime="2026-09-26">2026 / 09 / 26</time></div><div><h4>CV 英文版上線</h4><p>移除 cv.hachile.org 頂部的舊返回入口，改為中英文切換，並新增完整英文簡歷頁面。</p></div></div>
+        <div class="release"><div><strong>v1.3.11</strong><time datetime="2026-09-25">2026 / 09 / 25</time></div><div><h4>社群檔案補充</h4><p>更新 groups.hachile.org 的社群目錄，補充 QQ 群及跨平臺社群入口。</p></div></div>
+        <div class="release"><div><strong>v1.3.10</strong><time datetime="2026-09-25">2026 / 09 / 25</time></div><div><h4>社群與機器人賬號入口補充</h4><p>在社群列表下新增 groups.hachile.org 入口，並在其他身份下新增 bot.hachile.org 入口。</p></div></div>
+        <div class="release"><div><strong>v1.3.9</strong><time datetime="2026-09-25">2026 / 09 / 25</time></div><div><h4>網絡社群檔案上線</h4><p>新建 groups.hachile.org，彙總舊站公開的 QQ 群、微信公眾號名稱，併為三個重點社群製作展覽頁。</p></div></div>
+        <div class="release"><div><strong>v1.3.8</strong><time datetime="2026-09-24">2026 / 09 / 24</time></div><div><h4>門戶頁標題與入口卡片調整</h4><p>為 Hachile Portal 添加中英文歡迎標題，縮小簡介文字，並降低三個入口卡片的高度。</p></div></div>
+        <div class="release"><div><strong>v1.3.7</strong><time datetime="2026-09-24">2026 / 09 / 24</time></div><div><h4>主頁頭像與自我介紹調整</h4><p>縮小並重新定位主頁頭像，移除頭像漸變和角標，更新自我介紹與興趣文字。</p></div></div>
+        <div class="release"><div><strong>v1.3.6</strong><time datetime="2026-09-24">2026 / 09 / 24</time></div><div><h4>入口頁名稱更新</h4><p>將 Hachile 入口頁的中英文桌面版與手機版瀏覽器標籤名稱統一改為 Hachile Portal。</p></div></div>
+        <div class="release"><div><strong>v1.3.4</strong><time datetime="2026-09-24">2026 / 09 / 24</time></div><div><h4>頭像環帶漸變調整</h4><p>保留頭像圖片完整呈現，僅在左側扇環形成從深色到白色的漸變；移動端獨立展示完整頭像。</p></div></div>
+        <div class="release"><div><strong>v1.3.3</strong><time datetime="2026-09-24">2026 / 09 / 24</time></div><div><h4>CV 頁面主頁入口調整</h4><p>將 cv.hachile.org 頁腳的個人主頁鏈接更新為 home.hachile.org。</p></div></div>
+        <div class="release"><div><strong>v1.3.2</strong><time datetime="2026-09-24">2026 / 09 / 24</time></div><div><h4>入口頁文字調整</h4><p>移除 Hachile 中文入口頁桌面版和手機版的頂部標識文字。</p></div></div>
+        <div class="release"><div><strong>v1.3.1</strong><time datetime="2026-09-24">2026 / 09 / 24</time></div><div><h4>圖標與頭像細節調整</h4><p>頭像沿圓周漸隱，更新聯繫方式和社交平臺圖標，並補充社群入口。</p></div></div>
+        <div class="release"><div><strong>v1.3.0</strong><time datetime="2026-09-24">2026 / 09 / 24</time></div><div><h4>站點與社群展示更新</h4><p>新增 Tools 與社交平臺入口，更新首頁頭像和社群卡片佈局。</p></div></div>
+        <div class="release"><div><strong>v1.2.0</strong><time datetime="2026-09-24">2026 / 09 / 24</time></div><div><h4>首頁佈局調整</h4><p>精簡導航與常用站點展示，放大首頁頭像，並把更新日誌移至討論區下方。</p></div></div>
+        <div class="release"><div><strong>v1.1.0</strong><time datetime="2026-09-23">2026 / 09 / 23</time></div><div><h4>雙語界面與站內討論區</h4><p>更名為 Gunpowder Central，增加亮/暗模式、英文頁面、圖標與站內討論區。</p></div></div>
+        <div class="release"><div><strong>v1.0.0</strong><time datetime="2026-09-23">2026 / 09 / 23</time></div><div><h4>第一個正式版</h4><p>Hachile.org 個人站群的第一個正式版。Home 採用深色文檔式佈局，彙總個人介紹、站點導航、常用資源、社群資料、聯繫方式和討論入口。</p></div></div>
+        <p class="changelog-note">最早的版本已移至 <a href="http://old.hachile.org/">old.hachile.org</a>。</p>
+      </div></details>
+      <footer class="footer">
+        <span>© 2026 GPDdev · Gunpowder Central</span>
+        <a href="https://hachile.org/m/fz/">visit hachile.org</a>
+        <a href="#top">回到頂端</a>
+      </footer>
+    </main>
+  </div>
+
+  <dialog class="search" aria-label="搜尋本站">
+    <div class="search-bar">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 10a8 8 0 1 1-16 0 8 8 0 1 1 16 0M16 16l6 6"/></svg>
+      <input type="search" aria-label="搜尋本站" autocomplete="off" placeholder="搜尋作品、文章、網站、群組名稱或帳號" autofocus>
+      <button type="button" aria-label="關閉搜尋"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M5 19 19 5"/></svg></button>
+    </div>
+    <div class="results"></div>
+    <p role="status"></p>
+  </dialog>
+  <div class="toast" aria-live="polite"></div>
+  <script type="application/json" id="ui-text">{"loading":"正在載入討論…","empty":"目前還沒有主題，來發第一篇文章吧。","unavailable":"討論區暫時無法使用，請稍後再試。","preview":"本機預覽尚未連上討論區。","visit":"前往線上討論區","previewButton":"僅供預覽","newTopic":"發表新主題","reply":"回覆這個主題","replyAction":"回覆","recent":"最近的討論","back":"返回所有主題","deleted":"已刪除","verifying":"正在載入人機驗證…","retry":"重新驗證","widgetError":"無法載入人機驗證。","temporaryKey":"已發表。瀏覽器無法儲存刪除憑證，重新整理或離開此頁後，將無法自行刪除。","replies":"則回覆","delete":"刪除我的貼文","confirm":"確定要刪除這則內容嗎？","posted":"已發表。","removed":"已刪除。","verify":"請先完成人機驗證。","rate_limited":"發文太頻繁，請一分鐘後再試。","verification_failed":"驗證失敗，請重試。","invalid_fields":"請檢查暱稱和內容的長度。","not_yours":"這個瀏覽器沒有這則內容的刪除金鑰。","server_error":"伺服器暫時發生錯誤，請再試一次。","copied":"已複製","dark":"深色模式","light":"淺色模式","collapse":"收合","section":"區塊","locate":"按 Enter 跳到頁面中對應的位置","noResults":"找不到結果，換個關鍵字試試。","log":"更新紀錄"}</script>
+  <script defer src="/assets/page-controls.js"></script>
+  <script src="/assets/app.js?v=2.0.1"></script>
+  <script src="/assets/shanghai.js?v=2.0.1" defer></script>
+  <script src="/assets/discussion.js?v=2.0.1" defer></script>
+  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"3c0896dc45254390b07fa67a037d1e5d"}'></script>
+  <script defer src="https://site.hachile.org/guide/embed-v1.js" integrity="sha384-Jwi9i9OC1APZ2h+zSwaFtfD6y4o9ZO8B/gTj1KJpLCWQmmEM4Kt9HVjHb44LIB/c" crossorigin="anonymous" referrerpolicy="origin"></script>
+</body>
+</html>

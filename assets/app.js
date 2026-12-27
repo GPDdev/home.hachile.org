@@ -1,4 +1,5 @@
 (() => {
+  const labels = JSON.parse(document.getElementById('ui-text')?.textContent || '{}');
   const toast = document.querySelector('.toast');
   let timer;
 
@@ -17,7 +18,7 @@
         await navigator.clipboard.writeText(value);
         el.classList.add('copied');
         setTimeout(() => el.classList.remove('copied'), 700);
-        showToast(`${document.documentElement.lang === 'en' ? 'Copied' : '已复制'}：${value}`);
+        showToast((labels.copied || '已复制') + ' ' + value);
       } catch (_) {
         showToast(value);
       }
@@ -27,11 +28,10 @@
   // Home-only, progressive enhancement: content stays readable without animation.
   if (!document.querySelector('.hero')) return;
   const root = document.documentElement;
-  const english = root.lang === 'en';
   const themeButton = document.querySelector('.theme-toggle');
   function applyTheme(theme) {
     const light = theme === 'light';
-    const label = light ? (english ? 'Dark mode' : '暗色模式') : (english ? 'Light mode' : '亮色模式');
+    const label = light ? labels.dark : labels.light;
     root.dataset.theme = theme;
     themeButton.querySelector('span').textContent = label;
     themeButton.setAttribute('aria-label', label);
@@ -44,11 +44,9 @@
     document.dispatchEvent(new Event('home-theme-change'));
   });
 
-  const language = document.querySelector('.language-link');
   const navItems = [...document.querySelectorAll('.side-nav a')];
   const sections = navItems.map(item => document.querySelector(item.hash));
   function syncFragment() {
-    language.hash = location.hash;
     if (location.hash === '#changelog') document.getElementById('changelog').open = true;
   }
   syncFragment();
@@ -80,7 +78,7 @@
     const extras = [...list.children].slice(count).filter(row => !row.classList.contains('featured'));
     function expand(open) {
       for (const item of extras) item.hidden = !open;
-      toggle.textContent = open ? (english ? 'Show fewer' : '收起') : firstLabel;
+      toggle.textContent = open ? labels.collapse : firstLabel;
       toggle.setAttribute('aria-expanded', String(open));
     }
     toggle.hidden = !extras.length;
@@ -107,10 +105,10 @@
       const heading = target.closest('section')?.querySelector('h2')?.textContent;
       const section = target.matches('section');
       const title = section ? heading : target.querySelector('h3, strong, .identity-item span')?.textContent;
-      let label = target.id === 'changelog' ? 'Changelog' : title || target.textContent.trim();
+      let label = target.id === 'changelog' ? labels.log : title || target.textContent.trim();
       if (target.matches('.contact-card')) label = target.querySelector('span').textContent + '  ' + label;
       const value = target.dataset.copy || '';
-      const category = section ? (english ? 'Section' : '栏目') : heading || 'Home';
+      const category = section ? labels.section : heading || 'Home';
       const text = [label, category, value, target.hostname];
       if (!section && target.id !== 'changelog') text.push(target.textContent);
       entries.push({ target, label, category, text: text.join(' ').toLowerCase() });
@@ -146,8 +144,7 @@
       }
       results.scrollTop = 0;
       status.textContent = found.length
-        ? (english ? 'Enter to locate an item on the page' : '按 Enter 定位到页面中的对应位置')
-        : (english ? 'No results. Try another keyword.' : '没有找到，换个关键词试试。');
+        ? labels.locate : labels.noResults;
     }
     function openSearch() {
       input.value = '';

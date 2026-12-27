@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0b1016">
+  <meta name="description" content="Gunpowder의 개인 홈페이지입니다. 작품, 글, 자주 찾는 사이트, 커뮤니티, 연락처와 게시판을 모았습니다.">
+  <link rel="alternate" hreflang="zh-CN" href="https://home.hachile.org/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://home.hachile.org/fz/">
+  <link rel="alternate" hreflang="en" href="https://home.hachile.org/en/">
+  <link rel="alternate" hreflang="ja" href="https://home.hachile.org/ja/">
+  <link rel="alternate" hreflang="ko" href="https://home.hachile.org/ko/">
+  <link rel="alternate" hreflang="de" href="https://home.hachile.org/de/">
+  <link rel="alternate" hreflang="fr" href="https://home.hachile.org/fr/">
+  <link rel="alternate" hreflang="it" href="https://home.hachile.org/it/">
+  <title>Gunpowder Central</title>
+  <link rel="icon" type="image/png" href="/火药.png">
+  <link rel="stylesheet" href="/assets/home.css?v=2.0.1">
+  <script>
+    try {
+      document.documentElement.dataset.theme = localStorage.getItem('home-theme') === 'light' ? 'light' : 'dark';
+    } catch { document.documentElement.dataset.theme = 'dark'; }
+  </script>
+</head>
+<body id="top">
+  <a class="skip" href="#main">본문으로 건너뛰기</a>
+  <aside class="sidebar">
+    <a class="brand" href="#top"><img src="/火药.png" width="46" height="46" alt=""><span><b>Gunpowder Central</b><small>home.hachile.org</small></span></a>
+    <nav class="side-nav" aria-label="주 메뉴">
+      <a href="#top" aria-current="location"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10 12 3l9 7v10H15v-7H9v7H3Z"/></svg>홈</a>
+      <a href="#featured"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 22 7v10l-10 5-10-5V7z M2 7l10 5 10-5M12 12v10M7 4.5 17 9.5"/></svg>작품</a>
+      <a href="#about"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21a9 7 0 0 1 18 0 M12 3a4 4 0 1 0 .01 0"/></svg>소개</a>
+      <a href="#groups-school"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 20a7 6 0 0 1 14 0M9 4a3.5 3.5 0 1 0 .001 0M16 4a3.5 3.5 0 0 1 0 7M17 14q5 1.5 5 6"/></svg>모임</a>
+      <a href="#contact"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h18v14H3z M3 6l9 7 9-7"/></svg>연락처</a>
+      <a href="#discussion"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 16a3 3 0 0 1-3 3h-7l-6 3V6a3 3 0 0 1 3-3h10a3 3 0 0 1 3 3zM8 9h8m-8 4h5"/></svg>게시판</a>
+    </nav>
+    <div class="util">
+      <a href="https://github.com/GPDdev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 22v-3Q2 19 2 11q0-2 2-4Q3 4 4 2q3 0 5 2 3-1 6 0 2-2 5-2 1 2 0 5 2 2 2 4 0 8-6 8v3M8 21q-4 1-6-3"/></svg>GitHub</a>
+    </div>
+    <div class="settings">
+      <button class="search-trigger" type="button" aria-label="사이트 검색" aria-keyshortcuts="Control+k Meta+k" aria-haspopup="dialog" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 10a8 8 0 1 1-16 0 8 8 0 1 1 16 0M16 16l6 6"/></svg><span>사이트 검색</span><kbd>Ctrl K</kbd></button>
+      <button class="theme-toggle" type="button" aria-label="라이트 모드와 다크 모드 전환"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 0 .01 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5m13 13L20 20M4 20l1.5-1.5m13-13L20 4"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15a9 9 0 0 1-11-12 9 9 0 1 0 11 12Z"/></svg><span>라이트 모드</span></button>
+      <!-- language:start --><label class="locale" title="언어 변경"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.5" ry="9.5"/><path d="M2.5 12h19"/></svg><span>한국어</span><svg aria-hidden="true" viewBox="0 0 12 12"><path d="m2 4 4 4 4-4"/></svg><select aria-label="언어 변경"><option lang="zh-CN" value="/">简体中文</option><option lang="zh-Hant" value="/fz/">繁體中文</option><option lang="en" value="/en/">English</option><option lang="ja" value="/ja/">日本語</option><option lang="ko" value="/ko/" selected>한국어</option><option lang="de" value="/de/">Deutsch</option><option lang="fr" value="/fr/">Français</option><option lang="it" value="/it/">Italiano</option></select></label><!-- language:end -->
+    </div>
+  </aside>
+
+  <div class="site-shell">
+    <main class="content" id="main" tabindex="-1">
+      <header class="hero">
+        <canvas class="hero-art" aria-hidden="true"></canvas>
+        <div class="hero-copy">
+          <div class="kicker">HELLO, INTERNET</div>
+          <h1>안녕하세요!<span>Gunpowder</span></h1>
+          <p>퉁지대학교에서 로봇공학을 공부하며 체화형 AI와 월드 모델에 관심을 두고 있습니다.<br> 수업이 끝나면 코드를 쓰고 게임을 만듭니다. 100개가 넘는 커뮤니티도 운영하고 있어요.</p>
+          <a class="terminal button primary" href="https://terminal.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 5 7 7-7 7m8 0h8"/></svg>Terminal Me</a>
+        </div>
+      </header>
+
+      <div class="shortcuts">
+        <a href="https://blog.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h9M4 4v16h16v-9M9 15l1-4L19 2l3 3-9 9zM16 5l3 3"/></svg><b>Blog</b><small>글과 노트</small></a>
+        <a href="https://dev.hachile.org/en/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></svg><b>Dev</b><small>개발 프로젝트</small></a>
+        <a href="https://research.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M7 21v-3M5 15h9M11 2l5 2-4 9-5-2zM16 9c7 2 5 12-3 12M9 12l-1 2"/></svg><b>Research</b><small>연구 경력</small></a>
+        <a href="#my-sites"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h7v7h-7z"/></svg><b>자주 찾는 사이트</b></a>
+      </div>
+
+      <section id="featured">
+        <div class="head"><h2>추천 작품</h2><small>SELECTED WORK</small><a href="https://dev.hachile.org/en/">프로젝트 더 보기</a></div>
+        <div class="works">
+          <a href="https://dev.hachile.org/games/last-bus/">
+            <figure><img src="/assets/featured/last-bus.jpg" alt="비 오는 밤을 달리는 자쑹선 막차"></figure>
+            <small class="kind">웹 게임 / 중국어로 플레이</small>
+            <h3>자쑹선 막차</h3>
+            <p>23:47, 텅 빈 막차 안에서 눈을 뜬다. 여전히 비가 내린다. 전화벨이 울린다.</p>
+          </a>
+          <a href="https://blog.hachile.org/posts/apriltag-bridge-deflection/">
+            <figure><img src="/assets/featured/bridge.webp" alt="오동나무 막대와 왁스 실로 만든 주탑 2개의 사장교 모형"></figure>
+            <small class="kind">실험 노트 / 컴퓨터 비전</small>
+            <h3>AprilTag로 경량 사장교의 처짐 측정하기</h3>
+            <p>차가 지나가면 다리 상판은 얼마나 휘어질까요? 길이 1.6m의 다리를 만들어 영상으로 측정해 봤습니다.</p>
+          </a>
+        </div>
+      </section>
+
+      <section class="page-section" id="writing">
+        <div class="head"><h2>추천 글</h2><small>WRITING</small><a href="https://blog.hachile.org/">전체 글</a></div>
+        <div class="stories">
+          <a href="https://blog.hachile.org/posts/mtr-fare-gate-ergonomics/"><span>인간공학</span><strong>홍콩 MTR 개찰구 앞에 선 승객은 어떤 결제 수단을 쓸 수 있는지 알 수 있을까?</strong><time datetime="2026-07-24">2026 / 07 / 24</time></a>
+          <a href="https://blog.hachile.org/posts/openloong-walking-simulation/"><span>로봇공학</span><strong>휴머노이드 로봇은 시뮬레이션에서 어떻게 균형을 잡을까?</strong><time datetime="2026-06-01">2026 / 06 / 01</time></a>
+          <a href="https://blog.hachile.org/posts/a-wire-a-card-and-a-key/"><span>캠퍼스 단상</span><strong>철사 한 가닥으로 건져 올린 학생 식당 카드와 열쇠</strong><time datetime="2025-12-18">2025 / 12 / 18</time></a>
+        </div>
+      </section>
+
+      <section class="page-section" id="about">
+        <div class="head"><h2>자기소개</h2><small>ABOUT ME</small></div>
+        <div class="intro-panel">
+          <div>
+            <h3>작은 마을에서 입시와 정보올림피아드에 매달리던 OIer에서<br>로봇과 체화형 AI를 탐구하는 사람으로.</h3><p>고등학교에서 물리, 화학, 생물을 선택했지만 정치와 역사, 지리에도 푹 빠져 있었습니다. 지금은 퉁지대학교에서 로봇공학을 전공하며 체화형 AI와 월드 모델을 연구하고 있습니다. Gunpowder라는 닉네임과 이 프로필 사진은 2020년부터 사용했습니다. 그 밖에도 온라인에서 쓰는 이름이 열 개가 넘는데, 지금은 모두 Hachile에 모아 두었습니다.</p>
+            <div class="subsection" id="interests"><h3>관심 분야와 취미 <small>INTERESTS</small></h3><p>역사, 시사, 인문지리를 좋아합니다.</p><p>가끔 리듬 게임, 패러독스 게임, .io 게임도 즐깁니다.</p><p>군사, 도시계획, 철학, 철도, 디지털 드로잉과 작곡에도 관심이 있습니다.</p></div>
+          </div>
+          <ol class="journey">
+            <li><small>2020</small><strong>Gunpowder라는 이름으로 활동 시작</strong></li>
+            <li><small>중고등학교 시절</small><strong>정보올림피아드</strong></li>
+            <li><small>2025</small><strong>퉁지대학교</strong><span>궈하오서원 미래기술반(로봇 전공)</span></li>
+            <li><small>현재</small><strong>체화형 AI와 월드 모델</strong><span>온라인 커뮤니티 100개 이상 운영</span></li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="page-section" id="my-sites">
+        <div class="head"><h2>자주 찾는 사이트</h2><small>MY WEBSITES</small></div>
+        <p class="lead">직접 만들거나 관리하는 사이트와 평소 자주 찾는 사이트를 모았습니다.</p>
+        <div class="subsection"><h3>개인 사이트 <small>HACHILE NETWORK</small></h3><div class="site-grid">
+          <a href="https://blog.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h9M4 4v16h16v-9M9 15l1-4L19 2l3 3-9 9zM16 5l3 3"/></svg><strong>Blog</strong><small>글과 노트</small><span>blog.hachile.org</span></a>
+          <a href="https://dev.hachile.org/en/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></svg><strong>Dev</strong><small>개발 프로젝트</small><span>dev.hachile.org</span></a>
+          <a href="https://gpddev.forkfolio.dev/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v17H5zM9 3v17M12 8h4m-4 4h3"/></svg><strong>Forkfolio</strong><small>개발 포트폴리오</small><span>gpddev.forkfolio.dev</span></a>
+          <a href="https://research.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M7 21v-3M5 15h9M11 2l5 2-4 9-5-2zM16 9c7 2 5 12-3 12M9 12l-1 2"/></svg><strong>Research</strong><small>연구와 작품</small><span>research.hachile.org</span></a>
+          <a href="https://tools.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16v12H4zM9 8V4h6v4M4 12h16M10 12v2h4v-2"/></svg><strong>Tools</strong><small>자주 쓰는 온라인 도구</small><span>tools.hachile.org</span></a>
+          <a href="https://status.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h5l3-8 4 16 3-8h5"/></svg><strong>Hachile Status</strong><small>사이트 목록, 운영 상태와 변경 내역</small><span>status.hachile.org</span></a>
+        </div></div>
+        <div class="subsection" id="my-projects"><h3>커뮤니티와 도구 <small>PROJECTS & TOOLS</small></h3><div class="resource-list">
+          <a href="https://ghc.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5zM6 11v6q6 5 12 0v-6M22 9v8"/></svg><strong>GHC</strong><span>궈하오서원 관련 사이트</span><small>ghc.hachile.org</small></a>
+          <a href="https://iasrcloud.streamlit.app/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12l8-8M14 3a9 9 0 1 0 7 7M12 7a5 5 0 1 0 5 5"/></svg><strong>IASR Cloud</strong><span>통합 공중 상황 인식 시스템 웹 버전</span><small>iasrcloud.streamlit.app</small></a>
+          <a href="https://news.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h14v15q0 2 2 2H5q-2 0-2-2zM17 9h4v10q0 2-2 2M7 8h6M7 12h6M7 16h3"/></svg><strong>HACH News</strong><span>AI 아침 소식과 HACH 일보</span><small>news.hachile.org</small></a>
+        </div></div>
+      </section>
+
+      <section class="page-section" id="groups-school">
+        <div class="head"><h2>내가 운영하는 커뮤니티</h2><small>COMMUNITIES</small></div>
+        <p class="lead">온라인 커뮤니티 100개 이상을 직접 만들고 운영하며 학생 1만 명 이상과 온라인 이용자 10만 명 이상에게 소식을 전합니다.</p>
+        <div class="group-grid" id="group-list">
+          <button class="group-card copy-card" data-copy="1093103829"><strong>Gunpowder Central</strong><span>1093103829 복사</span></button>
+          <div class="group-card"><strong>퉁지대 궈하오서원 25학번</strong><span>현재 가입 불가</span></div>
+          <button class="group-card copy-card" data-copy="959672765"><strong>퉁지대 궈하오서원 친목회</strong><span>959672765 복사</span></button>
+          <button class="group-card copy-card" data-copy="1103021149"><strong>퉁지대 AI 및 대규모 언어 모델 모임</strong><span>1103021149 복사</span></button>
+          <button class="group-card copy-card" data-copy="1048413641"><strong>홍콩이공대 연수 및 교환학생 도우미 모임</strong><span>1048413641 복사</span></button>
+          <button class="group-card copy-card" data-copy="275358079"><strong>수학 모델링 대회 정보 공유 및 팀 모집</strong><span>275358079 복사</span></button>
+          <button class="group-card copy-card" data-copy="612716470"><strong>퉁지대 궈하오서원 대회 정보 및 팀 모집</strong><span>612716470 복사</span></button>
+          <button class="group-card copy-card" data-copy="1056591162"><strong>퉁지대 퉁링 동문회</strong><span>1056591162 복사</span></button>
+          <button class="group-card copy-card" data-copy="1079121860"><strong>주의주의 철학연구센터</strong><span>1079121860 복사</span></button>
+          <button class="group-card copy-card" data-copy="956114875"><strong>XCPC 집중 훈련 캠프</strong><span>956114875 복사</span></button>
+          <button class="group-card copy-card" data-copy="1059689430"><strong>퉁지대 미래기술대학 교류 모임</strong><span>1059689430 복사</span></button>
+          <button class="group-card copy-card" data-copy="812158779"><strong>퉁지대 안후이성 향우회</strong><span>812158779 복사</span></button>
+          <button class="group-card copy-card" data-icon="🤖" data-copy="984780741"><strong>지싱공사 J-Star Commune</strong><span>984780741 복사</span></button>
+          <button class="group-card copy-card" data-icon="🤖" data-copy="1101135584"><strong>동주공제회</strong><span>1101135584 복사</span></button>
+          <button class="group-card copy-card" data-icon="🤖" data-copy="1058537029"><strong>창장 삼각주 대학생 모임</strong><span>1058537029 복사</span></button>
+          <button class="group-card copy-card" data-icon="🤖" data-copy="1031490587"><strong>퉁링 학생 모임</strong><span>1031490587 복사</span></button>
+          <button class="group-card copy-card" data-icon="🤖" data-copy="1025032254"><strong>HTML 스터디</strong><span>1025032254 복사</span></button>
+          <button class="group-card copy-card" data-icon="🤖" data-copy="742369846"><strong>Minecraft 희망봉 서버 모임</strong><span>742369846 복사</span></button>
+          <button class="group-card copy-card" data-icon="🤖" data-copy="934139029"><strong>퉁지대 운동 모임</strong><span>934139029 복사</span></button>
+          <button class="group-card copy-card" data-icon="🤖" data-copy="972970419"><strong>러시아와 우크라이나 분쟁 토론방</strong><span>972970419 복사</span></button>
+          <button class="group-card copy-card" data-icon="🤖" data-copy="567832207"><strong>OIer 집중 훈련 모임</strong><span>567832207 복사</span></button>
+          <button class="group-card copy-card" data-icon="🎒" data-copy="1013781138"><strong>시안교통대 영재반 입시 준비</strong><span>1013781138 복사</span></button>
+          <button class="group-card copy-card" data-icon="🎒" data-copy="751079198"><strong>중국과학기술대 영재반 입시 준비</strong><span>751079198 복사</span></button>
+          <a class="group-card featured" href="https://groups.hachile.org/"><strong>모든 커뮤니티 보기</strong><span>groups.hachile.org</span></a>
+        </div>
+        <button type="button" class="more" aria-expanded="false" aria-controls="group-list" hidden>채팅방 23개 모두 보기</button>
+      </section>
+
+      <section class="page-section" id="contact">
+        <div class="head"><h2>연락처</h2><small>CONTACT</small></div>
+        <p class="lead">서로 링크 걸어요. 고맙다냥 QAQ</p>
+        <div class="contact-grid"><button class="contact-card copy-card" data-copy="1213956808"><img loading="lazy" src="/assets/social/qq.svg" alt=""><span>QQ</span><strong>1213956808</strong><small>번호 복사</small></button><button class="contact-card copy-card" data-copy="gpddev"><img loading="lazy" src="/assets/social/wechat.svg" alt=""><span>위챗</span><strong>gpddev</strong><small>위챗 ID 복사</small></button><a class="contact-card" href="mailto:hejiale.ai@outlook.com"><img loading="lazy" src="/assets/social/outlook.svg" alt=""><span>EMAIL</span><strong>hejiale.ai@outlook.com</strong><small>이메일 보내기</small></a></div>
+        <div class="subsection" id="social"><h3>소셜 미디어 <small>SOCIAL</small></h3><div class="social-grid" id="social-list">
+          <a href="https://space.bilibili.com/535607835"><img loading="lazy" src="/assets/social/bilibili.png" alt="">Bilibili</a>
+          <a href="https://www.zhihu.com/people/gunpowder-92"><img loading="lazy" src="/assets/social/zhihu.png" alt="">즈후</a>
+          <a href="https://f.yourtj.de/u/61"><img loading="lazy" src="/assets/social/yourtj.png" alt="">YourTJ</a>
+          <a href="https://github.com/GPDdev"><img loading="lazy" src="/assets/social/github.svg" alt="">GitHub</a>
+          <a href="https://x.com/GPDdev" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="/assets/social/x.png" alt=""><span class="social-text"><strong>X / Twitter</strong><small>@GPDdev</small></span></a>
+          <a href="https://www.instagram.com/Gpdinst/"><img loading="lazy" src="/assets/social/instagram.png" alt="">Instagram</a>
+          <a href="https://www.reddit.com/u/Gunpowderedd"><img loading="lazy" src="/assets/social/reddit.png" alt="">Reddit</a>
+          <a href="https://steamcommunity.com/profiles/76561199868768518"><img loading="lazy" src="/assets/social/steam.png" alt="">Steam</a>
+          <a href="https://www.luogu.com.cn/user/316855"><img loading="lazy" src="/assets/social/luogu.png" alt="">뤄구</a>
+          <a href="https://www.cnblogs.com/gunpowder/"><img loading="lazy" src="/assets/social/cnblogs.svg" alt="">CNBlogs</a>
+          <button class="copy-card" data-copy="42283614369"><img loading="lazy" src="/assets/social/xiaohongshu.svg" alt="">샤오홍슈 ID 42283614369</button>
+          <button class="copy-card" data-copy="79492713231"><img loading="lazy" src="/assets/social/douyin.png" alt="">더우인 ID 79492713231</button>
+          <a href="https://t.me/anontjer" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="/assets/social/telegram.svg" alt=""><span class="social-text"><strong>Telegram</strong><small>t.me/anontjer</small></span></a>
+          <a href="https://vk.ru/id763045144" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="/assets/social/vk.png" alt=""><span class="social-text"><strong>VK</strong><small>vk.ru/id763045144</small></span></a>
+          <a href="https://www.youtube.com/@Gunpowderytb" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="/assets/social/youtube.png" alt=""><span class="social-text"><strong>YouTube</strong><small>@Gunpowderytb</small></span></a>
+          <a href="https://www.facebook.com/profile.php?id=61579197617564" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="/assets/social/facebook.png" alt=""><span class="social-text"><strong>Facebook</strong><small>61579197617564</small></span></a>
+          <a href="https://www.threads.com/@gpdinst" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="/assets/social/threads.png" alt=""><span class="social-text"><strong>Threads</strong><small>@gpdinst</small></span></a>
+        </div>
+          <button type="button" class="more" aria-expanded="false" aria-controls="social-list" hidden>소셜 미디어 모두 보기</button>
+        </div>
+      </section>
+
+      <section class="page-section" id="identities">
+        <div class="head"><h2>다른 활동명</h2><small>IDENTITIES</small></div>
+        <p class="lead">커뮤니티와 프로젝트에 따라 따로 쓰는 계정입니다.</p>
+        <div class="identity-list"><button class="identity-item copy-card" data-icon="💻" data-copy="3696952445"><span>GPDdev</span><strong>정보가 흐르게 하자!</strong><small>QQ 3696952445 복사</small></button><button class="identity-item copy-card" data-icon="🧠" data-copy="3783862560"><span>TJAI Admin</span><strong>퉁지대 AI 및 대규모 언어 모델 모임 관리자</strong><small>QQ 3783862560 복사</small></button><button class="identity-item copy-card" data-icon="🤖" data-copy="4017722384"><span>hachile bot</span><strong>QQ 공식 봇</strong><small>QQ 4017722384 복사</small></button><button class="identity-item copy-card" data-icon="🛡️" data-copy="2472813533"><span>샤오우</span><strong>커뮤니티 관리 봇</strong><small>QQ 2472813533 복사</small></button><a class="identity-item" data-icon="❓️" href="https://id.hachile.org/"><span>？？？</span><strong>아직 공개하지 않은 이름도 있어요…</strong><small>id.hachile.org</small></a></div>
+        <p class="community-more">봇 계정 모아 보기 <a href="https://bot.hachile.org/">bot.hachile.org</a></p>
+      </section>
+
+      <section class="page-section discussion" id="discussion">
+        <div class="head"><h2>이야기 나눌까요?</h2><small>DISCUSSION</small></div>
+        <p class="lead">사이트에 대한 의견, 프로젝트 이야기, 링크 교환 요청이나 가벼운 인사도 좋습니다. 가입 없이 글을 남길 수 있어요. 닉네임과 글은 공개되며 삭제 키는 이 브라우저에만 저장됩니다.</p>
+        <div class="discussion-grid">
+          <div class="discussion-composer"><h3 id="discussion-form-title">새 글 쓰기</h3><p id="reply-target" hidden></p><form id="discussion-form">
+            <label>닉네임 <input name="author" required minlength="2" maxlength="32" autocomplete="nickname" placeholder="어떻게 불러 드릴까요?"></label>
+            <label id="topic-title-field">제목 <input name="title" required minlength="4" maxlength="100" placeholder="어떤 이야기를 나누고 싶으세요?"></label>
+            <label>내용 <textarea name="body" required minlength="2" maxlength="2000" rows="5" placeholder="생각을 적어 주세요…"></textarea></label>
+            <p class="privacy">글은 공개되며 삭제 키는 이 기기에만 저장됩니다. <a href="https://site.hachile.org/terms/en/#discussion" target="_blank" rel="noopener noreferrer">게시판 이용 및 개인정보 안내</a></p>
+            <div id="discussion-turnstile"></div><div class="discussion-form-actions"><button class="button primary" type="submit">등록</button><button class="button quiet" id="cancel-reply" type="button" hidden>답글 취소</button></div>
+            <p class="discussion-form-status" id="discussion-form-status" role="status"></p>
+          </form></div>
+          <div class="discussion-board"><div class="discussion-board-head"><h3 id="discussion-board-title">최근 게시글</h3><button id="discussion-refresh" type="button">새로고침</button></div><p id="discussion-status" role="status">게시글을 불러오는 중…</p><div id="discussion-threads"></div><div id="discussion-detail" hidden></div></div>
+        </div>
+      </section>
+      <details class="changelog" id="changelog"><summary><span><strong>변경 내역</strong><small>HACHILE.ORG</small></span><span class="changelog-toggle">변경 내역 펼치기</span></summary><div class="changelog-body">
+        <div class="release"><div><strong>v2.0.1</strong><time datetime="2026-12-28">2026 / 12 / 28</time></div><div><h4>홈페이지 8개 언어 지원 및 클릭 효과 추가</h4><p>Home과 Hachile 포털에서 8개 언어를 선택할 수 있습니다. 페이지를 클릭하면 픽셀 불꽃이 잠깐 반짝입니다. 기기에서 동작 줄이기를 켜면 이 효과가 자동으로 꺼집니다. 새 포털에서도 이력서, 개인 홈페이지, Sky, 자기소개로 이동할 수 있습니다.</p></div></div>
+        <div class="release"><div><strong>v2.0</strong><time datetime="2026-12-28">2026 / 12 / 28</time></div><div><h4>Gunpowder Central 2.0 공개</h4><p>home.hachile.org에서 화면 모드에 따라 바뀌는 상하이 픽셀 거리, 《자쑹선 막차》 게임과 사장교 실험 노트를 만나 보세요. Ctrl + K로 사이트와 모임을 검색하거나 오른쪽 아래 Hachi에게 물어보세요. 중국어와 영어 PC판, 모바일판을 함께 업데이트했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.43.15</strong><time datetime="2026-12-27">2026 / 12 / 27</time></div><div><h4>개발 프로젝트에 Zhenxu Studio 추가</h4><p>dev.hachile.org에서 Zhenxu Studio 실행 화면과 소스를 공개했습니다. 주제나 원고로 장면별 내레이션을 편집하고 중국어 음성을 미리 들은 뒤 Windows에서 자막이 있는 가로 또는 세로 영상을 내보낼 수 있습니다.</p></div></div>
+        <div class="release"><div><strong>v1.43.14</strong><time datetime="2026-12-27">2026 / 12 / 27</time></div><div><h4>개발 프로젝트 페이지에 《BBS Sysop 1998–2026》 공개</h4><p>1998년, 9호관 전산실에 남은 낡은 컴퓨터 한 대. 졸업생 계정을 남겨 둘까요? dev.hachile.org에서 교내 게시판을 운영하고 10년 전 답글을 살펴보세요. 결말은 9가지이며 오프라인판도 받을 수 있습니다.</p></div></div>
+        <div class="release"><div><strong>v1.43.13</strong><time datetime="2026-12-27">2026 / 12 / 27</time></div><div><h4>개발 프로젝트에 Shijian Toolkit 추가</h4><p>dev.hachile.org에서 Shijian Toolkit 소스와 Windows판을 제공합니다. 명단 비교, 실험 그래프 작성, 백업 검증, 홀짝 주차 시간표의 달력 등록 등 로컬 도구 10개에 각각 예시를 담았습니다.</p></div></div>
+        <div class="release"><div><strong>v1.43.12</strong><time datetime="2026-12-27">2026 / 12 / 27</time></div><div><h4>Dev에 《자쑹선 막차》 공개</h4><p>23:47, 자쑹대 앞에 막차가 멈추고 공중전화가 울립니다. dev.hachile.org의 1인칭 캠퍼스 공포 게임에서 차표를 찾아 3가지 결말을 확인하세요. GitHub에서 오프라인판도 받을 수 있습니다.</p></div></div>
+        <div class="release"><div><strong>v1.43.11</strong><time datetime="2026-12-27">2026 / 12 / 27</time></div><div><h4>Tongji Wild에 캠퍼스 일화 1,000편 추가</h4><p>태풍이 온 날 자딩으로 이사한 학생들이 받은 물건과 다친 교내 고양이를 병원에 데려간 사람을 공개 자료 1,002건에서 찾았습니다. 8개 분야 새 글에 문단별 출처를 달고 키워드와 신뢰도 필터를 추가했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.43.10</strong><time datetime="2026-12-27">2026 / 12 / 27</time></div><div><h4>공개 프로필과 연락처 링크 업데이트</h4><p>중국어와 영어 이력서 및 예전 글의 개인정보를 줄이고 캠퍼스 단상 한 편의 제목을 바꿨습니다. 만료된 연락처 링크를 없애고 터미널 색인도 갱신했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.43.9</strong><time datetime="2026-12-27">2026 / 12 / 27</time></div><div><h4>철사 한 가닥으로 건져 올린 학생 식당 카드와 열쇠</h4><p>교직원 네 분이 학생 식당 카드와 열쇠를 건져 주신 이야기를 올렸습니다. 예전 글 11편의 날짜도 원본 작성일에 맞췄습니다.</p></div></div>
+        <div class="release"><div><strong>v1.43.8</strong><time datetime="2026-12-27">2026 / 12 / 27</time></div><div><h4>블로그에 예전 원고 24편 추가</h4><p>blog.hachile.org에 1학년 해석학 정리, 옥스퍼드 작별 편지, 홍콩 MTR 개찰구 조사, 리튬 덴드라이트 시뮬레이션, 교량 처짐 측정과 휴머노이드 보행 실험을 실었습니다.</p></div></div>
+        <div class="release"><div><strong>v1.43.7</strong><time datetime="2026-12-27">2026 / 12 / 27</time></div><div><h4>블로그에 새 글 21편 게시</h4><p>blog.hachile.org에 교내 게시판의 변천사, 졸업 음악회 단상, 자각몽 논문, Transformer와 붓꽃 분류 실험 기록 등을 원고 작성일에 따라 올렸습니다.</p></div></div>
+        <div class="release"><div><strong>v1.43.6</strong><time datetime="2026-12-27">2026 / 12 / 27</time></div><div><h4>Tools 커서를 별빛 효과로 변경</h4><p>tools.hachile.org에서 커서를 따라 별빛이 남고 카드 가장자리가 빛납니다. 화면을 클릭하면 여러 색의 별이, 즐겨찾기 별을 누르면 금빛 별이 퍼집니다.</p></div></div>
+        <div class="release"><div><strong>v1.43.5</strong><time datetime="2026-12-26">2026 / 12 / 26</time></div><div><h4>커뮤니티 홈에서 목적별 모임 찾기 지원</h4><p>groups.hachile.org에서 모임 이름, 용도, 번호를 조합해 검색하고 분류별로 걸러 볼 수 있습니다. 주요 모임에서 퉁지대 AI 그룹별 용도를 확인하고 번호를 눌러 복사하세요.</p></div></div>
+        <div class="release"><div><strong>v1.43.4</strong><time datetime="2026-12-20">2026 / 12 / 20</time></div><div><h4>이퀘스트리아 지도 8개 언어 지원</h4><p>sky.hachile.org의 지명과 마을 그림을 누르면 해당 페이지가 열립니다. 지명 56곳, 구름과 비행선, 무지개 폭포의 움직임을 보완하고 곡선에서 열차 모양을 유지했습니다. 왼쪽 아래에서 5곡을 재생하거나 멈추고 바꿀 수 있습니다.</p></div></div>
+        <div class="release"><div><strong>v1.43.3</strong><time datetime="2026-12-16">2026 / 12 / 16</time></div><div><h4>커뮤니티 관계도에서 비공개 모임은 개수만 표시</h4><p>관계도와 목록에서 비공개 모임 30개는 개수만 표시합니다. 검색과 무작위 탐색, 관계도 참여에는 나머지 81개만 나옵니다.</p></div></div>
+        <div class="release"><div><strong>v1.43.2</strong><time datetime="2026-12-16">2026 / 12 / 16</time></div><div><h4>목록에서 비공개 항목은 개수만 표시</h4><p>사이트와 채팅방 목록의 비공개 항목은 원래 위치에 개수만 남기고 펼치기와 이동을 막았습니다. 총수에는 포함하되 검색은 공개 항목만 대상으로 합니다.</p></div></div>
+        <div class="release"><div><strong>v1.43.1</strong><time datetime="2026-12-16">2026 / 12 / 16</time></div><div><h4>홈페이지와 터미널의 공개 범위 통일</h4><p>개인 홈페이지 변경 내역과 터미널 검색의 표시 범위를 맞췄습니다. 사이트 목록에는 변경 내역 전체를 보존했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.43</strong><time datetime="2026-12-16">2026 / 12 / 16</time></div><div><h4>사이트 및 커뮤니티 목록 정리</h4><p>일부 취미 사이트와 커뮤니티를 기본적으로 접어 두고 총수에는 포함했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.42.1</strong><time datetime="2026-12-16">2026 / 12 / 16</time></div><div><h4>개인 홈페이지 링크와 커뮤니티 관계도 정리</h4><p>두 홈페이지의 사이트와 소셜 계정 링크를 정리해 터미널 목록과 검색에도 반영했습니다. 관계도의 일부 취미 모임은 눌러서 펼칠 수 있습니다.</p></div></div>
+        <div class="release"><div><strong>v1.42</strong><time datetime="2026-12-16">2026 / 12 / 16</time></div><div><h4>퉁지대 학생 권익 보호 사이트 공개</h4><p>maywind.hachile.org에서 퉁지대 학생의 권익 관련 요구와 학교 답변을 주제와 진행 상황별로 볼 수 있습니다. 8개 언어로 출처와 교내 창구를 안내하며 오월풍 라디오 QQ 모임에서 제보를 받습니다.</p></div></div>
+        <div class="release"><div><strong>v1.41</strong><time datetime="2026-12-16">2026 / 12 / 16</time></div><div><h4>퉁지대 피트니스 사이트 공개</h4><p>muscle.hachile.org에서 캠퍼스 4곳의 체육 시설 운영 시간, 체육 수업 안내와 운동 팁을 확인하고 잔근육 클럽 QQ 번호를 복사하세요. 8개 언어를 지원하며 UniGun으로 즐겨찾기를 동기화할 수 있습니다.</p></div></div>
+        <div class="release"><div><strong>v1.40</strong><time datetime="2026-12-16">2026 / 12 / 16</time></div><div><h4>J-Star Commune 공식 사이트 공개</h4><p>jstar.hachile.org에서 J-Star Commune QQ 번호를 복사하거나 초대 링크로 Telegram과 Discord에 참여하세요. 공식 사이트는 8개 언어를 지원합니다.</p></div></div>
+        <div class="release"><div><strong>v1.39.4</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>UniGun 앱 센터를 교내 서비스 중심으로 개편</h4><p>대시보드에 행사 달력, 도구, Tongji Wild와 궈하오서원을 기본 표시합니다. 개인 소개와 취미 앱은 앱 센터에서 제외하고 고정 자리도 비웠습니다.</p></div></div>
+        <div class="release"><div><strong>v1.39.3</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>Hachile Vote 화면 8개 언어 지원</h4><p>vote.hachile.org 오른쪽 위에서 8개 언어를 선택할 수 있습니다. 공유 링크에 언어가 저장되고 전환해도 같은 투표가 열립니다.</p></div></div>
+        <div class="release"><div><strong>v1.39.2</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>Hachile Bench 8개 언어 지원</h4><p>bench.hachile.org 오른쪽 위에서 8개 언어를 바꿔도 비교 모델과 가중치는 유지됩니다. 자체 평가 기록은 언어별로 저장하며 메인 사이트와 목록, 공용 도우미 링크는 없앴습니다.</p></div></div>
+        <div class="release"><div><strong>v1.39.1</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>UniGun에 Vote, Ideas, Bench 연동</h4><p>대시보드에서 세 사이트를 개별 승인하면 투표 링크, 아이디어, 모델 즐겨찾기가 기기 간에 동기화됩니다. 투표 내용과 협업 신청, 자체 평가 기록은 제외됩니다.</p></div></div>
+        <div class="release"><div><strong>v1.39</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>아이디어 광장 Hachile Ideas 공개</h4><p>ideas.hachile.org에 개발안 6개를 올렸습니다. 8개 언어로 투표, 제안, 협업 신청이 가능하며 작성한 브라우저에서 글과 신청을 확인하거나 철회할 수 있습니다.</p></div></div>
+        <div class="release"><div><strong>v1.38.1</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>Vote, Graph, Bench 이용 안내 보강</h4><p>투표 공개 범위와 삭제 권한, 관계도 익명 통계와 철회 방법, 모델 평가 한계와 기록 저장 위치를 안내했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.38</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>개인 인터넷 박물관 Hachile Museum 개관</h4><p>museum.hachile.org에서 2020년 이후 Gunpowder의 프로필 사진, 사이트, 작품 12점을 분류별 또는 연표로 볼 수 있습니다. 8월 첫 홈페이지와 9월 보관본도 비교해 보세요.</p></div></div>
+        <div class="release"><div><strong>v1.37</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>프로젝트 개발 보드 Hachile Build 공개</h4><p>build.hachile.org에서 프로젝트 9개의 진행 상황과 계획, 변경 내역을 공개했습니다. 빈 강의실, 팀 모집, Hachile Campus를 안내에 따라 써 보고 이메일이나 GitHub로 의견을 보내세요.</p></div></div>
+        <div class="release"><div><strong>v1.36</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>친구 명부 Hachile Friends 공개</h4><p>friends.hachile.org에서 친구들의 사이트와 협업 프로젝트 3개를 소개합니다. 링크 교환은 사이트 정보를 복사한 뒤 메일이나 홈페이지 게시판으로 연락해 주세요.</p></div></div>
+        <div class="release"><div><strong>v1.35</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>대규모 언어 모델 성능 순위표 Hachile Bench 공개</h4><p>bench.hachile.org에서 모델 47개의 7개 항목 점수를 확인하세요. 가중치를 조정해 최대 4개를 비교하고 중국어 문제 12개를 복사해 브라우저에서 답을 채점할 수 있습니다.</p></div></div>
+        <div class="release"><div><strong>v1.34</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>커뮤니티 관계도 Hachile Graph 공개</h4><p>graph.hachile.org에서 6개 주제의 공개 QQ 모임 111개를 검색하거나 목록으로 봅니다. 가입 모임을 자율 등록해 관계를 보태고 같은 브라우저에서 변경하거나 철회할 수 있습니다.</p></div></div>
+        <div class="release"><div><strong>v1.33.1</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>퉁지대 교내 사이트의 다국어 문구 교정</h4><p>퉁지대와 궈하오 야사의 자료 소개와 날짜를 번역했습니다. 교내 안내 영어 문구와 TJAI 번호 복사 버튼, TongjiTap 다운로드 QR 코드의 접근성 라벨도 수정했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.33</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>커뮤니티 투표 사이트 Hachile Vote 공개</h4><p>vote.hachile.org에서 익명 단일 또는 복수 선택 투표를 만들고 마감 시각을 정해 링크로 공유하세요. 결과를 실시간 또는 종료 후 공개할 수 있습니다.</p></div></div>
+        <div class="release"><div><strong>v1.32.1</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>UniGun에 퉁지대 교내 사이트 8곳 연동</h4><p>팀 모집, 기회, 동아리, 분실물, 빈 강의실, 학식, 경험 공유 사이트에서 개별 승인과 즐겨찾기 동기화를 지원합니다. 대학 시뮬레이터는 수동 백업과 복원이 가능합니다.</p></div></div>
+        <div class="release"><div><strong>v1.32</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>퉁지대학교 시뮬레이터 공개</h4><p>tjsim.hachile.org에서 입학부터 졸업까지 8학기 동안 수강 신청, 대회, 연애, 대학원 추천 전형을 경험하세요. 무작위 사건 21개와 선택에 따라 12가지 결말이 갈립니다. 8개 언어를 지원합니다.</p></div></div>
+        <div class="release"><div><strong>v1.31.1</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>퉁지대 학생 서비스에 8개 언어 선택 메뉴 추가</h4><p>메뉴에서 중국어 간체와 번체, 영어, 일본어, 한국어, 독일어, 프랑스어, 이탈리아어를 고를 수 있습니다. 교내 사이트별 이용 안내와 원문 링크도 제공합니다.</p></div></div>
+        <div class="release"><div><strong>v1.31</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>퉁지대 학식 안내 사이트 TJ Food 공개</h4><p>tjfood.hachile.org에서 캠퍼스, 식당, 예산에 맞는 메뉴를 찾아 평가와 실결제액을 기록하거나 무작위로 한 끼를 고르세요. 8개 언어를 지원합니다.</p></div></div>
+        <div class="release"><div><strong>v1.30.2</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>Hachile 사이트 운영 현황 페이지 개편</h4><p>status.hachile.org에서 이름이나 도메인으로 검색해 마지막 점검 시각, 최근 24회 결과와 장애 및 복구 시각을 확인할 수 있습니다.</p></div></div>
+        <div class="release"><div><strong>v1.30.1</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>채팅 및 교내 서비스 사이트에 Hachi 도입</h4><p>Gunpowder Chat 웹과 경험 공유, 빈 강의실, 동아리, 분실물, 기회 사이트에서 Hachi에게 사용법을 물어보세요. 대화는 별개이며 채팅 기록이나 API 키를 읽지 않습니다.</p></div></div>
+        <div class="release"><div><strong>v1.30</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>Hachile 가상 캠퍼스 공개</h4><p>campus.hachile.org에서 6개 캠퍼스 조감도와 평면도를 전환하며 중영 이중 언어로 명소 120곳을 찾으세요. 도서관에서 블로그를, 공방에서 개발작을 보고 지명 색인 지도도 받을 수 있습니다.</p></div></div>
+        <div class="release"><div><strong>v1.29</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>퉁지대 모집 정보 사이트 Tongji Opportunities 공개</h4><p>opp.hachile.org에서 연구, 인턴십, 해외 교류 기회를 찾아 저장하고 마감일을 달력에 넣으세요. 8개 언어를 지원합니다.</p></div></div>
+        <div class="release"><div><strong>v1.28</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>퉁지대 분실물 찾기 게시판 공개</h4><p>lost.hachile.org에서 캠퍼스, 분류, 키워드로 분실물을 찾고 분실 및 습득 글을 올리세요. 일치 후보 확인과 비공개 제보 등 8개 언어를 지원합니다.</p></div></div>
+        <div class="release"><div><strong>v1.27</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>퉁지대 동아리 안내 사이트 공개</h4><p>club.hachile.org에서 퉁지대 동아리 133개를 관심사, 이름, 번호로 찾으세요. 즐겨찾기, 가입 안내와 활동 기록을 8개 언어로 제공합니다.</p></div></div>
+        <div class="release"><div><strong>v1.26</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>퉁지대 경험 공유 사이트 Tongji Relay 공개</h4><p>relay.hachile.org에서 학년, 전공, 과목별 경험담을 찾아 저장하고 선배의 글에 이어 자신의 경험도 남기세요. 홈과 글 9편을 8개 언어로 제공합니다.</p></div></div>
+        <div class="release"><div><strong>v1.25</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>퉁지대 빈 강의실 검색 사이트 공개</h4><p>room.hachile.org에서 강의실 216개와 도서관 자습 공간 5곳, 2026년 가을 학기 시간표 일부를 확인하세요. 장소 저장, 빈자리 제보와 환경 평가를 8개 언어로 지원합니다.</p></div></div>
+        <div class="release"><div><strong>v1.24.2</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>픽셀 역에 전용 커서와 스크롤 애니메이션 추가</h4><p>2.hachile.org에 열차가 들어오고 스크롤하면 출발합니다. 사이트, 모임, 연락처가 차례로 나타나며 본문과 링크, 버튼에 따라 픽셀 커서가 바뀝니다.</p></div></div>
+        <div class="release"><div><strong>v1.24.1</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>퉁지대 팀 모집 광장 8개 언어 지원</h4><p>team.hachile.org 위쪽 지구본에서 8개 언어를 선택하세요. 양식과 팀 모집 서식은 번역하고 모집 글과 신청서는 원문을 유지합니다.</p></div></div>
+        <div class="release"><div><strong>v1.24</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>Gunpowder Chat 공개</h4><p>chat.hachile.org에서 개인 API 키로 Gunpowder의 AI 분신과 대화하세요. 메시지는 선택한 모델 서비스로 직접 전송하며 단일 HTML 파일을 받아 로컬에서도 열 수 있습니다.</p></div></div>
+        <div class="release"><div><strong>v1.23</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>UniGun Portal 개인 대시보드 공개</h4><p>unigun.hachile.org에서 패스키로 가입하고 앱과 할 일을 관리하세요. 퉁지대 행사 달력과 Hachile Tools를 각각 승인하면 즐겨찾기를 모아 보고 동기화할 수 있습니다.</p></div></div>
+        <div class="release"><div><strong>v1.22.1</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>사이트 도우미 Hachi 공개</h4><p>오른쪽 아래 Hachi에게 사이트 이용법이나 글을 물어보세요. 사이트마다 옷을 바꿔 입고 같은 브라우저에 최근 대화 24회를 최대 30일 보관합니다. 언제든 지울 수 있습니다.</p></div></div>
+        <div class="release"><div><strong>v1.22</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>Hachile OS 공개</h4><p>os.hachile.org의 픽셀 바탕화면에서 블로그, 프로젝트, 모임을 엽니다. 파일 관리자와 터미널이 목록을 공유하며 음악, 메모와 숨은 요소도 즐길 수 있습니다.</p></div></div>
+        <div class="release"><div><strong>v1.21.2</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>각 사이트에 이용 약관과 개인정보 안내 추가</h4><p>글 작성, 지도 표시, 메일 신청 전에 공개 범위, 용도와 철회 방법을 안내합니다. 목록에 중영 설명을, 교내 서비스와 AI 예제에 유의 사항을 추가했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.21.1</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>TongjiTap 1.2.0 정식 출시</h4><p>tap.hachile.org에 연속 클릭, Wi-Fi 예약, 걸음 연동 속도 조절 화면과 Android판을 공개했습니다. Android 10 이상은 예약 알림에서 시스템 패널을 열어 Wi-Fi 전환을 확인할 수 있습니다.</p></div></div>
+        <div class="release"><div><strong>v1.21</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>퉁지대 팀 모집 광장 공개</h4><p>team.hachile.org에서 대회, 연구, 학생 혁신 프로젝트, 창업, 과제 팀원을 모집하거나 지원하세요. 팀장이 승인하면 서로 연락처를 볼 수 있습니다.</p></div></div>
+        <div class="release"><div><strong>v1.20</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>Gunpowder Central 픽셀 역 버전 공개</h4><p>2.hachile.org에서 상하이의 낮과 밤을 바꿔 가며 노선을 따라 홈페이지를 둘러보세요. 커서를 따라 별빛이 남고 누르면 불꽃이 퍼집니다. 반복 재생되는 자작곡 《막차》는 오른쪽 위에서 멈출 수 있습니다.</p></div></div>
+        <div class="release"><div><strong>v1.19.1</strong><time datetime="2026-12-12">2026 / 12 / 12</time></div><div><h4>Tongji Wild에 코너 4개와 특집 기사 8편 추가</h4><p>교내 매체, 학생 참여, 학생 운동, 자동차 경주 4개 분야에 일화 32건을 실었습니다. 특집 8편은 학생 신문, 회고, 1947년 《신보》와 대회 자료를 인용하고 문단마다 화자와 출처, 신뢰도를 밝혔습니다.</p></div></div>
+        <div class="release"><div><strong>v1.19</strong><time datetime="2026-12-12">2026 / 12 / 12</time></div><div><h4>퉁지대 AI 및 대규모 언어 모델 모임 공식 사이트 공개</h4><p>tjai.hachile.org에서 QQ 모임 5개를 용도별로 찾아 번호를 복사할 수 있습니다. 5번 방 1137486284는 상업 홍보용입니다. 커뮤니티 기록에도 공식 링크를 추가했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.18.6</strong><time datetime="2026-12-12">2026 / 12 / 12</time></div><div><h4>퉁지대 커뮤니티 3개 추가</h4><p>groups.hachile.org에 퉁지대 AI 5번 방 1137486284, 2060 기획방 1138763509, 토큰 공급방 1132243706을 추가했습니다. AI 소개에도 5번 방을 넣어 QQ 113개, 전체 119개가 됐습니다.</p></div></div>
+        <div class="release"><div><strong>v1.18.5</strong><time datetime="2026-12-11">2026 / 12 / 11</time></div><div><h4>Tongji Wild에 캠퍼스 일화 300편과 특집 기사 4편 추가</h4><p>중국어, 영어, 독일어 자료 282건을 바탕으로 일화 300편을 추가했습니다. 교환학생 시간표, 학생 제안과 답변, 톈아이루 학생지, 측량학 졸업 작품을 특집 4편으로 다뤘습니다.</p></div></div>
+        <div class="release"><div><strong>v1.18.4</strong><time datetime="2026-12-11">2026 / 12 / 11</time></div><div><h4>Home에 X 계정 추가</h4><p>Home의 GitHub 다음에 X 계정 @GPDdev(x.com/GPDdev)를 추가하고 중국어, 영어, 모바일판에 반영했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.18.3</strong><time datetime="2026-12-02">2026 / 12 / 02</time></div><div><h4>퉁지대 대리 출석 및 심부름 모임 추가</h4><p>groups.hachile.org의 캠퍼스와 취미에 대리 출석 및 심부름 모임 1134094213을 추가했습니다. 해당 분류 35개, QQ 110개, 전체 116개입니다.</p></div></div>
+        <div class="release"><div><strong>v1.18.2</strong><time datetime="2026-11-30">2026 / 11 / 30</time></div><div><h4>Hachmail에 영어 신청 페이지 추가</h4><p>mail.hachile.org 오른쪽 위에서 중국어와 영어를 전환합니다. mail.hachile.org/en/에 영어 신청서, 제출 안내와 직접 보낼 이메일 서식을 마련했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.18.1</strong><time datetime="2026-11-30">2026 / 11 / 30</time></div><div><h4>Hachmail 사이트에서 이메일 주소 신청 지원</h4><p>mail.hachile.org에 희망 주소와 연락 이메일을 입력하면 Cloudflare가 관리자에게 전달하고 관리자가 신청자에게 직접 답장할 수 있습니다.</p></div></div>
+        <div class="release"><div><strong>v1.18</strong><time datetime="2026-11-30">2026 / 11 / 30</time></div><div><h4>Hachmail 이메일 주소 신청 접수 시작</h4><p>mail.hachile.org에서 희망하는 @hachile.org 주소를 적고 본인 이메일로 신청하세요. 메일 호스팅 연동 후 개통 일정을 알려 드립니다.</p></div></div>
+        <div class="release"><div><strong>v1.17.12</strong><time datetime="2026-11-30">2026 / 11 / 30</time></div><div><h4>Dev에 Hachmail 추가</h4><p>dev.hachile.org에 Hachmail 중영 소개, 봉투 표지와 mail.hachile.org 링크를 추가했습니다. IASR 저장소 주소와 프로젝트 21개의 GitHub 스타 순위도 갱신했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.17.11</strong><time datetime="2026-11-30">2026 / 11 / 30</time></div><div><h4>Tools에 Hachmail 추가</h4><p>tools.hachile.org의 업무와 생활에 Hachmail(mail.hachile.org)을 추가했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.17.10</strong><time datetime="2026-11-30">2026 / 11 / 30</time></div><div><h4>퉁지대 AI 및 대규모 언어 모델 모임 인원수 업데이트</h4><p>groups.hachile.org 홈과 소개 페이지에서 퉁지대 AI 모임 인원을 3,000명으로 수정했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.17.9</strong><time datetime="2026-11-30">2026 / 11 / 30</time></div><div><h4>Dev 영어판에 별도 URL 적용</h4><p>dev.hachile.org/en에서 영어판을 바로 엽니다. 언어에 따라 주소가 바뀌어 새로고침하거나 공유해도 언어가 유지됩니다. 스타 순위도 갱신했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.17.8</strong><time datetime="2026-11-29">2026 / 11 / 29</time></div><div><h4>Tongji Wild에 캠퍼스 일화 100편 추가</h4><p>우쑹 학생 운동, 동문 회고, 학생대표대회 제안 등 일화 100건을 4개 분야에 나누고 출처와 신뢰도를 표기했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.17.7</strong><time datetime="2026-11-26">2026 / 11 / 26</time></div><div><h4>Tongji Wild에 동주공제회 손글씨 로고 적용</h4><p>Tongji Wild의 모든 페이지 머리글과 브라우저 탭에 ‘同舟共济会’ 손글씨 로고를 적용했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.17.6</strong><time datetime="2026-11-26">2026 / 11 / 26</time></div><div><h4>퉁지대 캠퍼스 달력 명칭을 Tongji Events로 변경</h4><p>events.hachile.org에서 중국어, 영어, 일본어, 독일어로 단과대별 대회와 시상 기준을 확인하고 선택 언어로 일정을 내보낼 수 있습니다.</p></div></div>
+        <div class="release"><div><strong>v1.17.5</strong><time datetime="2026-11-26">2026 / 11 / 26</time></div><div><h4>Dev에 행사 달력과 생일 우체국 추가</h4><p>dev.hachile.org에 Hachile Events와 Birthday Post의 중영 소개 및 실제 화면을 올리고 프로젝트 20개의 GitHub 스타 순위를 갱신했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.17.4</strong><time datetime="2026-11-26">2026 / 11 / 26</time></div><div><h4>Tools에 프로젝트 10개 추가 및 분류 정리</h4><p>tools.hachile.org에 AI 동영상 강의, Tongji Wild, Birthday Post 등 GitHub 링크 10개를 추가하고 5개 분류와 두 곳의 메뉴를 정리했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.17.3</strong><time datetime="2026-11-26">2026 / 11 / 26</time></div><div><h4>Tongji Wild에 학생과 캠퍼스 관련 특집 기사 6편 추가</h4><p>싼하오우, 자딩 셔틀, 의대 우한 이전, 두 차례의 학생 운동과 2022년 도시락 논란을 다뤘습니다. 화자, 출처와 신뢰도를 밝히고 주제별 링크 3개를 추가했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.17.2</strong><time datetime="2026-11-26">2026 / 11 / 26</time></div><div><h4>Tongji Wild를 특집 기사 중심으로 개편</h4><p>Tongji Wild를 이전과 옛터, 식생활과 주거 및 통신, 동아리와 무대, 교실과 동네로 재편했습니다. 문단별 출처를 달고 각 장에서 사건과 원자료를 찾도록 했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.17.1</strong><time datetime="2026-11-25">2026 / 11 / 25</time></div><div><h4>Tongji Wild에 동주공제회 그룹 번호 추가</h4><p>Tongji Wild 각 페이지 아래에 퉁지대 역사, 정신, 문화를 나누는 동주공제회 QQ 번호 1101135584를 표시했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.17</strong><time datetime="2026-11-25">2026 / 11 / 25</time></div><div><h4>퉁지대 교내 행사 및 대회 달력 공개</h4><p>events.hachile.org에서 단과대별 대회와 장학금 심사 기준, 교내 행사, 신청 및 대회 일정을 확인하고 저장하거나 달력을 구독할 수 있습니다.</p></div></div>
+        <div class="release"><div><strong>v1.16.1</strong><time datetime="2026-11-25">2026 / 11 / 25</time></div><div><h4>Dev에 새 프로젝트 4개 추가</h4><p>dev.hachile.org에 AI 동영상 강의, Tongji Wild, AGI Relay, DayChime의 중영 소개, 이미지와 링크를 추가하고 프로젝트 18개의 GitHub 스타 순위를 갱신했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.16</strong><time datetime="2026-11-25">2026 / 11 / 25</time></div><div><h4>Hachile 사이트 운영 현황 페이지 공개</h4><p>status.hachile.org에서 사이트별 접속 상태, 최근 점검 시각, 장애 기록과 Hachile의 나무형 목록, 운영 취지, 변경 내역을 확인할 수 있습니다.</p></div></div>
+        <div class="release"><div><strong>v1.15.1</strong><time datetime="2026-11-25">2026 / 11 / 25</time></div><div><h4>Tongji Wild에 캠퍼스 일화 100편 추가</h4><p>우쑹 시절 학생 생활, 쓰핑루 작은 우체국, 학생들의 온라인 창작물 등 퉁지대 일화 100건에 출처와 신뢰도를 달아 추가했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.14</strong><time datetime="2026-11-25">2026 / 11 / 25</time></div><div><h4>Gunpowder Lab 공개</h4><p>1.hachile.org에서 Gunpowder의 연구, 개발 프로젝트와 커뮤니티를 소개합니다. 작품 소개에서 블로그와 개인 사이트로도 이동할 수 있습니다.</p></div></div>
+        <div class="release"><div><strong>v1.13</strong><time datetime="2026-11-25">2026 / 11 / 25</time></div><div><h4>퉁지대 야사 Tongji Wild 공개</h4><p>tjwild.hachile.org에 퉁지대 역사와 일화 19편을 실었습니다. 국내외 자료 32건을 문단별로 밝히고 신뢰도 설명, 전문 검색과 연표를 제공합니다.</p></div></div>
+        <div class="release"><div><strong>v1.12.2</strong><time datetime="2026-11-25">2026 / 11 / 25</time></div><div><h4>궈하오서원 야사 보강 및 8월 1일 논란 수록</h4><p>ghc.hachile.org의 기존 글 33편에 시점, 경위와 자료의 한계를 보강했습니다. 익명 기록으로 8월 1일 신입생 단체방 사건을 정리해 원문 전달, 역할극과 사과문 확산을 구분했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.12.1</strong><time datetime="2026-11-24">2026 / 11 / 24</time></div><div><h4>Dev에 TongjiTap 공식 사이트와 교류 모임 추가</h4><p>dev.hachile.org의 TongjiTap 중국어판과 영어판에 공식 사이트 tap.hachile.org 및 QQ 모임 934139029를 추가하고 GitHub 스타 순위를 갱신했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.12</strong><time datetime="2026-11-24">2026 / 11 / 24</time></div><div><h4>TongjiTap 공식 사이트 공개</h4><p>tap.hachile.org에 Android 화면 4개, 정식 APK와 클릭 설정, 음악에 따른 속도 조정, Wi-Fi 전환 안내를 올렸습니다.</p></div></div>
+        <div class="release"><div><strong>v1.11.1</strong><time datetime="2026-11-24">2026 / 11 / 24</time></div><div><h4>홈페이지에 Terminal Me 버튼 추가</h4><p>Home의 버튼 둘을 Terminal Me(terminal.hachile.org)로 합치고 위쪽 Dev를 dev.hachile.org로 되돌렸습니다. 중국어, 영어, 모바일판에 반영했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.11</strong><time datetime="2026-11-24">2026 / 11 / 24</time></div><div><h4>Hachile 사이트용 명령줄 터미널 공개</h4><p>terminal.hachile.org에서 Linux식 명령으로 목록, 공개 글과 프로젝트를 보고 사이트 전체 본문을 검색하거나 원본과 미디어를 열 수 있습니다.</p></div></div>
+        <div class="release"><div><strong>v1.10.22</strong><time datetime="2026-11-23">2026 / 11 / 23</time></div><div><h4>Dev에 중국어 번역 도구 hanhua 추가</h4><p>dev.hachile.org에 게임과 영상 중국어 번역 도구 hanhua의 중영 소개, 《The Question》 실행 화면과 데모를 넣고 프로젝트 14개의 GitHub 스타 순위를 갱신했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.10.18</strong><time datetime="2026-11-23">2026 / 11 / 23</time></div><div><h4>Research 성과 색인 개편</h4><p>research.hachile.org 홈에 리튬 덴드라이트 시뮬레이션 이미지를 넣었습니다. 성과 8건을 펼쳐 보거나 국가 대학생 혁신 사업과 심사 중인 논문으로 걸러 볼 수 있습니다.</p></div></div>
+        <div class="release"><div><strong>v1.10.16</strong><time datetime="2026-11-23">2026 / 11 / 23</time></div><div><h4>Site를 나무 테마로 개편</h4><p>site.hachile.org를 식물 관찰 노트처럼 바꿨습니다. 나무 분류, 가지 모양 목록, 나이테 변경 내역을 넣고 전체 링크와 취지 원문을 보존했습니다. 모바일과 키보드도 지원합니다.</p></div></div>
+        <div class="release"><div><strong>v1.10.15</strong><time datetime="2026-11-22">2026 / 11 / 22</time></div><div><h4>Dev의 TapLoop 소개 업데이트</h4><p>dev.hachile.org의 빈 저장소 자리표시를 Tongji TapLoop Android 클릭 보조 도구의 중영 소개와 실행 화면으로 바꾸고 스타 순위를 갱신했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.10.14</strong><time datetime="2026-11-22">2026 / 11 / 22</time></div><div><h4>지모 식사 모임 추가</h4><p>groups.hachile.org의 캠퍼스와 취미에 지모 식사 모임 1059104967을 추가했습니다. 해당 분류 34개, QQ 109개, 전체 113개입니다.</p></div></div>
+        <div class="release"><div><strong>v1.10.13</strong><time datetime="2026-11-22">2026 / 11 / 22</time></div><div><h4>Dev 프로젝트 소개 페이지 개편</h4><p>dev.hachile.org에 실행 화면과 전용 표지를 적용하고 프로젝트를 조정해 IASR 고정을 풀었습니다. 배포 때마다 GitHub 스타 순위를 갱신하며 중영 전환과 모바일 지원을 유지합니다.</p></div></div>
+        <div class="release"><div><strong>v1.10.12</strong><time datetime="2026-11-20">2026 / 11 / 20</time></div><div><h4>CV에 인터뷰 기사와 프로젝트 소스 코드 추가</h4><p>cv.hachile.org 중영 페이지에 인터뷰와 보도 2건, 디지털 트윈, IASR, AegisDrive, 좌석 압력 분석, 대학 교원 정보 시스템과 리튬 덴드라이트의 GitHub 링크를 추가했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.10.11</strong><time datetime="2026-11-20">2026 / 11 / 20</time></div><div><h4>Tools에 사이트 검색과 학습 자료 추가</h4><p>Bing 검색을 사이트 내 도구 필터로 바꾸고 메뉴 아이콘을 갱신했습니다. 프로그래밍, AI, 연구와 교내 개발 자료도 추가했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.10.10</strong><time datetime="2026-11-20">2026 / 11 / 20</time></div><div><h4>개발 프로젝트 링크를 Forkfolio에 연결</h4><p>Home의 Dev 바로가기를 gpddev.forkfolio.dev로 변경하고 개인 사이트에 Forkfolio 카드를 추가했습니다. 중국어, 영어, 모바일판에 반영했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.10.9</strong><time datetime="2026-11-19">2026 / 11 / 19</time></div><div><h4>CV에 대학 1학년 종합 성적 순위 추가</h4><p>cv.hachile.org의 중국어와 영어 소개에 1학년 성적이 단과대 상위 5%, 전공 상위 10%였음을 추가했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.10.8</strong><time datetime="2026-11-19">2026 / 11 / 19</time></div><div><h4>Tools에 USAddressGen 추가</h4><p>tools.hachile.org의 지도와 네트워크에 미국 주소 테스트 데이터를 생성하는 USAddressGen을 추가했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.10.7</strong><time datetime="2026-11-10">2026 / 11 / 10</time></div><div><h4>대학 유료 투표 활동 기록 공개</h4><p>blog.hachile.org에 대학 내 유료 투표 기록을 익명화해 게시했습니다. 규칙과 관찰, 제안을 보존했으며 글 날짜는 2026년 3월 15일입니다.</p></div></div>
+        <div class="release"><div><strong>v1.10.6</strong><time datetime="2026-11-10">2026 / 11 / 10</time></div><div><h4>《와이촨사 기행》 게시</h4><p>blog.hachile.org에 고요함과 위대함을 찾는 이들에게 보내는 《와이촨사 기행》을 사진 4장 및 설명과 함께 올렸습니다. 글 날짜는 2025년 11월 22일입니다.</p></div></div>
+        <div class="release"><div><strong>v1.10.5</strong><time datetime="2026-11-10">2026 / 11 / 10</time></div><div><h4>미래기술반 위챗 공식 계정 운영 종료 공지 보관본 공개</h4><p>blog.hachile.org에 퉁지대 미래기술반 위챗 공식 계정 운영 종료 공지를 게시일, 본문과 이미지 그대로 보관했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.10.4</strong><time datetime="2026-11-03">2026 / 11 / 03</time></div><div><h4>Research 연구 및 프로젝트 성과 페이지 개편</h4><p>research.hachile.org에 성과 8건의 역할, 기술, 수상 내역, 국가 혁신 사업 진행 상황과 논문 투고 여부를 실었습니다. 저장소 링크 9개와 반응형 목차도 제공합니다.</p></div></div>
+        <div class="release"><div><strong>v1.10.3</strong><time datetime="2026-11-03">2026 / 11 / 03</time></div><div><h4>CV에 Research 링크 추가</h4><p>cv.hachile.org의 중영 프로젝트 경력란에 research.hachile.org 링크를 추가했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.10.2</strong><time datetime="2026-11-01">2026 / 11 / 01</time></div><div><h4>Tools에 HACH News 추가</h4><p>tools.hachile.org의 학습과 글쓰기에 AI 아침 소식과 HACH 일보를 제공하는 HACH News를 추가했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.10.1</strong><time datetime="2026-11-01">2026 / 11 / 01</time></div><div><h4>Home에 HACH News 링크 추가</h4><p>Home의 커뮤니티와 도구에 AI 아침 소식과 HACH 일보 보관소 news.hachile.org를 넣고 중영 및 모바일판에 반영했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.10</strong><time datetime="2026-11-01">2026 / 11 / 01</time></div><div><h4>일간 소식 모음 사이트 HACH News 공개</h4><p>news.hachile.org에 AI 아침 소식과 HACH 일보의 날짜별 보관소를 열었습니다. Muse 자동 게시용 본문, 출처 링크, 긴 이미지 형식을 마련하고 예시 뉴스는 넣지 않았습니다.</p></div></div>
+        <div class="release"><div><strong>v1.9.9</strong><time datetime="2026-10-31">2026 / 10 / 31</time></div><div><h4>Tools에 TypeBox 추가</h4><p>tools.hachile.org의 학습과 글쓰기에 Markdown 편집 및 서식 도구 TypeBox를 추가했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.9.8</strong><time datetime="2026-10-30">2026 / 10 / 30</time></div><div><h4>커뮤니티 카드를 연속으로 배치</h4><p>Home의 분류 제목과 사이드바 하위 메뉴를 없애고 모임 23개와 전체 보기 링크를 원래 순서와 아이콘으로 한 그리드에 배치했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.9.7</strong><time datetime="2026-10-30">2026 / 10 / 30</time></div><div><h4>홈페이지 추천 커뮤니티와 위챗 ID 업데이트</h4><p>Home에 모임 23개를 선별했습니다. 소개와 이름 3개를 고치고 전체 보기 링크를 강조했으며 위챗 ID를 gpddev로 바꿨습니다.</p></div></div>
+        <div class="release"><div><strong>v1.9.6</strong><time datetime="2026-10-30">2026 / 10 / 30</time></div><div><h4>커뮤니티 연구 주제 추가</h4><p>groups.hachile.org 소개에 기존 문단 형식을 유지하면서 커뮤니티 민주주의 실천, QQ 모임 제도화와 가치 있는 커뮤니티 조성 연구를 추가했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.9.5</strong><time datetime="2026-10-26">2026 / 10 / 26</time></div><div><h4>리튬 덴드라이트 논문 읽기 노트 게시</h4><p>blog.hachile.org에 리튬 덴드라이트 논문 3편의 첫 독서 노트를 올렸습니다. 위상장 모델, 베이지안 매개변수 최적화, 머신러닝 역설계, 학습 과제와 각 DOI를 담았습니다.</p></div></div>
+        <div class="release"><div><strong>v1.9.4</strong><time datetime="2026-10-25">2026 / 10 / 25</time></div><div><h4>블로그 홈 정리 및 CNBlogs 예전 글 이전</h4><p>blog.hachile.org의 메뉴와 제목을 줄이고 프로필 사진을 축소했습니다. 홈 링크를 home.hachile.org로, 고정 글을 ‘제 블로그에 오신 것을 환영합니다’로 바꾸고 CNBlogs 공개 글 6편의 날짜, 코드와 삽화 4장을 보존해 이전했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.9.3</strong><time datetime="2026-10-25">2026 / 10 / 25</time></div><div><h4>영국 연수 소감과 옥스퍼드 여행기 게시</h4><p>blog.hachile.org에 《영국 연수 소감》과 《잔디밭, 무지개, 그리고 담장 없는 대학》을 게시하고 여행기의 풍경 사진 2장을 보존했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.9.2</strong><time datetime="2026-10-23">2026 / 10 / 23</time></div><div><h4>주식 투자 모임 추가</h4><p>groups.hachile.org의 캠퍼스와 취미에 주식 투자 모임 1040957207을 추가했습니다. 해당 분류 33개, QQ 108개, 전체 112개입니다.</p></div></div>
+        <div class="release"><div><strong>v1.9.1</strong><time datetime="2026-10-18">2026 / 10 / 18</time></div><div><h4>역전파와 Transformer 학습 노트 게시</h4><p>blog.hachile.org에 Transformer 학습 노트 원문을 역전파, 단어 임베딩, 어텐션, 다층 퍼셉트론으로 나눠 게시했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.8.11</strong><time datetime="2026-10-18">2026 / 10 / 18</time></div><div><h4>궈하오서원 야사에 QQ 교류 모임 추가</h4><p>ghc.hachile.org 하단과 소개 페이지에 궈하오 야사 QQ 모임 번호 1109714588을 공개했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.8.10</strong><time datetime="2026-10-18">2026 / 10 / 18</time></div><div><h4>퉁지대 잔근육 클럽 추가</h4><p>groups.hachile.org의 캠퍼스와 취미에 퉁지대 잔근육 클럽 1128552670을 추가했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.8.9</strong><time datetime="2026-10-18">2026 / 10 / 18</time></div><div><h4>영상 이상 탐지에 관한 종설 논문 읽기 노트 게시</h4><p>blog.hachile.org에 DNN부터 MLLM까지 영상 이상 탐지를 다룬 종설 논문의 독서 노트를 올려 방법 분류와 이상 해석, 확인할 점을 정리했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.8.8</strong><time datetime="2026-10-16">2026 / 10 / 16</time></div><div><h4>퉁지대 QQbot 교류 모임 추가</h4><p>groups.hachile.org의 캠퍼스와 취미에 퉁지대 QQbot 모임 1128188987을 추가했습니다. 해당 분류 31개, QQ 105개, 전체 109개입니다.</p></div></div>
+        <div class="release"><div><strong>v1.8.7</strong><time datetime="2026-10-15">2026 / 10 / 15</time></div><div><h4>AI 2번 그룹 번호 추가</h4><p>퉁지대 AI 2번 방 832504586을 목록과 소개 페이지에서 복사할 수 있게 했습니다. 3번 방 689315680, 4번 방 1127773531과 전체 수는 그대로입니다.</p></div></div>
+        <div class="release"><div><strong>v1.8.5</strong><time datetime="2026-10-15">2026 / 10 / 15</time></div><div><h4>AI 학술 토론 그룹 번호 확인</h4><p>퉁지대 AI 3번 방(학술 토론)을 689315680으로 확인해 목록과 소개에 반영했습니다. 중복을 피하려고 2번 방 번호는 비워 뒀으며 전체 수는 같습니다.</p></div></div>
+        <div class="release"><div><strong>v1.8.4</strong><time datetime="2026-10-15">2026 / 10 / 15</time></div><div><h4>커뮤니티 분류 정리 및 AI 모임 용도 업데이트</h4><p>교내 및 초기 모임 분류를 정리하고 샤오우가 관리하는 모임 2개를 추가했습니다. AI 교류, 학술 토론과 교내 전용 방을 구분했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.8.3</strong><time datetime="2026-10-13">2026 / 10 / 13</time></div><div><h4>주요 커뮤니티 표시 개선 및 AI 모임 확대</h4><p>groups.hachile.org에서 궈하오와 AI 모임을 각각 2,000명 이상으로 고치고 구성을 보충했습니다. 세 번째 항목을 ‘기대해 주세요’로 바꾸고 AI 2번과 3번 방을 추가해 QQ 100개, 전체 104개가 됐습니다.</p></div></div>
+        <div class="release"><div><strong>v1.8.1</strong><time datetime="2026-10-11">2026 / 10 / 11</time></div><div><h4>퉁지대 귀여운 난량 연구센터 추가</h4><p>groups.hachile.org에 퉁지대 귀여운 난량 연구센터 1129801220을 추가해 QQ 97개, 전체 101개가 됐습니다.</p></div></div>
+        <div class="release"><div><strong>v1.8</strong><time datetime="2026-10-11">2026 / 10 / 11</time></div><div><h4>퉁지대 계정 증명 기능을 간소화해 독립 사이트로 분리</h4><p>tj.hachile.org는 검색이나 교내 안내 없이 증명 코드 발급과 확인만 제공합니다. 익명 일회용 증명 서버를 재사용하며 대학 승인 후 인증을 엽니다. 사이트 목록도 조정했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.7</strong><time datetime="2026-10-10">2026 / 10 / 10</time></div><div><h4>퉁지대 사이트 모음과 계정 증명서 서식 공개</h4><p>tongji.hachile.org에 USTC를 참고해 교내 서비스, 학습, 모임 링크와 일회용 계정 증명 서버 서식을 마련하고 목록에 등록했습니다. 정식 인증은 대학 승인 후 시작합니다.</p></div></div>
+        <div class="release"><div><strong>v1.6.17</strong><time datetime="2026-10-09">2026 / 10 / 09</time></div><div><h4>온라인 커뮤니티 총수를 100개로 갱신</h4><p>groups.hachile.org 통계에 위챗 공식 계정, Discord, Telegram과 QQ 채널을 포함해 QQ 모임 96개와 기타 모임 4개를 집계했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.6.16</strong><time datetime="2026-10-09">2026 / 10 / 09</time></div><div><h4>퉁지대 AI 및 대규모 언어 모델 모임 인원수 업데이트</h4><p>groups.hachile.org 홈과 주요 모임 소개에서 퉁지대 AI 모임 인원을 1,000명으로 수정했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.6.15</strong><time datetime="2026-10-09">2026 / 10 / 09</time></div><div><h4>tongji.qq.life 개발 모임 추가</h4><p>groups.hachile.org 신규 목록에 tongji.qq.life 개발 모임 1121262961을 추가했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.6.13</strong><time datetime="2026-10-09">2026 / 10 / 09</time></div><div><h4>커뮤니티 소개 형식 조정</h4><p>groups.hachile.org 소개의 마지막 문장과 문단 형식을 다듬었습니다.</p></div></div>
+        <div class="release"><div><strong>v1.6.12</strong><time datetime="2026-10-07">2026 / 10 / 07</time></div><div><h4>커뮤니티 홈에 자기소개와 운영 취지 추가</h4><p>groups.hachile.org 첫머리에 온라인 활동명, 모임과 전파 범위를 소개하고 연결, 지속성과 자신의 디지털화에 대한 생각을 담았습니다.</p></div></div>
+        <div class="release"><div><strong>v1.6.11</strong><time datetime="2026-10-07">2026 / 10 / 07</time></div><div><h4>커뮤니티 목록에 QQ 그룹 9개 추가</h4><p>groups.hachile.org에 QQ 모임 9개를 추가하고 방장을 넘긴 뒤에도 제가 실제로 관리하는 모임을 표시했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.6.10</strong><time datetime="2026-10-07">2026 / 10 / 07</time></div><div><h4>HDFZ QQ 채널 추가</h4><p>groups.hachile.org에 HDFZ QQ 채널을 추가했습니다. 텐센트 채널 ID는 hdfzpd2222입니다.</p></div></div>
+        <div class="release"><div><strong>v1.6.9</strong><time datetime="2026-10-06">2026 / 10 / 06</time></div><div><h4>wplace 교류 모임 추가</h4><p>groups.hachile.org 신규 목록에 wplace 모임 1025330162를 추가했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.6.8</strong><time datetime="2026-10-06">2026 / 10 / 06</time></div><div><h4>중국어 글꼴 설정 복원</h4><p>Home의 중국어 글꼴 조합을 원래대로 복원하고 개인 사이트의 Site 링크는 남겼습니다.</p></div></div>
+        <div class="release"><div><strong>v1.6.7</strong><time datetime="2026-10-06">2026 / 10 / 06</time></div><div><h4>개인 사이트 목록에 Site 추가 및 중국어 글꼴 통일</h4><p>Home의 개인 사이트에 site.hachile.org를 추가하고 중국어 글꼴을 첫 소개 문단과 같은 글꼴로 통일했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.6.6</strong><time datetime="2026-10-05">2026 / 10 / 05</time></div><div><h4>다른 활동명 카드의 글자 크기 조정</h4><p>Home의 다른 활동명 카드에서 설명과 QQ 번호 글자 크기를 기존의 60%로 줄이고 이름은 유지했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.6.4</strong><time datetime="2026-10-04">2026 / 10 / 04</time></div><div><h4>커뮤니티 목록에 자각몽 모임 추가</h4><p>groups.hachile.org에 자각몽 모임을 추가했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.6.2</strong><time datetime="2026-10-03">2026 / 10 / 03</time></div><div><h4>커뮤니티 기록에 친구들의 평가 추가</h4><p>groups.hachile.org에 2025년 단체 채팅의 평가와 당시 개설 및 활동 중인 모임 수를 실었습니다.</p></div></div>
+        <div class="release"><div><strong>v1.5.13</strong><time datetime="2026-09-30">2026 / 09 / 30</time></div><div><h4>커뮤니티 목록에 궈하오서원 26학번 모임 추가</h4><p>groups.hachile.org에 퉁지대 궈하오서원 26학번 모임을 추가하고 현재 가입 불가로 표시했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.5.10</strong><time datetime="2026-09-28">2026 / 09 / 28</time></div><div><h4>Hachile 운영 취지에 연속성 추가</h4><p>The Hachile Project의 취지에 오랜 친구들과 연락하고 모임의 인연을 이어 간다는 뜻을 더했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.5.8</strong><time datetime="2026-09-27">2026 / 09 / 27</time></div><div><h4>커뮤니티 목록에 교류 모임 추가</h4><p>groups.hachile.org에 QQ 모임 5개를 추가했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.5.7</strong><time datetime="2026-09-27">2026 / 09 / 27</time></div><div><h4>Hachile Bot 교류 모임 링크 추가</h4><p>bot.hachile.org의 Hachile 카드에 QQ 모임 822082293을 넣고 클릭으로 번호를 복사할 수 있게 했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.5.3</strong><time datetime="2026-09-27">2026 / 09 / 27</time></div><div><h4>Hachile 운영 취지 게시</h4><p>The Hachile Project 홈에 온라인 정체성, 커뮤니티와 연결에 대한 운영 취지를 담았습니다.</p></div></div>
+        <div class="release"><div><strong>v1.5</strong><time datetime="2026-09-26">2026 / 09 / 26</time></div><div><h4>The Hachile Project 소개 페이지 공개</h4><p>site.hachile.org를 열어 Hachile 사이트의 소개, 링크와 Home 변경 내역을 모았습니다.</p></div></div>
+        <div class="release"><div><strong>v1.3.24</strong><time datetime="2026-09-26">2026 / 09 / 26</time></div><div><h4>포털 링크 설명 보강</h4><p>Hachile Portal의 이력서와 개인 홈페이지 설명을 늘리고 카드 높이를 조정했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.3.22</strong><time datetime="2026-09-26">2026 / 09 / 26</time></div><div><h4>Home 카드 배치 조정</h4><p>자주 찾는 사이트 카드의 글자 크기와 간격을 맞추고 PC판에서 활동명 카드 5개를 한 줄에 배치했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.3.21</strong><time datetime="2026-09-26">2026 / 09 / 26</time></div><div><h4>Bot 사이트에 배포 설정 프로젝트 추가</h4><p>bot.hachile.org의 봇 소개 아래에 config-for-qq-bot 프로젝트 링크를 추가했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.3.20</strong><time datetime="2026-09-26">2026 / 09 / 26</time></div><div><h4>포털에 간단한 자기소개 링크 추가</h4><p>Hachile Portal의 중영 PC판과 모바일판에 hachile.org/gunpowder 링크를 추가하고 잘못 바뀐 설명을 복원했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.3.13</strong><time datetime="2026-09-26">2026 / 09 / 26</time></div><div><h4>별도 모바일 버전 공개</h4><p>사이드바 없는 중영 모바일판을 추가하고 왼쪽 위 사이트 이름 아래에 home.hachile.org를 표시했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.3.12</strong><time datetime="2026-09-26">2026 / 09 / 26</time></div><div><h4>CV 영어판 공개</h4><p>cv.hachile.org 상단의 돌아가기 링크를 중영 전환으로 바꾸고 영문 이력서 전문을 추가했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.3.11</strong><time datetime="2026-09-25">2026 / 09 / 25</time></div><div><h4>커뮤니티 기록 보강</h4><p>groups.hachile.org 목록에 QQ 모임과 다른 플랫폼 커뮤니티 링크를 보강했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.3.10</strong><time datetime="2026-09-25">2026 / 09 / 25</time></div><div><h4>커뮤니티 및 봇 계정 링크 추가</h4><p>모임 목록 아래에 groups.hachile.org, 다른 활동명 아래에 bot.hachile.org 링크를 추가했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.3.9</strong><time datetime="2026-09-25">2026 / 09 / 25</time></div><div><h4>온라인 커뮤니티 기록 보관소 공개</h4><p>groups.hachile.org에 옛 사이트에서 공개한 QQ 모임과 위챗 공식 계정 이름을 모으고 주요 모임 3개의 소개 페이지를 만들었습니다.</p></div></div>
+        <div class="release"><div><strong>v1.3.8</strong><time datetime="2026-09-24">2026 / 09 / 24</time></div><div><h4>포털 제목과 링크 카드 조정</h4><p>Hachile Portal에 중영 환영 제목을 넣고 소개 글자 크기와 링크 카드 3개의 높이를 줄였습니다.</p></div></div>
+        <div class="release"><div><strong>v1.3.7</strong><time datetime="2026-09-24">2026 / 09 / 24</time></div><div><h4>홈페이지 프로필 사진과 자기소개 조정</h4><p>홈페이지 프로필 사진을 줄여 위치를 바꾸고 그라데이션과 모서리 표시를 없앴습니다. 자기소개와 취미 글도 고쳤습니다.</p></div></div>
+        <div class="release"><div><strong>v1.3.6</strong><time datetime="2026-09-24">2026 / 09 / 24</time></div><div><h4>포털 이름 변경</h4><p>중국어와 영어 PC판, 모바일판의 브라우저 탭 이름을 Hachile Portal로 통일했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.3.4</strong><time datetime="2026-09-24">2026 / 09 / 24</time></div><div><h4>프로필 사진 둘레의 그라데이션 조정</h4><p>프로필 사진을 온전히 보이게 하고 왼쪽 부채꼴 띠만 어두운색에서 흰색으로 바뀌게 했습니다. 모바일에서는 사진 전체를 따로 표시합니다.</p></div></div>
+        <div class="release"><div><strong>v1.3.3</strong><time datetime="2026-09-24">2026 / 09 / 24</time></div><div><h4>CV의 홈페이지 링크 조정</h4><p>cv.hachile.org 하단의 개인 홈페이지 링크를 home.hachile.org로 바꿨습니다.</p></div></div>
+        <div class="release"><div><strong>v1.3.2</strong><time datetime="2026-09-24">2026 / 09 / 24</time></div><div><h4>포털 문구 조정</h4><p>Hachile 중국어 포털의 PC판과 모바일판 상단에서 로고 문구를 삭제했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.3.1</strong><time datetime="2026-09-24">2026 / 09 / 24</time></div><div><h4>아이콘과 프로필 사진 세부 조정</h4><p>프로필 사진 둘레를 흐리게 하고 연락처와 소셜 미디어 아이콘을 갱신했습니다. 모임 링크도 추가했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.3.0</strong><time datetime="2026-09-24">2026 / 09 / 24</time></div><div><h4>사이트와 커뮤니티 표시 방식 업데이트</h4><p>Tools와 소셜 미디어 링크를 추가하고 홈페이지 프로필 사진과 모임 카드 배치를 바꿨습니다.</p></div></div>
+        <div class="release"><div><strong>v1.2.0</strong><time datetime="2026-09-24">2026 / 09 / 24</time></div><div><h4>홈페이지 레이아웃 조정</h4><p>메뉴와 자주 찾는 사이트를 정리하고 프로필 사진을 키웠습니다. 변경 내역은 게시판 아래로 옮겼습니다.</p></div></div>
+        <div class="release"><div><strong>v1.1.0</strong><time datetime="2026-09-23">2026 / 09 / 23</time></div><div><h4>중국어와 영어 전환 및 사이트 내 게시판 지원</h4><p>이름을 Gunpowder Central로 바꾸고 라이트 및 다크 모드, 영어판, 아이콘과 게시판을 추가했습니다.</p></div></div>
+        <div class="release"><div><strong>v1.0.0</strong><time datetime="2026-09-23">2026 / 09 / 23</time></div><div><h4>첫 정식 버전 공개</h4><p>Hachile.org 개인 사이트 모음의 첫 정식 버전입니다. Home은 어두운 문서형 화면에 자기소개, 사이트 안내, 자료, 모임, 연락처와 게시판을 모았습니다.</p></div></div>
+        <p class="changelog-note">초기 버전 이전 주소 <a href="http://old.hachile.org/">old.hachile.org</a>。</p>
+      </div></details>
+      <footer class="footer">
+        <span>© 2026 GPDdev · Gunpowder Central</span>
+        <a href="https://hachile.org/ko/">visit hachile.org</a>
+        <a href="#top">맨 위로</a>
+      </footer>
+    </main>
+  </div>
+
+  <dialog class="search" aria-label="사이트 검색">
+    <div class="search-bar">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 10a8 8 0 1 1-16 0 8 8 0 1 1 16 0M16 16l6 6"/></svg>
+      <input type="search" aria-label="사이트 검색" autocomplete="off" placeholder="작품, 글, 사이트, 모임 이름, 계정 검색" autofocus>
+      <button type="button" aria-label="검색 닫기"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M5 19 19 5"/></svg></button>
+    </div>
+    <div class="results"></div>
+    <p role="status"></p>
+  </dialog>
+  <div class="toast" aria-live="polite"></div>
+  <script type="application/json" id="ui-text">{"loading":"게시글을 불러오는 중…","empty":"아직 글이 없습니다. 첫 글을 남겨 보세요.","unavailable":"지금은 게시판을 이용할 수 없습니다. 잠시 후 다시 시도해 주세요.","preview":"로컬 미리보기에서는 게시판에 연결되지 않습니다.","visit":"실제 사이트의 게시판 열기","previewButton":"미리보기 전용","newTopic":"새 글 쓰기","reply":"이 글에 답글 쓰기","replyAction":"답글","recent":"최근 게시글","back":"전체 글 목록으로","deleted":"삭제됨","verifying":"인증 화면을 불러오는 중…","retry":"다시 인증","widgetError":"인증 화면을 불러오지 못했습니다.","temporaryKey":"글이 등록됐지만 브라우저에 삭제 키를 저장하지 못했습니다. 이 페이지를 벗어나거나 새로고침하면 직접 삭제할 수 없습니다.","replies":"개의 답글","delete":"내 글 삭제","confirm":"이 글을 삭제하시겠습니까?","posted":"등록했습니다.","removed":"삭제했습니다.","verify":"먼저 인증을 완료해 주세요.","rate_limited":"너무 자주 글을 올리고 있습니다. 1분 후 다시 시도해 주세요.","verification_failed":"인증에 실패했습니다. 다시 시도해 주세요.","invalid_fields":"닉네임과 본문의 길이를 확인해 주세요.","not_yours":"이 브라우저에 해당 글의 삭제 키가 없습니다.","server_error":"서버 오류가 발생했습니다. 다시 시도해 주세요.","copied":"복사 완료","dark":"다크 모드","light":"라이트 모드","collapse":"접기","section":"섹션","locate":"Enter 키로 해당 위치로 이동","noResults":"검색 결과가 없습니다. 다른 검색어를 입력해 보세요.","log":"변경 내역"}</script>
+  <script defer src="/assets/page-controls.js"></script>
+  <script src="/assets/app.js?v=2.0.1"></script>
+  <script src="/assets/shanghai.js?v=2.0.1" defer></script>
+  <script src="/assets/discussion.js?v=2.0.1" defer></script>
+  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"3c0896dc45254390b07fa67a037d1e5d"}'></script>
+  <script defer src="https://site.hachile.org/guide/embed-v1.js" integrity="sha384-Jwi9i9OC1APZ2h+zSwaFtfD6y4o9ZO8B/gTj1KJpLCWQmmEM4Kt9HVjHb44LIB/c" crossorigin="anonymous" referrerpolicy="origin"></script>
+</body>
+</html>

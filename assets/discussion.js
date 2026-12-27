@@ -1,27 +1,7 @@
 (() => {
   const apiOrigin = 'https://home-api.hachile.org';
-  const english = document.documentElement.lang === 'en';
-  const labels = english ? {
-    loading: 'Loading discussions…', empty: 'No topics yet. Start the first one.', unavailable: 'Discussions are temporarily unavailable. Please try again later.',
-    preview: 'This preview is disconnected from the live discussion.', visit: 'Open live discussions', previewButton: 'Preview only',
-    newTopic: 'Start a topic', reply: 'Reply to this topic', replyAction: 'Reply', recent: 'Recent discussions', back: 'All topics', deleted: 'Deleted',
-    verifying: 'Loading verification…', retry: 'Retry verification', widgetError: 'Unable to load verification.',
-    temporaryKey: 'Published. Your browser could not save the deletion key. You can only delete this post until you leave or reload this page.',
-    replies: 'replies', delete: 'Delete my post', confirm: 'Delete this post?', posted: 'Published.', removed: 'Deleted.',
-    verify: 'Please complete the verification.', rate_limited: 'Please wait a minute before posting again.',
-    verification_failed: 'Verification failed. Please try again.', invalid_fields: 'Please check the length of your name and message.',
-    not_yours: 'This browser does not hold the deletion key.', server_error: 'Server error. Please try again.'
-  } : {
-    loading: '正在加载讨论…', empty: '还没有主题，来发第一帖吧。', unavailable: '讨论区暂时不可用，请稍后再试。',
-    preview: '本地预览未连接讨论区。', visit: '访问线上讨论区', previewButton: '仅供预览',
-    newTopic: '发布新主题', reply: '回复这个主题', replyAction: '回复', recent: '最近的讨论', back: '返回全部主题', deleted: '已删除',
-    verifying: '正在加载人机验证…', retry: '重新验证', widgetError: '人机验证加载失败。',
-    temporaryKey: '发布成功。浏览器无法保存删除凭证，刷新或离开页面后将无法自行删除。',
-    replies: '条回复', delete: '删除我的帖子', confirm: '确定删除这条内容吗？', posted: '发布成功。', removed: '已删除。',
-    verify: '请先完成人机验证。', rate_limited: '发帖太频繁，请一分钟后再试。',
-    verification_failed: '验证失败，请重试。', invalid_fields: '请检查昵称和内容长度。',
-    not_yours: '当前浏览器没有这条内容的删除密钥。', server_error: '服务器暂时出错，请重试。'
-  };
+  const lang = document.documentElement.lang;
+  const labels = JSON.parse(document.getElementById('ui-text').textContent);
   const form = document.getElementById('discussion-form');
   if (!form) return;
   const list = document.getElementById('discussion-threads');
@@ -39,8 +19,7 @@
   // The Worker accepts only the production origin, including for CORS reads.
   if (location.origin !== 'https://home.hachile.org') {
     const visit = node('a', '', labels.visit);
-    const mobile = /\/m\/(?:en\/)?(?:index\.html)?$/.test(location.pathname);
-    visit.href = 'https://home.hachile.org/' + (mobile ? 'm/' : '') + (english ? 'en/' : '') + '#discussion';
+    visit.href = 'https://home.hachile.org' + location.pathname.replace(/index\.html$/, '') + '#discussion';
     boardStatus.replaceChildren(labels.preview + ' ', visit);
     refresh.hidden = true;
     submit.disabled = true;
@@ -74,7 +53,7 @@
     if (text !== undefined) element.textContent = text;
     return element;
   }
-  function time(timestamp) { return new Date(timestamp * 1000).toLocaleString(english ? 'en-US' : 'zh-CN'); }
+  function time(timestamp) { return new Date(timestamp * 1000).toLocaleString(lang); }
   function errorText(error) { return labels[error.message] || labels.unavailable; }
   function saveOwned() {
     try { localStorage.setItem('home-discussion-owned', JSON.stringify(owned)); return true; }
@@ -94,7 +73,10 @@
     } else if (root) card.append(node('strong', '', message.hidden ? labels.deleted : message.title));
     if (!root) card.append(node('strong', '', message.hidden ? labels.deleted : message.author));
     const info = [message.hidden ? labels.deleted : message.author, time(message.createdAt)];
-    if (inList) info.push(`${message.replyCount} ${labels.replies}`);
+    if (inList) {
+      const one = { en: 'reply', de: 'Antwort', fr: 'réponse', it: 'risposta' }[lang];
+      info.push(message.replyCount + ' ' + (message.replyCount === 1 && one || labels.replies));
+    }
     card.append(node('small', 'thread-meta', info.join(' / ')));
     card.append(node('p', '', message.hidden ? labels.deleted : message.body));
     if (!message.hidden && owned[message.id]) {

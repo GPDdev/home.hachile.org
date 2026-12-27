@@ -1,3 +1,5 @@
+import { languages, route, languageMenu, alternates } from './languages.mjs';
+import { chineseUI, englishUI } from './interface.mjs';
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const translations = {
@@ -509,7 +511,7 @@ const translations = {
   '正在加载讨论…': 'Loading discussions…', '返回顶部': 'Back to top'
 };
 
-const source = readFileSync(new URL('../index.html', import.meta.url), 'utf8');
+
 const englishLabels = {
   '主导航': 'Main navigation',
   '搜索本站': 'Search this site',
@@ -522,35 +524,75 @@ const englishLabels = {
   '想聊些什么？': 'What is on your mind?',
   '写下你的想法…': 'Share your thoughts…'
 };
-let html = source.replace('<html lang="zh-CN">', '<html lang="en">')
-  .replace(/<meta name="description" content="[^"]+">/, '<meta name="description" content="Gunpowder Central brings together my projects, writing, communities and contact details.">')
-  .replace('https://site.hachile.org/terms/#discussion', 'https://site.hachile.org/terms/en/#discussion')
-  .replaceAll('href="https://dev.hachile.org/"', 'href="https://dev.hachile.org/en/"')
-  .replace('href="https://hachile.org/"', 'href="https://hachile.org/en/"')
-  .replaceAll('="./assets/', '="../assets/')
-  .replace('href="/en/" lang="en">English', 'href="/" lang="zh-CN">中文')
-  .replace(/(aria-label|alt|placeholder)="([^"]+)"/g, (full, attr, label) => {
-    if (/[^\x00-\x7f]/.test(label) && !englishLabels[label]) throw new Error('Missing label: ' + label);
-    return englishLabels[label] ? `${attr}="${englishLabels[label]}"` : full;
+const base = new URL('../', import.meta.url);
+const load = file => readFileSync(new URL(file, base), 'utf8');
+const json = file => JSON.parse(load('tools/locales/' + file + '.json'));
+const source = load('index.html').replaceAll('\r\n', '\n')
+  .replace(/<!-- language:start -->[\s\S]+?<!-- language:end -->/, '<!-- language -->')
+  .replace(/<script type="application\/json" id="ui-text">[^\n]+<\/script>/, '<!-- ui -->')
+  .replace(/<link rel="alternate" [^\n]+\n  /g, '');
+const escape = text => text.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
+const en = { ...translations, ...englishLabels, ...englishUI,
+  'Gunpowder 的个人主页：作品、文章、常用站点、社群、联系方式与讨论区。': 'Gunpowder Central brings together my projects, writing, communities and contact details.',
+  '更新日志': 'Changelog',
+  '搜索本站': 'Search',
+  '切换语言': 'Change language',
+  '点击复制': 'click to copy',
+  '主页新增八种语言和点击特效': 'Eight languages and a new click effect',
+  'Home 和 Hachile 门户现可切换八种语言。点击页面会出现短暂的像素火花，开启减少动态效果后自动关闭。新版门户保留简历、个人主页、Sky 和个人介绍入口。': 'Switch between eight languages on Home and the Hachile portal. A click sends out a few pixel sparks unless you prefer reduced motion. The redesigned portal keeps the links to my CV, homepage, Sky and personal profile.'
+};
+const release = /<div class="release"><div><strong>([^<]+)<\/strong>(.*?)<h4>(.*?)<\/h4><p>(.*?)<\/p><\/div><\/div>/g;
+const versions = new Set([...source.matchAll(release)].map(row => row[1]));
+if (versions.size !== source.split('class="release"').length - 1) throw Error('Check duplicate or malformed releases');
+
+for (const [code, lang] of languages) {
+  const dictionary = !code ? {} : code === 'en' ? en : json(code);
+  const archive = !code || code === 'en' ? {} : json('history-' + code);
+  const notes = code && code !== 'fz' && code !== 'en' ? json('notes-' + code) : {};
+  function t(key) {
+    if (!code) return key;
+    if (/^\d+ 点击复制$/.test(key) || (code === 'en' && key.endsWith('点击复制') && !dictionary[key])) return key.replace('点击复制', dictionary['点击复制']);
+    if (!dictionary[key] && /[\u3400-\u9fff]/.test(key)) throw Error(code + ': missing ' + key);
+    return dictionary[key] || key;
+  }
+  const ui = Object.fromEntries(Object.entries(chineseUI).map(([key, text]) => [key, t(text)]));
+  const text = source.replace(release, (row, version, stamp, title, description) => {
+    if (!code) return row;
+    let heading, body;
+    if (archive[version]) {
+      if (code === 'fz') [heading, body] = archive[version];
+      else {
+        heading = archive[version];
+        body = notes[version];
+      }
+    } else {
+      heading = t(title);
+      body = t(description);
+    }
+    if (!heading || !body) throw Error('Missing history: ' + lang + ' ' + version);
+    return '<div class="release"><div><strong>' + version + '</strong>' + stamp + '<h4>' + escape(heading) + '</h4><p>' + escape(body) + '</p></div></div>';
   });
-html = html.replace(/>([^<>]+)</g, (full, inner) => {
-  const text = inner.trim();
-  const translated = translations[text] ?? text.replace(/点击复制$/, 'click to copy');
-  return translated === text ? full : `>${inner.replace(text, translated)}<`;
-});
-const left = [...html.matchAll(/>([^<>]+)</g)].map(match => match[1].trim()).filter(text => /[\u3400-\u9fff]/.test(text) && text !== '中文');
-if (left.length) throw new Error(`Untranslated visible text: ${[...new Set(left)].join(', ')}`);
-mkdirSync(new URL('../en/', import.meta.url), { recursive: true });
-writeFileSync(new URL('../en/index.html', import.meta.url), html);
-
-// Keep identical markup at both widths. The /m/ routes also show the phone layout on large screens.
-function mobilePage(page, english) {
-  return page.replace('<body id="top">', '<body id="top" class="mobile-page">')
-    .replaceAll('="./assets/', '="/assets/')
-    .replaceAll('="../assets/', '="/assets/')
-    .replace(english ? 'href="/" lang="zh-CN">中文' : 'href="/en/" lang="en">English', english ? 'href="/m/" lang="zh-CN">中文' : 'href="/m/en/" lang="en">English');
+  // Older archive text is rendered separately. Never translate account IDs, URLs or scripts.
+  const rendered = text.split(/(<div class="release">[^\n]+|<script\b[^>]*>[\s\S]*?<\/script>)/g)
+    .map((block, i) => i % 2 || !code ? block : block
+      .replace(/(aria-label|alt|placeholder|description" content)="([^"]*)"/g,
+        (all, attr, value) => attr + '="' + escape(code === 'en' && englishLabels[value] || t(value)) + '"')
+      .replace(/>([^<>]+)</g, (all, inner) => {
+        const raw = inner.trim();
+        if (!/[\u3400-\u9fff]/.test(raw) && raw !== 'Changelog') return all;
+        const value = t(raw === 'Changelog' ? '更新日志' : raw);
+        return '>' + inner.replace(raw, () => escape(value)) + '<';
+      })).join('')
+    .replace('<html lang="zh-CN">', '<html lang="' + lang + '">')
+    .replace('<!-- ui -->', '<script type="application/json" id="ui-text">' + JSON.stringify(ui).replaceAll('<', '\\u003c') + '</script>');
+  for (const mobile of [false, true]) {
+    const dir = new URL('.' + route(code, mobile), base);
+    let page = rendered.replace('<title>', alternates('home.hachile.org', mobile) + '\n  <title>')
+      .replace('<!-- language -->', '<!-- language:start -->' + languageMenu(code, mobile, t('切换语言')) + '<!-- language:end -->')
+      .replace('href="https://hachile.org/"', 'href="https://hachile.org' + route(code, mobile) + '"');
+    if (code && code !== 'fz') page = page.replace('https://site.hachile.org/terms/#discussion', 'https://site.hachile.org/terms/en/#discussion').replaceAll('href="https://dev.hachile.org/"', 'href="https://dev.hachile.org/en/"');
+    if (mobile) page = page.replace('<body id="top">', '<body id="top" class="mobile-page">');
+    mkdirSync(dir, { recursive: true });
+    writeFileSync(new URL('index.html', dir), page);
+  }
 }
-
-mkdirSync(new URL('../m/en/', import.meta.url), { recursive: true });
-writeFileSync(new URL('../m/index.html', import.meta.url), mobilePage(source, false));
-writeFileSync(new URL('../m/en/index.html', import.meta.url), mobilePage(html, true));

@@ -5,9 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0b1016">
   <meta name="description" content="Gunpowder 的个人主页：作品、文章、常用站点、社群、联系方式与讨论区。">
+  <link rel="alternate" hreflang="zh-CN" href="https://home.hachile.org/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://home.hachile.org/fz/">
+  <link rel="alternate" hreflang="en" href="https://home.hachile.org/en/">
+  <link rel="alternate" hreflang="ja" href="https://home.hachile.org/ja/">
+  <link rel="alternate" hreflang="ko" href="https://home.hachile.org/ko/">
+  <link rel="alternate" hreflang="de" href="https://home.hachile.org/de/">
+  <link rel="alternate" hreflang="fr" href="https://home.hachile.org/fr/">
+  <link rel="alternate" hreflang="it" href="https://home.hachile.org/it/">
   <title>Gunpowder Central</title>
   <link rel="icon" type="image/png" href="/火药.png">
-  <link rel="stylesheet" href="./assets/home.css?v=2.0">
+  <link rel="stylesheet" href="/assets/home.css?v=2.0.1">
   <script>
     try {
       document.documentElement.dataset.theme = localStorage.getItem('home-theme') === 'light' ? 'light' : 'dark';
@@ -28,12 +36,11 @@
     </nav>
     <div class="util">
       <a href="https://github.com/GPDdev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 22v-3Q2 19 2 11q0-2 2-4Q3 4 4 2q3 0 5 2 3-1 6 0 2-2 5-2 1 2 0 5 2 2 2 4 0 8-6 8v3M8 21q-4 1-6-3"/></svg>GitHub</a>
-      <a href="https://x.com/GPDdev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h5l13 18h-5Z M3 21l7-8m4-3 6-7"/></svg>@GPDdev</a>
     </div>
     <div class="settings">
       <button class="search-trigger" type="button" aria-label="搜索本站" aria-keyshortcuts="Control+k Meta+k" aria-haspopup="dialog" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 10a8 8 0 1 1-16 0 8 8 0 1 1 16 0M16 16l6 6"/></svg><span>搜索本站</span><kbd>Ctrl K</kbd></button>
       <button class="theme-toggle" type="button" aria-label="切换亮色或暗色模式"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 0 .01 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5m13 13L20 20M4 20l1.5-1.5m13-13L20 4"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15a9 9 0 0 1-11-12 9 9 0 1 0 11 12Z"/></svg><span>亮色模式</span></button>
-      <a class="language-link" href="/en/" lang="en">English</a>
+      <!-- language:start --><label class="locale" title="切换语言"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.5" ry="9.5"/><path d="M2.5 12h19"/></svg><span>简体中文</span><svg aria-hidden="true" viewBox="0 0 12 12"><path d="m2 4 4 4 4-4"/></svg><select aria-label="切换语言"><option lang="zh-CN" value="/" selected>简体中文</option><option lang="zh-Hant" value="/fz/">繁體中文</option><option lang="en" value="/en/">English</option><option lang="ja" value="/ja/">日本語</option><option lang="ko" value="/ko/">한국어</option><option lang="de" value="/de/">Deutsch</option><option lang="fr" value="/fr/">Français</option><option lang="it" value="/it/">Italiano</option></select></label><!-- language:end -->
     </div>
   </aside>
 
@@ -60,13 +67,13 @@
         <div class="head"><h2>精选作品</h2><small>SELECTED WORK</small><a href="https://dev.hachile.org/">更多项目</a></div>
         <div class="works">
           <a href="https://dev.hachile.org/games/last-bus/">
-            <figure><img src="./assets/featured/last-bus.jpg" alt="雨夜中的嘉松线末班车"></figure>
+            <figure><img src="/assets/featured/last-bus.jpg" alt="雨夜中的嘉松线末班车"></figure>
             <small class="kind">网页游戏 / 在线试玩</small>
             <h3>最后一班嘉松线</h3>
             <p>23:47，你在空无一人的末班车上醒来。雨还在下，电话响了。</p>
           </a>
           <a href="https://blog.hachile.org/posts/apriltag-bridge-deflection/">
-            <figure><img src="./assets/featured/bridge.webp" alt="用桐木条和蜡线搭出的双塔斜拉桥模型"></figure>
+            <figure><img src="/assets/featured/bridge.webp" alt="用桐木条和蜡线搭出的双塔斜拉桥模型"></figure>
             <small class="kind">实验笔记 / 计算机视觉</small>
             <h3>用 AprilTag 看一座轻量化斜拉桥的挠度</h3>
             <p>车过桥时，桥面往下弯了多少？我们搭了一座 1.6 米长的桥，用视频量了量。</p>
@@ -152,25 +159,25 @@
       <section class="page-section" id="contact">
         <div class="head"><h2>联系方式</h2><small>CONTACT</small></div>
         <p class="lead">欢迎交换友链谢谢喵QAQ</p>
-        <div class="contact-grid"><button class="contact-card copy-card" data-copy="1213956808"><img loading="lazy" src="./assets/social/qq.svg" alt=""><span>QQ</span><strong>1213956808</strong><small>点击复制号码</small></button><button class="contact-card copy-card" data-copy="gpddev"><img loading="lazy" src="./assets/social/wechat.svg" alt=""><span>微信</span><strong>gpddev</strong><small>点击复制微信号</small></button><a class="contact-card" href="mailto:hejiale.ai@outlook.com"><img loading="lazy" src="./assets/social/outlook.svg" alt=""><span>EMAIL</span><strong>hejiale.ai@outlook.com</strong><small>发送邮件</small></a></div>
+        <div class="contact-grid"><button class="contact-card copy-card" data-copy="1213956808"><img loading="lazy" src="/assets/social/qq.svg" alt=""><span>QQ</span><strong>1213956808</strong><small>点击复制号码</small></button><button class="contact-card copy-card" data-copy="gpddev"><img loading="lazy" src="/assets/social/wechat.svg" alt=""><span>微信</span><strong>gpddev</strong><small>点击复制微信号</small></button><a class="contact-card" href="mailto:hejiale.ai@outlook.com"><img loading="lazy" src="/assets/social/outlook.svg" alt=""><span>EMAIL</span><strong>hejiale.ai@outlook.com</strong><small>发送邮件</small></a></div>
         <div class="subsection" id="social"><h3>社交媒体 <small>SOCIAL</small></h3><div class="social-grid" id="social-list">
-          <a href="https://space.bilibili.com/535607835"><img loading="lazy" src="./assets/social/bilibili.png" alt="">Bilibili</a>
-          <a href="https://www.zhihu.com/people/gunpowder-92"><img loading="lazy" src="./assets/social/zhihu.png" alt="">知乎</a>
-          <a href="https://f.yourtj.de/u/61"><img loading="lazy" src="./assets/social/yourtj.png" alt="">YourTJ</a>
-          <a href="https://github.com/GPDdev"><img loading="lazy" src="./assets/social/github.svg" alt="">GitHub</a>
-          <a href="https://x.com/GPDdev" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="./assets/social/x.png" alt=""><span class="social-text"><strong>X / Twitter</strong><small>@GPDdev</small></span></a>
-          <a href="https://www.instagram.com/Gpdinst/"><img loading="lazy" src="./assets/social/instagram.png" alt="">Instagram</a>
-          <a href="https://www.reddit.com/u/Gunpowderedd"><img loading="lazy" src="./assets/social/reddit.png" alt="">Reddit</a>
-          <a href="https://steamcommunity.com/profiles/76561199868768518"><img loading="lazy" src="./assets/social/steam.png" alt="">Steam</a>
-          <a href="https://www.luogu.com.cn/user/316855"><img loading="lazy" src="./assets/social/luogu.png" alt="">洛谷</a>
-          <a href="https://www.cnblogs.com/gunpowder/"><img loading="lazy" src="./assets/social/cnblogs.svg" alt="">博客园</a>
-          <button class="copy-card" data-copy="42283614369"><img loading="lazy" src="./assets/social/xiaohongshu.svg" alt="">小红书号：42283614369</button>
-          <button class="copy-card" data-copy="79492713231"><img loading="lazy" src="./assets/social/douyin.png" alt="">抖音号：79492713231</button>
-          <a href="https://t.me/anontjer" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="./assets/social/telegram.svg" alt=""><span class="social-text"><strong>Telegram</strong><small>t.me/anontjer</small></span></a>
-          <a href="https://vk.ru/id763045144" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="./assets/social/vk.png" alt=""><span class="social-text"><strong>VK</strong><small>vk.ru/id763045144</small></span></a>
-          <a href="https://www.youtube.com/@Gunpowderytb" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="./assets/social/youtube.png" alt=""><span class="social-text"><strong>YouTube</strong><small>@Gunpowderytb</small></span></a>
-          <a href="https://www.facebook.com/profile.php?id=61579197617564" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="./assets/social/facebook.png" alt=""><span class="social-text"><strong>Facebook</strong><small>61579197617564</small></span></a>
-          <a href="https://www.threads.com/@gpdinst" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="./assets/social/threads.png" alt=""><span class="social-text"><strong>Threads</strong><small>@gpdinst</small></span></a>
+          <a href="https://space.bilibili.com/535607835"><img loading="lazy" src="/assets/social/bilibili.png" alt="">Bilibili</a>
+          <a href="https://www.zhihu.com/people/gunpowder-92"><img loading="lazy" src="/assets/social/zhihu.png" alt="">知乎</a>
+          <a href="https://f.yourtj.de/u/61"><img loading="lazy" src="/assets/social/yourtj.png" alt="">YourTJ</a>
+          <a href="https://github.com/GPDdev"><img loading="lazy" src="/assets/social/github.svg" alt="">GitHub</a>
+          <a href="https://x.com/GPDdev" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="/assets/social/x.png" alt=""><span class="social-text"><strong>X / Twitter</strong><small>@GPDdev</small></span></a>
+          <a href="https://www.instagram.com/Gpdinst/"><img loading="lazy" src="/assets/social/instagram.png" alt="">Instagram</a>
+          <a href="https://www.reddit.com/u/Gunpowderedd"><img loading="lazy" src="/assets/social/reddit.png" alt="">Reddit</a>
+          <a href="https://steamcommunity.com/profiles/76561199868768518"><img loading="lazy" src="/assets/social/steam.png" alt="">Steam</a>
+          <a href="https://www.luogu.com.cn/user/316855"><img loading="lazy" src="/assets/social/luogu.png" alt="">洛谷</a>
+          <a href="https://www.cnblogs.com/gunpowder/"><img loading="lazy" src="/assets/social/cnblogs.svg" alt="">博客园</a>
+          <button class="copy-card" data-copy="42283614369"><img loading="lazy" src="/assets/social/xiaohongshu.svg" alt="">小红书号：42283614369</button>
+          <button class="copy-card" data-copy="79492713231"><img loading="lazy" src="/assets/social/douyin.png" alt="">抖音号：79492713231</button>
+          <a href="https://t.me/anontjer" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="/assets/social/telegram.svg" alt=""><span class="social-text"><strong>Telegram</strong><small>t.me/anontjer</small></span></a>
+          <a href="https://vk.ru/id763045144" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="/assets/social/vk.png" alt=""><span class="social-text"><strong>VK</strong><small>vk.ru/id763045144</small></span></a>
+          <a href="https://www.youtube.com/@Gunpowderytb" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="/assets/social/youtube.png" alt=""><span class="social-text"><strong>YouTube</strong><small>@Gunpowderytb</small></span></a>
+          <a href="https://www.facebook.com/profile.php?id=61579197617564" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="/assets/social/facebook.png" alt=""><span class="social-text"><strong>Facebook</strong><small>61579197617564</small></span></a>
+          <a href="https://www.threads.com/@gpdinst" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="/assets/social/threads.png" alt=""><span class="social-text"><strong>Threads</strong><small>@gpdinst</small></span></a>
         </div>
           <button type="button" class="more" aria-expanded="false" aria-controls="social-list" hidden>展开全部社交媒体</button>
         </div>
@@ -199,6 +206,7 @@
         </div>
       </section>
       <details class="changelog" id="changelog"><summary><span><strong>Changelog</strong><small>HACHILE.ORG</small></span><span class="changelog-toggle">展开查看更新日志</span></summary><div class="changelog-body">
+        <div class="release"><div><strong>v2.0.1</strong><time datetime="2026-12-28">2026 / 12 / 28</time></div><div><h4>主页新增八种语言和点击特效</h4><p>Home 和 Hachile 门户现可切换八种语言。点击页面会出现短暂的像素火花，开启减少动态效果后自动关闭。新版门户保留简历、个人主页、Sky 和个人介绍入口。</p></div></div>
         <div class="release"><div><strong>v2.0</strong><time datetime="2026-12-28">2026 / 12 / 28</time></div><div><h4>Gunpowder Central 2.0 上线</h4><p>在 home.hachile.org 看上海像素街景随明暗模式切换，试玩《最后一班嘉松线》，读一篇斜拉桥实验笔记。按 Ctrl + K 搜索站点和社群，也可以问右下角的 Hachi。中英文桌面版和手机版同步更新。</p></div></div>
         <div class="release"><div><strong>v1.43.15</strong><time datetime="2026-12-27">2026 / 12 / 27</time></div><div><h4>开发项目页收录帧序 Studio</h4><p>在 dev.hachile.org 查看帧序的实机界面和源码。输入选题或导入讲稿，逐镜修改旁白、试听中文配音，再在 Windows 本机导出带字幕的横屏或竖屏视频。</p></div></div>
         <div class="release"><div><strong>v1.43.14</strong><time datetime="2026-12-27">2026 / 12 / 27</time></div><div><h4>《站长：1998—2026》上线开发项目页</h4><p>1998 年，九号楼机房里只剩一台旧电脑。你会给毕业生保留账号吗？在 dev.hachile.org 经营一座校园论坛，翻看十年前的回帖，走向九种结局之一。游戏也可下载到本地离线游玩。</p></div></div>
@@ -385,9 +393,11 @@
     <p role="status"></p>
   </dialog>
   <div class="toast" aria-live="polite"></div>
-  <script src="./assets/app.js?v=2.0"></script>
-  <script src="./assets/shanghai.js?v=2.0" defer></script>
-  <script src="./assets/discussion.js?v=2.0" defer></script>
+  <script type="application/json" id="ui-text">{"loading":"正在加载讨论…","empty":"还没有主题，来发第一帖吧。","unavailable":"讨论区暂时不可用，请稍后再试。","preview":"本地预览未连接讨论区。","visit":"访问线上讨论区","previewButton":"仅供预览","newTopic":"发布新主题","reply":"回复这个主题","replyAction":"回复","recent":"最近的讨论","back":"返回全部主题","deleted":"已删除","verifying":"正在加载人机验证…","retry":"重新验证","widgetError":"人机验证加载失败。","temporaryKey":"发布成功。浏览器无法保存删除凭证，刷新或离开页面后将无法自行删除。","replies":"条回复","delete":"删除我的帖子","confirm":"确定删除这条内容吗？","posted":"发布成功。","removed":"已删除。","verify":"请先完成人机验证。","rate_limited":"发帖太频繁，请一分钟后再试。","verification_failed":"验证失败，请重试。","invalid_fields":"请检查昵称和内容长度。","not_yours":"当前浏览器没有这条内容的删除密钥。","server_error":"服务器暂时出错，请重试。","copied":"已复制","dark":"暗色模式","light":"亮色模式","collapse":"收起","section":"栏目","locate":"按 Enter 定位到页面中的对应位置","noResults":"没有找到，换个关键词试试。","log":"更新日志"}</script>
+  <script defer src="/assets/page-controls.js"></script>
+  <script src="/assets/app.js?v=2.0.1"></script>
+  <script src="/assets/shanghai.js?v=2.0.1" defer></script>
+  <script src="/assets/discussion.js?v=2.0.1" defer></script>
   <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"3c0896dc45254390b07fa67a037d1e5d"}'></script>
   <script defer src="https://site.hachile.org/guide/embed-v1.js" integrity="sha384-Jwi9i9OC1APZ2h+zSwaFtfD6y4o9ZO8B/gTj1KJpLCWQmmEM4Kt9HVjHb44LIB/c" crossorigin="anonymous" referrerpolicy="origin"></script>
 </body>

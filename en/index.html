@@ -5,9 +5,17 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0b1016">
   <meta name="description" content="Gunpowder Central brings together my projects, writing, communities and contact details.">
+  <link rel="alternate" hreflang="zh-CN" href="https://home.hachile.org/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://home.hachile.org/fz/">
+  <link rel="alternate" hreflang="en" href="https://home.hachile.org/en/">
+  <link rel="alternate" hreflang="ja" href="https://home.hachile.org/ja/">
+  <link rel="alternate" hreflang="ko" href="https://home.hachile.org/ko/">
+  <link rel="alternate" hreflang="de" href="https://home.hachile.org/de/">
+  <link rel="alternate" hreflang="fr" href="https://home.hachile.org/fr/">
+  <link rel="alternate" hreflang="it" href="https://home.hachile.org/it/">
   <title>Gunpowder Central</title>
   <link rel="icon" type="image/png" href="/火药.png">
-  <link rel="stylesheet" href="../assets/home.css?v=2.0">
+  <link rel="stylesheet" href="/assets/home.css?v=2.0.1">
   <script>
     try {
       document.documentElement.dataset.theme = localStorage.getItem('home-theme') === 'light' ? 'light' : 'dark';
@@ -28,12 +36,11 @@
     </nav>
     <div class="util">
       <a href="https://github.com/GPDdev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 22v-3Q2 19 2 11q0-2 2-4Q3 4 4 2q3 0 5 2 3-1 6 0 2-2 5-2 1 2 0 5 2 2 2 4 0 8-6 8v3M8 21q-4 1-6-3"/></svg>GitHub</a>
-      <a href="https://x.com/GPDdev"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h5l13 18h-5Z M3 21l7-8m4-3 6-7"/></svg>@GPDdev</a>
     </div>
     <div class="settings">
       <button class="search-trigger" type="button" aria-label="Search this site" aria-keyshortcuts="Control+k Meta+k" aria-haspopup="dialog" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 10a8 8 0 1 1-16 0 8 8 0 1 1 16 0M16 16l6 6"/></svg><span>Search</span><kbd>Ctrl K</kbd></button>
       <button class="theme-toggle" type="button" aria-label="Toggle light or dark mode"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 7a5 5 0 1 0 .01 0M12 1v2m0 18v2M1 12h2m18 0h2M4 4l1.5 1.5m13 13L20 20M4 20l1.5-1.5m13-13L20 4"/></svg><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 15a9 9 0 0 1-11-12 9 9 0 1 0 11 12Z"/></svg><span>Light mode</span></button>
-      <a class="language-link" href="/" lang="zh-CN">中文</a>
+      <!-- language:start --><label class="locale" title="Change language"><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4.5" ry="9.5"/><path d="M2.5 12h19"/></svg><span>English</span><svg aria-hidden="true" viewBox="0 0 12 12"><path d="m2 4 4 4 4-4"/></svg><select aria-label="Change language"><option lang="zh-CN" value="/">简体中文</option><option lang="zh-Hant" value="/fz/">繁體中文</option><option lang="en" value="/en/" selected>English</option><option lang="ja" value="/ja/">日本語</option><option lang="ko" value="/ko/">한국어</option><option lang="de" value="/de/">Deutsch</option><option lang="fr" value="/fr/">Français</option><option lang="it" value="/it/">Italiano</option></select></label><!-- language:end -->
     </div>
   </aside>
 
@@ -60,13 +67,13 @@
         <div class="head"><h2>Selected work</h2><small>SELECTED WORK</small><a href="https://dev.hachile.org/en/">More projects</a></div>
         <div class="works">
           <a href="https://dev.hachile.org/games/last-bus/">
-            <figure><img src="../assets/featured/last-bus.jpg" alt="The last bus on the Jiasong Line on a rainy night"></figure>
+            <figure><img src="/assets/featured/last-bus.jpg" alt="The last bus on the Jiasong Line on a rainy night"></figure>
             <small class="kind">Browser game / Play in Chinese</small>
             <h3>Last Bus on the Jiasong Line</h3>
             <p>At 23:47 you wake up alone on the last bus. It’s still raining. A phone rings.</p>
           </a>
           <a href="https://blog.hachile.org/posts/apriltag-bridge-deflection/">
-            <figure><img src="../assets/featured/bridge.webp" alt="Our model cable-stayed bridge made of paulownia wood and waxed thread"></figure>
+            <figure><img src="/assets/featured/bridge.webp" alt="Our model cable-stayed bridge made of paulownia wood and waxed thread"></figure>
             <small class="kind">Lab notes / Computer vision</small>
             <h3>Measuring bridge deflection with an AprilTag</h3>
             <p>How far does a bridge bend as a vehicle crosses it? We built a 1.6-metre model and measured it on video.</p>
@@ -152,25 +159,25 @@
       <section class="page-section" id="contact">
         <div class="head"><h2>Contact</h2><small>CONTACT</small></div>
         <p class="lead">Feel free to exchange site links, meow QAQ</p>
-        <div class="contact-grid"><button class="contact-card copy-card" data-copy="1213956808"><img loading="lazy" src="../assets/social/qq.svg" alt=""><span>QQ</span><strong>1213956808</strong><small>Click to copy</small></button><button class="contact-card copy-card" data-copy="gpddev"><img loading="lazy" src="../assets/social/wechat.svg" alt=""><span>WeChat</span><strong>gpddev</strong><small>Click to copy WeChat ID</small></button><a class="contact-card" href="mailto:hejiale.ai@outlook.com"><img loading="lazy" src="../assets/social/outlook.svg" alt=""><span>EMAIL</span><strong>hejiale.ai@outlook.com</strong><small>Send email</small></a></div>
+        <div class="contact-grid"><button class="contact-card copy-card" data-copy="1213956808"><img loading="lazy" src="/assets/social/qq.svg" alt=""><span>QQ</span><strong>1213956808</strong><small>Click to copy</small></button><button class="contact-card copy-card" data-copy="gpddev"><img loading="lazy" src="/assets/social/wechat.svg" alt=""><span>WeChat</span><strong>gpddev</strong><small>Click to copy WeChat ID</small></button><a class="contact-card" href="mailto:hejiale.ai@outlook.com"><img loading="lazy" src="/assets/social/outlook.svg" alt=""><span>EMAIL</span><strong>hejiale.ai@outlook.com</strong><small>Send email</small></a></div>
         <div class="subsection" id="social"><h3>Social media <small>SOCIAL</small></h3><div class="social-grid" id="social-list">
-          <a href="https://space.bilibili.com/535607835"><img loading="lazy" src="../assets/social/bilibili.png" alt="">Bilibili</a>
-          <a href="https://www.zhihu.com/people/gunpowder-92"><img loading="lazy" src="../assets/social/zhihu.png" alt="">Zhihu</a>
-          <a href="https://f.yourtj.de/u/61"><img loading="lazy" src="../assets/social/yourtj.png" alt="">YourTJ</a>
-          <a href="https://github.com/GPDdev"><img loading="lazy" src="../assets/social/github.svg" alt="">GitHub</a>
-          <a href="https://x.com/GPDdev" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="../assets/social/x.png" alt=""><span class="social-text"><strong>X / Twitter</strong><small>@GPDdev</small></span></a>
-          <a href="https://www.instagram.com/Gpdinst/"><img loading="lazy" src="../assets/social/instagram.png" alt="">Instagram</a>
-          <a href="https://www.reddit.com/u/Gunpowderedd"><img loading="lazy" src="../assets/social/reddit.png" alt="">Reddit</a>
-          <a href="https://steamcommunity.com/profiles/76561199868768518"><img loading="lazy" src="../assets/social/steam.png" alt="">Steam</a>
-          <a href="https://www.luogu.com.cn/user/316855"><img loading="lazy" src="../assets/social/luogu.png" alt="">Luogu</a>
-          <a href="https://www.cnblogs.com/gunpowder/"><img loading="lazy" src="../assets/social/cnblogs.svg" alt="">CNBlogs</a>
-          <button class="copy-card" data-copy="42283614369"><img loading="lazy" src="../assets/social/xiaohongshu.svg" alt="">Xiaohongshu ID: 42283614369</button>
-          <button class="copy-card" data-copy="79492713231"><img loading="lazy" src="../assets/social/douyin.png" alt="">Douyin ID: 79492713231</button>
-          <a href="https://t.me/anontjer" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="../assets/social/telegram.svg" alt=""><span class="social-text"><strong>Telegram</strong><small>t.me/anontjer</small></span></a>
-          <a href="https://vk.ru/id763045144" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="../assets/social/vk.png" alt=""><span class="social-text"><strong>VK</strong><small>vk.ru/id763045144</small></span></a>
-          <a href="https://www.youtube.com/@Gunpowderytb" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="../assets/social/youtube.png" alt=""><span class="social-text"><strong>YouTube</strong><small>@Gunpowderytb</small></span></a>
-          <a href="https://www.facebook.com/profile.php?id=61579197617564" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="../assets/social/facebook.png" alt=""><span class="social-text"><strong>Facebook</strong><small>61579197617564</small></span></a>
-          <a href="https://www.threads.com/@gpdinst" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="../assets/social/threads.png" alt=""><span class="social-text"><strong>Threads</strong><small>@gpdinst</small></span></a>
+          <a href="https://space.bilibili.com/535607835"><img loading="lazy" src="/assets/social/bilibili.png" alt="">Bilibili</a>
+          <a href="https://www.zhihu.com/people/gunpowder-92"><img loading="lazy" src="/assets/social/zhihu.png" alt="">Zhihu</a>
+          <a href="https://f.yourtj.de/u/61"><img loading="lazy" src="/assets/social/yourtj.png" alt="">YourTJ</a>
+          <a href="https://github.com/GPDdev"><img loading="lazy" src="/assets/social/github.svg" alt="">GitHub</a>
+          <a href="https://x.com/GPDdev" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="/assets/social/x.png" alt=""><span class="social-text"><strong>X / Twitter</strong><small>@GPDdev</small></span></a>
+          <a href="https://www.instagram.com/Gpdinst/"><img loading="lazy" src="/assets/social/instagram.png" alt="">Instagram</a>
+          <a href="https://www.reddit.com/u/Gunpowderedd"><img loading="lazy" src="/assets/social/reddit.png" alt="">Reddit</a>
+          <a href="https://steamcommunity.com/profiles/76561199868768518"><img loading="lazy" src="/assets/social/steam.png" alt="">Steam</a>
+          <a href="https://www.luogu.com.cn/user/316855"><img loading="lazy" src="/assets/social/luogu.png" alt="">Luogu</a>
+          <a href="https://www.cnblogs.com/gunpowder/"><img loading="lazy" src="/assets/social/cnblogs.svg" alt="">CNBlogs</a>
+          <button class="copy-card" data-copy="42283614369"><img loading="lazy" src="/assets/social/xiaohongshu.svg" alt="">Xiaohongshu ID: 42283614369</button>
+          <button class="copy-card" data-copy="79492713231"><img loading="lazy" src="/assets/social/douyin.png" alt="">Douyin ID: 79492713231</button>
+          <a href="https://t.me/anontjer" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="/assets/social/telegram.svg" alt=""><span class="social-text"><strong>Telegram</strong><small>t.me/anontjer</small></span></a>
+          <a href="https://vk.ru/id763045144" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="/assets/social/vk.png" alt=""><span class="social-text"><strong>VK</strong><small>vk.ru/id763045144</small></span></a>
+          <a href="https://www.youtube.com/@Gunpowderytb" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="/assets/social/youtube.png" alt=""><span class="social-text"><strong>YouTube</strong><small>@Gunpowderytb</small></span></a>
+          <a href="https://www.facebook.com/profile.php?id=61579197617564" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="/assets/social/facebook.png" alt=""><span class="social-text"><strong>Facebook</strong><small>61579197617564</small></span></a>
+          <a href="https://www.threads.com/@gpdinst" target="_blank" rel="noopener noreferrer"><img loading="lazy" src="/assets/social/threads.png" alt=""><span class="social-text"><strong>Threads</strong><small>@gpdinst</small></span></a>
         </div>
           <button type="button" class="more" aria-expanded="false" aria-controls="social-list" hidden>Show all social profiles</button>
         </div>
@@ -179,7 +186,7 @@
       <section class="page-section" id="identities">
         <div class="head"><h2>Other identities</h2><small>IDENTITIES</small></div>
         <p class="lead">Other accounts I use in different communities and projects.</p>
-        <div class="identity-list"><button class="identity-item copy-card" data-icon="💻" data-copy="3696952445"><span>GPDdev</span><strong>Let information flow!</strong><small>QQ 3696952445 · click to copy</small></button><button class="identity-item copy-card" data-icon="🧠" data-copy="3783862560"><span>TJAI Admin</span><strong>Tongji AI and LLM Community admin</strong><small>QQ 3783862560 · click to copy</small></button><button class="identity-item copy-card" data-icon="🤖" data-copy="4017722384"><span>hachile bot</span><strong>Official QQ Bot</strong><small>QQ 4017722384 · click to copy</small></button><button class="identity-item copy-card" data-icon="🛡️" data-copy="2472813533"><span>Xiao Wu</span><strong>Community management bot</strong><small>QQ 2472813533 · click to copy</small></button><a class="identity-item" data-icon="❓️" href="https://id.hachile.org/"><span>???</span><strong>More identities yet to be unlocked…</strong><small>id.hachile.org</small></a></div>
+        <div class="identity-list"><button class="identity-item copy-card" data-icon="💻" data-copy="3696952445"><span>GPDdev</span><strong>Let information flow!</strong><small>QQ 3696952445 · click to copy</small></button><button class="identity-item copy-card" data-icon="🧠" data-copy="3783862560"><span>TJAI Admin</span><strong>Tongji AI and LLM Community admin</strong><small>QQ 3783862560 · click to copy</small></button><button class="identity-item copy-card" data-icon="🤖" data-copy="4017722384"><span>hachile bot</span><strong>Official QQ Bot</strong><small>QQ 4017722384 · click to copy</small></button><button class="identity-item copy-card" data-icon="🛡️" data-copy="2472813533"><span>Xiao Wu</span><strong>Community management bot</strong><small>QQ 2472813533 · click to copy</small></button><a class="identity-item" data-icon="❓️" href="https://id.hachile.org/"><span>？？？</span><strong>More identities yet to be unlocked…</strong><small>id.hachile.org</small></a></div>
         <p class="community-more">To see bot accounts, visit <a href="https://bot.hachile.org/">bot.hachile.org</a></p>
       </section>
 
@@ -187,7 +194,7 @@
         <div class="head"><h2>Join the conversation</h2><small>DISCUSSION</small></div>
         <p class="lead">Share site feedback, discuss projects, request a link exchange, or just say hello. No account is needed. Your name and message are public; your deletion key stays in this browser.</p>
         <div class="discussion-grid">
-          <div class="discussion-composer"><h3 id="discussion-form-title">Start a new topic</h3><p id="reply-target" hidden></p><form id="discussion-form">
+          <div class="discussion-composer"><h3 id="discussion-form-title">Start a topic</h3><p id="reply-target" hidden></p><form id="discussion-form">
             <label>Name <input name="author" required minlength="2" maxlength="32" autocomplete="nickname" placeholder="What should we call you?"></label>
             <label id="topic-title-field">Title <input name="title" required minlength="4" maxlength="100" placeholder="What is on your mind?"></label>
             <label>Message <textarea name="body" required minlength="2" maxlength="2000" rows="5" placeholder="Share your thoughts…"></textarea></label>
@@ -199,6 +206,7 @@
         </div>
       </section>
       <details class="changelog" id="changelog"><summary><span><strong>Changelog</strong><small>HACHILE.ORG</small></span><span class="changelog-toggle">Expand changelog</span></summary><div class="changelog-body">
+        <div class="release"><div><strong>v2.0.1</strong><time datetime="2026-12-28">2026 / 12 / 28</time></div><div><h4>Eight languages and a new click effect</h4><p>Switch between eight languages on Home and the Hachile portal. A click sends out a few pixel sparks unless you prefer reduced motion. The redesigned portal keeps the links to my CV, homepage, Sky and personal profile.</p></div></div>
         <div class="release"><div><strong>v2.0</strong><time datetime="2026-12-28">2026 / 12 / 28</time></div><div><h4>Gunpowder Central 2.0 is live</h4><p>Switch between day and night in the pixel skyline of Shanghai at home.hachile.org. Play The Last Bus on the Jiasong Line or read about our model bridge experiment. Press Ctrl + K to find sites and communities, or ask Hachi in the bottom right. Available in Chinese and English on desktop and mobile.</p></div></div>
         <div class="release"><div><strong>v1.43.15</strong><time datetime="2026-12-27">2026 / 12 / 27</time></div><div><h4>Zhenxu Studio joins the project gallery</h4><p>Visit dev.hachile.org for a screenshot and the source code. Start with a topic or a script, edit the narration scene by scene, preview Mandarin voices and export a captioned video in landscape or portrait on Windows.</p></div></div>
         <div class="release"><div><strong>v1.43.14</strong><time datetime="2026-12-27">2026 / 12 / 27</time></div><div><h4>BBS Sysop 1998–2026 is now playable on Dev</h4><p>It’s 1998, and one old computer is left in the lab. Will you keep accounts for graduates? Run a campus forum on dev.hachile.org, revisit decade-old threads and discover nine possible endings. The game is in Chinese and is also available as an offline download.</p></div></div>
@@ -241,7 +249,7 @@
         <div class="release"><div><strong>v1.30.1</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>Hachi joins Chat and the campus sites</h4><p>Ask Hachi for help on Gunpowder Chat, Tongji Relay, Room, Clubs, Lost and Found, and Opportunities. Hachi runs separately from Gunpowder Chat and cannot read its conversations or API keys.</p></div></div>
         <div class="release"><div><strong>v1.30</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>Hachile Campus is open</h4><p>Explore six districts at campus.hachile.org. Switch between illustrated views and the campus plan to find 120 landmarks named in Chinese and English. Visit the library for my blog, see my projects in the workshop, or download the map with a full place index.</p></div></div>
         <div class="release"><div><strong>v1.29</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>Introducing Tongji Opportunities</h4><p>Explore research projects, internships and exchanges at opp.hachile.org. Bookmark opportunities and add deadlines to your calendar. Choose from Simplified Chinese, Traditional Chinese, English, Japanese, Korean, German, French and Italian.</p></div></div>
-        <div class="release"><div><strong>v1.28</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>Tongji Lost & Found is live</h4><p>Search by campus, category or keyword at lost.hachile.org. Post a lost or found item, check possible matches and send a private tip. The site supports Simplified Chinese, Traditional Chinese, English, Japanese, Korean, German, French and Italian.</p></div></div>
+        <div class="release"><div><strong>v1.28</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>Tongji Lost &amp; Found is live</h4><p>Search by campus, category or keyword at lost.hachile.org. Post a lost or found item, check possible matches and send a private tip. The site supports Simplified Chinese, Traditional Chinese, English, Japanese, Korean, German, French and Italian.</p></div></div>
         <div class="release"><div><strong>v1.27</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>Tongji Clubs is live</h4><p>Explore 133 Tongji student clubs by interest, name or ID at club.hachile.org. Save favorites, learn how to join and revisit past events in Simplified Chinese, Traditional Chinese, English, Japanese, Korean, German, French or Italian.</p></div></div>
         <div class="release"><div><strong>v1.26</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>Tongji Relay is live</h4><p>Find student stories at relay.hachile.org by year, major or course. Save an article or add your experience to an earlier post. Explore nine guides in Simplified and Traditional Chinese, English, Japanese, Korean, German, French and Italian.</p></div></div>
         <div class="release"><div><strong>v1.25</strong><time datetime="2026-12-13">2026 / 12 / 13</time></div><div><h4>Tongji Room is live</h4><p>Explore 216 classrooms and 5 library study spaces at room.hachile.org, with partial timetables for the fall 2026 semester. Save favorite spaces, report seat availability and rate study conditions in eight languages.</p></div></div>
@@ -316,7 +324,7 @@
         <div class="release"><div><strong>v1.9.2</strong><time datetime="2026-10-23">2026 / 10 / 23</time></div><div><h4>Stock trading group added</h4><p>Added the stock trading group 1040957207 to Campus and Interests on groups.hachile.org, bringing the category to 33 groups, the directory to 108 QQ groups, and the total to 112 online communities.</p></div></div>
         <div class="release"><div><strong>v1.9.1</strong><time datetime="2026-10-18">2026 / 10 / 18</time></div><div><h4>Backpropagation and Transformer notes published</h4><p>Published backpropagation and Transformer study notes on blog.hachile.org, preserving the original text in sections on backpropagation, embeddings, attention, and multilayer perceptrons.</p></div></div>
         <div class="release"><div><strong>v1.8.11</strong><time datetime="2026-10-18">2026 / 10 / 18</time></div><div><h4>Guohao history QQ group added</h4><p>Added the Guohao history QQ group 1109714588 to the footer and About page of ghc.hachile.org.</p></div></div>
-        <div class="release"><div><strong>v1.8.10</strong><time datetime="2026-10-18">2026 / 10 / 18</time></div><div><h4>Tongji Lean Muscle Club added</h4><p>Added Tongji Lean Muscle Club (1128552670) to Campus & Interests on groups.hachile.org.</p></div></div>
+        <div class="release"><div><strong>v1.8.10</strong><time datetime="2026-10-18">2026 / 10 / 18</time></div><div><h4>Tongji Lean Muscle Club added</h4><p>Added Tongji Lean Muscle Club (1128552670) to Campus &amp; Interests on groups.hachile.org.</p></div></div>
         <div class="release"><div><strong>v1.8.9</strong><time datetime="2026-10-18">2026 / 10 / 18</time></div><div><h4>Video anomaly detection survey notes published</h4><p>Published video anomaly detection survey notes on blog.hachile.org, covering methods from DNNs to MLLMs, anomaly understanding, and open reading questions.</p></div></div>
         <div class="release"><div><strong>v1.8.8</strong><time datetime="2026-10-16">2026 / 10 / 16</time></div><div><h4>Tongji QQbot discussion group added</h4><p>Added the Tongji QQbot discussion group 1128188987 to the Campus and Interests category on groups.hachile.org, bringing the category to 31 groups, the directory to 105 QQ groups, and the total to 109 online communities.</p></div></div>
         <div class="release"><div><strong>v1.8.7</strong><time datetime="2026-10-15">2026 / 10 / 15</time></div><div><h4>AI group two number added</h4><p>Added 832504586 for Tongji AI and LLM group two and enabled copying in the directory and exhibition. Group three for academic discussion remains 689315680, and group four remains 1127773531. Community totals are unchanged.</p></div></div>
@@ -385,9 +393,11 @@
     <p role="status"></p>
   </dialog>
   <div class="toast" aria-live="polite"></div>
-  <script src="../assets/app.js?v=2.0"></script>
-  <script src="../assets/shanghai.js?v=2.0" defer></script>
-  <script src="../assets/discussion.js?v=2.0" defer></script>
+  <script type="application/json" id="ui-text">{"loading":"Loading discussions…","empty":"No topics yet. Start the first one.","unavailable":"Discussions are temporarily unavailable. Please try again later.","preview":"This preview is disconnected from the live discussion.","visit":"Open live discussions","previewButton":"Preview only","newTopic":"Start a topic","reply":"Reply to this topic","replyAction":"Reply","recent":"Recent discussions","back":"All topics","deleted":"Deleted","verifying":"Loading verification…","retry":"Retry verification","widgetError":"Unable to load verification.","temporaryKey":"Published. Your browser could not save the deletion key. You can only delete this post until you leave or reload this page.","replies":"replies","delete":"Delete my post","confirm":"Delete this post?","posted":"Published.","removed":"Deleted.","verify":"Please complete the verification.","rate_limited":"Please wait a minute before posting again.","verification_failed":"Verification failed. Please try again.","invalid_fields":"Please check the length of your name and message.","not_yours":"This browser does not hold the deletion key.","server_error":"Server error. Please try again.","copied":"Copied","dark":"Dark mode","light":"Light mode","collapse":"Show fewer","section":"Section","locate":"Enter to locate an item on the page","noResults":"No results. Try another keyword.","log":"Changelog"}</script>
+  <script defer src="/assets/page-controls.js"></script>
+  <script src="/assets/app.js?v=2.0.1"></script>
+  <script src="/assets/shanghai.js?v=2.0.1" defer></script>
+  <script src="/assets/discussion.js?v=2.0.1" defer></script>
   <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"3c0896dc45254390b07fa67a037d1e5d"}'></script>
   <script defer src="https://site.hachile.org/guide/embed-v1.js" integrity="sha384-Jwi9i9OC1APZ2h+zSwaFtfD6y4o9ZO8B/gTj1KJpLCWQmmEM4Kt9HVjHb44LIB/c" crossorigin="anonymous" referrerpolicy="origin"></script>
 </body>

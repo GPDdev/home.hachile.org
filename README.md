@@ -1,6 +1,6 @@
 # Gunpowder Central
 
-<div align="center"><img alt="Tests: Node test suite" src="https://img.shields.io/badge/tests-node%20test-blue"><img alt="License: Apache 2.0" src="https://img.shields.io/badge/license-Apache--2.0-green"><img alt="Version: 2.0" src="https://img.shields.io/badge/version-2.0-lightgrey"><img alt="Language: HTML and JavaScript" src="https://img.shields.io/badge/language-HTML%20%2F%20JavaScript-orange"></div>
+<div align="center"><img alt="Tests: Node test suite" src="https://img.shields.io/badge/tests-node%20test-blue"><img alt="License: Apache 2.0" src="https://img.shields.io/badge/license-Apache--2.0-green"><img alt="Version: 2.0.1" src="https://img.shields.io/badge/version-2.0.1-lightgrey"><img alt="Language: HTML and JavaScript" src="https://img.shields.io/badge/language-HTML%20%2F%20JavaScript-orange"></div>
 
 [访问网站](https://home.hachile.org/)
 
@@ -15,9 +15,22 @@
 
 ## 介绍
 
-`home.hachile.org` 的中英双语个人主页，汇集个人介绍、常用站点、社群、联系方式和更新日志。静态页面由 GitHub Pages 托管。站内讨论区使用独立的 Cloudflare Worker 和 D1 数据库。
+`home.hachile.org` 的八语个人主页，汇集个人介绍、常用站点、社群、联系方式和更新日志。静态页面由 GitHub Pages 托管。站内讨论区使用独立的 Cloudflare Worker 和 D1 数据库。
 
-Gunpowder Central 2.0 提供[中文桌面版](https://home.hachile.org/)、[英文桌面版](https://home.hachile.org/en/)、[中文手机版](https://home.hachile.org/m/)和[英文手机版](https://home.hachile.org/m/en/)。切换明暗模式可以看到上海街景的日夜变化。使用搜索按钮、Ctrl + K 或 ⌘ + K 查找作品、文章、站点和社群。点击右下角的 Hachi 可以询问站内入口。
+切换明暗模式可以看到上海街景的日夜变化。使用搜索按钮、Ctrl + K 或 ⌘ + K 查找作品、文章、站点和社群。点击右下角的 Hachi 可以询问站内入口。
+
+| 语言 | 桌面与自适应 | 手机版 |
+| --- | --- |
+| 简体中文 | [/](https://home.hachile.org/) | [/m/](https://home.hachile.org/m/) |
+| 繁體中文 | [/fz/](https://home.hachile.org/fz/) | [/m/fz/](https://home.hachile.org/m/fz/) |
+| English | [/en/](https://home.hachile.org/en/) | [/m/en/](https://home.hachile.org/m/en/) |
+| 日本語 | [/ja/](https://home.hachile.org/ja/) | [/m/ja/](https://home.hachile.org/m/ja/) |
+| 한국어 | [/ko/](https://home.hachile.org/ko/) | [/m/ko/](https://home.hachile.org/m/ko/) |
+| Deutsch | [/de/](https://home.hachile.org/de/) | [/m/de/](https://home.hachile.org/m/de/) |
+| Français | [/fr/](https://home.hachile.org/fr/) | [/m/fr/](https://home.hachile.org/m/fr/) |
+| Italiano | [/it/](https://home.hachile.org/it/) | [/m/it/](https://home.hachile.org/m/it/) |
+
+语言菜单保留当前栏目和手机路径。开启系统的减少动态效果选项后，页面停用点击火花。访客提交的留言保留原文。
 
 ## 本地预览
 
@@ -34,9 +47,10 @@ python -m http.server 8000
 | 文件 | 用途 |
 | --- | --- |
 | `index.html` | 中文桌面版源页面与更新日志 |
-| `tools/build-en.mjs` | 英文文案映射和页面生成 |
-| `en/index.html`、`m/index.html`、`m/en/index.html` | 生成的英文与移动版页面 |
-| `assets/app.js`、`assets/home.css` | 搜索、导航、主题与响应式布局 |
+| `tools/build-en.mjs` | 读取中文源文件，生成八种语言的桌面和手机页面 |
+| `tools/languages.mjs`、`tools/interface.mjs`、`tools/locales/` | 路由、交互文案和各语言的页面及日志译文 |
+| `en/index.html`、`m/index.html`、`m/en/index.html` | 生成的英文与移动版页面示例 |
+| `assets/app.js`、`assets/home.css`、`assets/page-controls.js` | 搜索、导航、主题与响应式布局 |
 | `assets/shanghai.js`、`assets/featured/` | 上海像素街景和精选作品配图 |
 | `assets/discussion.js` | 讨论区前端 |
 | `worker/` | 讨论区 API 与数据库迁移 |
@@ -47,7 +61,7 @@ python -m http.server 8000
 node tools/build-en.mjs
 ```
 
-提交时一并包含生成的页面，保证中英文、桌面和手机版同步。
+添加文案时，在生成器中补充英文映射，同时更新 `tools/locales/` 下对应语言的字典。早期日志按版本号保存在 `history-*.json` 和 `notes-*.json` 中。运行生成命令后，一起提交所有生成的 HTML。
 
 ## 讨论区 API
 
