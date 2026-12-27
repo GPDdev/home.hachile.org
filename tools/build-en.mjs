@@ -538,6 +538,8 @@ const en = { ...translations, ...englishLabels, ...englishUI,
   '搜索本站': 'Search',
   '切换语言': 'Change language',
   '点击复制': 'click to copy',
+  "小马国地图换上独角光标": "A unicorn horn cursor for Equestria",
+  "在 sky.hachile.org 用天蓝色独角指向城镇，地标旁会闪出星光。标题和弹窗移除了徽标，海鸟飞过天角海，林间也有了萤火。": "Point the sky-blue horn at a town on sky.hachile.org to see stars twinkle beside it. The title and dialogs no longer show the crest. Gulls glide over the Celestial Sea and fireflies light up the woods.",
   '主页新增八种语言和点击特效': 'Eight languages and a new click effect',
   'Home 和 Hachile 门户现可切换八种语言。点击页面会出现短暂的像素火花，开启减少动态效果后自动关闭。新版门户保留简历、个人主页、Sky 和个人介绍入口。': 'Switch between eight languages on Home and the Hachile portal. A click sends out a few pixel sparks unless you prefer reduced motion. The redesigned portal keeps the links to my CV, homepage, Sky and personal profile.'
 };
