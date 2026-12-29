@@ -71,6 +71,9 @@ h2 { font-size: 26px; letter-spacing: -.02em; line-height: 1.35; }
 .works { display: grid; gap: 26px; grid-template-columns: minmax(0,1.14fr) minmax(0,1fr); }
 figure { margin: 0; overflow: hidden; border-radius: 12px; background: var(--over); }
 figure img { display: block; object-fit: cover; object-position: center 53%; width: 100%; height: clamp(178px,14vw,230px); }
+/* Keep the wordmarks inside the wide crop on desktop. */
+.works img[src$="/metro.svg"] { object-position: 50% 14%; }
+.works img[src$="/bbs-sysop.png"] { object-position: 30% 29%; }
 .works a { min-width: 0; }
 .kind { display: block; color: var(--mint); margin: 19px 0 7px; }
 h3 { font-size: 21px; line-height: 1.45; }
