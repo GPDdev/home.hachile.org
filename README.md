@@ -1,6 +1,6 @@
 # Gunpowder Central
 
-<div align="center"><img alt="Tests: Node test suite" src="https://img.shields.io/badge/tests-node%20test-blue"><img alt="License: Apache 2.0" src="https://img.shields.io/badge/license-Apache--2.0-green"><img alt="Version: 2.2.11" src="https://img.shields.io/badge/version-2.2.11-lightgrey"><img alt="Language: HTML and JavaScript" src="https://img.shields.io/badge/language-HTML%20%2F%20JavaScript-orange"></div>
+<div align="center"><img alt="Tests: Node test suite" src="https://img.shields.io/badge/tests-node%20test-blue"><img alt="License: Apache 2.0" src="https://img.shields.io/badge/license-Apache--2.0-green"><img alt="Version: 2.3" src="https://img.shields.io/badge/version-2.3-lightgrey"><img alt="Language: HTML and JavaScript" src="https://img.shields.io/badge/language-HTML%20%2F%20JavaScript-orange"></div>
 
 [访问网站](https://home.hachile.org/)
 
@@ -15,7 +15,7 @@
 
 ## 介绍
 
-`home.hachile.org` 的八语个人主页，汇集个人介绍、常用站点、社群、联系方式和 [Status 更新日志入口](https://status.hachile.org/#changelog)。静态页面由 GitHub Pages 托管。站内讨论区使用独立的 Cloudflare Worker 和 D1 数据库。
+`home.hachile.org` 的八语个人主页，汇集个人介绍、常用站点、社群、联系方式和 [Status 更新日志入口](https://status.hachile.org/#changelog)。静态页面由 GitHub Pages 托管。新留言和回复在 [Hachile Forum](https://forum.hachile.org/#/board/home) 发布，旧留言仍由 Home 原有的 Cloudflare Worker 和 D1 数据库提供。
 
 左上角使用 1.x 版的 `icon.png`，自我介绍中的头像来自 `火药.png`。主页展示七个社群，点击卡片可复制群号。完整名单见 [社群目录](https://groups.hachile.org/)。
 
@@ -34,7 +34,7 @@
 
 语言菜单保留当前栏目和手机路径。开启系统的减少动态效果选项后，页面停用点击火花和街景滚动动效。访客提交的留言保留原文。
 
-刷新时更换两件作品和三篇文章，同一标签页中切换语言会保留当前选择。浏览器只在本次会话内保存展示顺序。联系方式里的「申请友链」暂未开放，不提交任何数据。
+刷新时更换两件作品和三篇文章，同一标签页中切换语言会保留当前选择。浏览器只在本次会话内保存展示顺序。联系方式里的「申请友链」直接打开[论坛申请表](https://forum.hachile.org/#/new/links)。
 
 ## 本地预览
 
@@ -44,7 +44,7 @@
 python -m http.server 8000
 ```
 
-访问 http://localhost:8000/。本地预览提供前往线上讨论区的链接，Hachi 只在已登记的 HTTPS 站点上启动。讨论区的 Worker 配置见 [worker/README.md](worker/README.md)。
+访问 http://localhost:8000/。本地预览只展示论坛和旧留言入口，Hachi 只在已登记的 HTTPS 站点上启动。讨论区的 Worker 配置见 [worker/README.md](worker/README.md)。
 
 ## 维护
 
@@ -57,7 +57,8 @@ python -m http.server 8000
 | `en/index.html`、`m/index.html`、`m/en/index.html` | 生成的英文与移动版页面示例 |
 | `assets/app.js`、`assets/home.css`、`assets/page-controls.js` | 搜索、导航、主题与响应式布局 |
 | `assets/shanghai.js`、`assets/featured/` | 上海像素街景和精选作品配图 |
-| `assets/discussion.js` | 讨论区前端 |
+| `assets/discussion.js` | 论坛留言预览和旧留言管理 |
+| `comment/index.html`、`m/comment/index.html` | 跳转到论坛的主页留言分区 |
 | `worker/` | 讨论区 API 与数据库迁移 |
 
 每件作品填写分类、标题、简介和本地封面，每篇文章填写分类、标题和发布日期。作品至少保留 4 件，文章至少保留 6 篇，以免相邻两次刷新出现重复条目。构建时会检查链接是否重复、图片是否存在和八语文案是否齐全。
@@ -76,7 +77,9 @@ node tools/build-en.mjs
 
 ## 讨论区 API
 
-端点、部署命令、Turnstile 配置与数据处理方式见 [worker/README.md](worker/README.md)。请勿将密钥提交到仓库。
+线上主页在接近留言区时，从 [Forum API](https://forum-api.hachile.org/api/threads?board=home&sort=new&limit=3&exclude=system) 读取最近三条非站务留言。点击主题可查看详情和回复，点「写留言」可发新帖。加载失败时仍可直接进入论坛。
+
+展开「旧留言」后才读取原有讨论区。发布旧帖时保存在原浏览器的删除凭证只发送给 `home-api.hachile.org`，不会传给论坛。请保留旧 Worker 和数据库，部署说明见 [worker/README.md](worker/README.md)。请勿将密钥提交到仓库。
 
 ## 参与贡献
 

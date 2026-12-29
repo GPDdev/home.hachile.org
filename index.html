@@ -15,7 +15,7 @@
   <link rel="alternate" hreflang="it" href="https://home.hachile.org/it/">
   <title>Gunpowder Central</title>
   <link rel="icon" type="image/png" href="/火药.png">
-  <link rel="stylesheet" href="/assets/home.css?v=2.2.10">
+  <link rel="stylesheet" href="/assets/home.css?v=2.3">
   <script>
     try {
       document.documentElement.dataset.theme = localStorage.getItem('home-theme') === 'light' ? 'light' : 'dark';
@@ -146,7 +146,7 @@
         <div class="head"><h2>联系方式</h2><small>CONTACT</small></div>
         <p class="lead">欢迎交换友链谢谢喵QAQ</p>
         <div class="contact-grid"><button class="contact-card copy-card" data-copy="1213956808"><img loading="lazy" src="/assets/social/qq.svg" alt=""><span>QQ</span><strong>1213956808</strong><small>点击复制号码</small></button><button class="contact-card copy-card" data-copy="gpddev"><img loading="lazy" src="/assets/social/wechat.svg" alt=""><span>微信</span><strong>gpddev</strong><small>点击复制微信号</small></button><a class="contact-card" href="mailto:hejiale.ai@outlook.com"><img loading="lazy" src="/assets/social/outlook.svg" alt=""><span>EMAIL</span><strong>hejiale.ai@outlook.com</strong><small>发送邮件</small></a>
-          <button class="friend-request" type="button" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 15 6-6m-5 0 4-4a4 4 0 0 1 6 6l-4 4m-2 0-4 4a4 4 0 0 1-6-6l4-4"/></svg><span>申请友链</span><small>暂未开放</small></button>
+          <a class="friend-request" href="https://forum.hachile.org/#/new/links"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 15 6-6m-5 0 4-4a4 4 0 0 1 6 6l-4 4m-2 0-4 4a4 4 0 0 1-6-6l4-4"/></svg><span>申请友链</span><small>Hachile Forum</small></a>
         </div>
         <div class="subsection" id="social"><h3>社交媒体 <small>SOCIAL</small></h3><div class="social-grid" id="social-list">
           <a href="https://space.bilibili.com/535607835"><img loading="lazy" src="/assets/social/bilibili.png" alt="">Bilibili</a>
@@ -172,22 +172,34 @@
       </section>
 
       <section class="page-section discussion" id="discussion">
-        <div class="head"><h2>来聊聊？</h2><small>DISCUSSION</small></div>
-        <p class="lead">网站建议、项目交流、友链申请，或只是打个招呼，都可以直接在这里发帖，无需账号。昵称和内容会公开；删除密钥只留在当前浏览器。</p>
+        <div class="head"><h2>来聊聊？</h2><small>DISCUSSION</small><a href="https://forum.hachile.org/">进入论坛</a></div>
+        <p class="lead">在论坛给我留言，也可以和其他访客接着聊。</p>
         <div class="discussion-grid">
-          <div class="discussion-composer"><h3 id="discussion-form-title">发布新主题</h3><p id="reply-target" hidden></p><form id="discussion-form">
-            <label>昵称 <input name="author" required minlength="2" maxlength="32" autocomplete="nickname" placeholder="怎么称呼你？"></label>
-            <label id="topic-title-field">标题 <input name="title" required minlength="4" maxlength="100" placeholder="想聊些什么？"></label>
-            <label>内容 <textarea name="body" required minlength="2" maxlength="2000" rows="5" placeholder="写下你的想法…"></textarea></label>
-            <p class="privacy">留言会公开，删除凭证仅保存在本机。 <a href="https://site.hachile.org/terms/#discussion" target="_blank" rel="noopener noreferrer">讨论区使用与隐私说明</a></p>
-            <div id="discussion-turnstile"></div><div class="discussion-form-actions"><button class="button primary" type="submit">发布</button><button class="button quiet" id="cancel-reply" type="button" hidden>取消回复</button></div>
-            <p class="discussion-form-status" id="discussion-form-status" role="status"></p>
-          </form></div>
-          <div class="discussion-board"><div class="discussion-board-head"><h3 id="discussion-board-title">最近的讨论</h3><button id="discussion-refresh" type="button">刷新</button></div><p id="discussion-status" role="status">正在加载讨论…</p><div id="discussion-threads"></div><div id="discussion-detail" hidden></div></div>
+          <div class="discussion-board">
+            <div class="discussion-board-head"><h3>最新主页留言</h3><button type="button" id="forum-refresh">刷新</button></div>
+            <p id="forum-status" role="status">正在加载讨论…</p>
+            <div id="forum-threads"></div>
+            <div class="forum-actions">
+              <a class="button" href="https://forum.hachile.org/#/new/home">写留言</a>
+              <a href="https://forum.hachile.org/#/board/home">查看全部留言</a>
+            </div>
+          </div>
+          <details id="discussion-archive">
+            <summary>旧留言</summary>
+            <div class="discussion-board">
+              <div class="discussion-board-head">
+                <p class="privacy">这里保留了论坛上线前的留言和回复。请在原浏览器中删除自己发布的内容。 <a href="https://site.hachile.org/terms/#discussion" target="_blank" rel="noopener noreferrer">讨论区使用与隐私说明</a></p>
+                <button id="discussion-refresh" type="button">刷新</button>
+              </div>
+              <p id="discussion-status" role="status">正在加载讨论…</p>
+              <div id="discussion-threads"></div>
+            </div>
+          </details>
         </div>
       </section>
-      <a class="changelog" id="changelog" href="https://status.hachile.org/#changelog"><strong class="current-version">v2.2.11</strong><span>在 Status 查看更新日志</span></a>
+      <a class="changelog" id="changelog" href="https://status.hachile.org/#changelog"><strong class="current-version">v2.3</strong><span>在 Status 查看更新日志</span></a>
       <template id="release-history">
+        <div class="release"><div><strong>v2.3</strong><time datetime="2026-12-30">2026 / 12 / 30</time></div><div><h4>Hachile Forum 上线</h4><p>在 forum.hachile.org 给我留言、申请友链、反馈站点问题或自由讨论。用本机身份或 UniGun 发帖、回复和点赞。个人主页展示最近三条留言，旧留言仍可查看和删除。</p></div></div>
         <div class="release"><div><strong>v2.2.11</strong><time datetime="2026-12-30">2026 / 12 / 30</time></div><div><h4>工具导航恢复系统光标</h4><p>在 tools.hachile.org 移动鼠标时不再出现星光拖尾和跟随光标的卡片高光，点击页面或收藏星标时仍会亮起星星。</p></div></div>
         <div class="release"><div><strong>v2.2.10</strong><time datetime="2026-12-30">2026 / 12 / 30</time></div><div><h4>主页显示版本号与更新日志入口</h4><p>个人主页底部保留当前版本号，点击即可在 Status 查看完整更新日志。</p></div></div>
         <div class="release"><div><strong>v2.2.9</strong><time datetime="2026-12-30">2026 / 12 / 30</time></div><div><h4>主页精选七个社群</h4><p>左上角恢复 1.x 版图标，自我介绍加入 Gunpowder 头像。主页保留七个社群和完整目录入口，移除「社群与工具」和「其他身份」栏目。</p></div></div>
@@ -392,11 +404,11 @@
   </dialog>
   <div class="toast" aria-live="polite"></div>
   <script type="application/json" id="featured-data">{"works":[{"href":"https://dev.hachile.org/games/last-bus/","image":"/assets/featured/last-bus.jpg","text":["网页游戏 / 在线试玩","最后一班嘉松线","23:47，你在空无一人的末班车上醒来。雨还在下，电话响了。"]},{"href":"https://blog.hachile.org/posts/apriltag-bridge-deflection/","image":"/assets/featured/bridge.webp","text":["实验笔记 / 计算机视觉","用 AprilTag 看一座轻量化斜拉桥的挠度","车过桥时，桥面往下弯了多少？我们搭了一座 1.6 米长的桥，用视频量了量。"]},{"href":"https://dev.hachile.org/#metro:~:text=%E4%B8%8A%E6%B5%B7%E5%9C%B0%E9%93%81%E6%8D%A2%E4%B9%98%E6%8C%87%E5%8D%97","image":"/assets/featured/metro.svg","text":["桌面应用 / 路线规划","上海地铁换乘指南","先让换乘次数最少，再找站数最少的路。用 Dijkstra 算法在地铁图上标出这条路线。"]},{"href":"https://dev.hachile.org/games/bbs-sysop/","image":"/assets/featured/bbs-sysop.png","text":["网页游戏 / 经营模拟","站长：1998—2026","1998 年，你用一台旧电脑办起校园论坛。第一届用户毕业了，你会保留他们的账号吗？"]},{"href":"https://blog.hachile.org/posts/cellular-automaton-lithium/","image":"/assets/featured/lithium.webp","text":["计算模拟 / 材料科学","用元胞自动机模拟锂枝晶生长","一排黄色格子代表锂负极。每个格子只看周围八格，平整的边界怎样长出枝杈？"]},{"href":"https://blog.hachile.org/posts/oxford-lawns-and-rainbows/","image":"/assets/featured/oxford.jpg","text":["摄影 / 研学手记","草坪、彩虹，和一座没有围墙的大学","在牛津，我常绕道沃尔夫森学院的草坪去上课。在查韦尔河畔，我还遇见了双彩虹。"]}],"stories":[{"href":"https://blog.hachile.org/posts/mtr-fare-gate-ergonomics/","date":"2026-07-24","text":["人因工程","排到港铁闸机前，乘客知道能用哪种支付方式吗？"]},{"href":"https://blog.hachile.org/posts/openloong-walking-simulation/","date":"2026-06-01","text":["机器人","人形机器人怎样在仿真中稳住身体？"]},{"href":"https://blog.hachile.org/posts/a-wire-a-card-and-a-key/","date":"2025-12-18","text":["校园随笔","一根铁丝捞回的饭卡和钥匙"]},{"href":"https://blog.hachile.org/posts/from-campus-bbs-to-social-feeds/","date":"2026-12-26","text":["校园观察","我们的大学，为什么没有自己的论坛了？"]},{"href":"https://blog.hachile.org/posts/elevators-and-neighborhood-negotiation/","date":"2026-12-14","text":["城市生活","从老楼加装电梯看基层协商如何化解分歧"]},{"href":"https://blog.hachile.org/posts/scissor-linkage-ellipsograph/","date":"2026-12-12","text":["机械设计","三等分剪叉椭圆规制作方案"]},{"href":"https://blog.hachile.org/posts/transformer-kv-cache-experiment/","date":"2026-12-01","text":["机器学习","小型 Transformer 训练与 KV Cache 实验报告"]},{"href":"https://blog.hachile.org/posts/bridge-traffic-simulation/","date":"2025-11-18","text":["交通仿真","每 0.02 秒更新一次，车流模拟里发生了什么？"]},{"href":"https://blog.hachile.org/posts/magnetic-newtons-cradle/","date":"2025-11-24","text":["实验物理","磁力牛顿摆实验研究报告"]},{"href":"https://blog.hachile.org/posts/mondrian-order-in-color/","date":"2026-04-07","text":["艺术评论","秩序的生成：蒙德里安《红、黄、蓝的构成》形式解析"]},{"href":"https://blog.hachile.org/posts/natural-indicator-color-challenge/","date":"2025-11-28","text":["化学实验","天然花类盲盒配色挑战"]},{"href":"https://blog.hachile.org/posts/lean-otn-pacs/","date":"2026-12-14","text":["计算机视觉","基于亮度结构场的 PACS 多风格图像分类研究（Lean OTN）"]}]}</script>
-  <script type="application/json" id="ui-text">{"loading":"正在加载讨论…","empty":"还没有主题，来发第一帖吧。","unavailable":"讨论区暂时不可用，请稍后再试。","preview":"本地预览未连接讨论区。","visit":"访问线上讨论区","previewButton":"仅供预览","newTopic":"发布新主题","reply":"回复这个主题","replyAction":"回复","recent":"最近的讨论","back":"返回全部主题","deleted":"已删除","verifying":"正在加载人机验证…","retry":"重新验证","widgetError":"人机验证加载失败。","temporaryKey":"发布成功。浏览器无法保存删除凭证，刷新或离开页面后将无法自行删除。","replies":"条回复","delete":"删除我的帖子","confirm":"确定删除这条内容吗？","posted":"发布成功。","removed":"已删除。","verify":"请先完成人机验证。","rate_limited":"发帖太频繁，请一分钟后再试。","verification_failed":"验证失败，请重试。","invalid_fields":"请检查昵称和内容长度。","not_yours":"当前浏览器没有这条内容的删除密钥。","server_error":"服务器暂时出错，请重试。","copied":"已复制","dark":"暗色模式","light":"亮色模式","collapse":"收起","section":"栏目","locate":"按 Enter 定位到页面中的对应位置","noResults":"没有找到，换个关键词试试。","log":"更新日志"}</script>
-  <script defer src="/assets/page-controls.js"></script>
-  <script src="/assets/app.js?v=2.2.10"></script>
-  <script src="/assets/shanghai.js?v=2.2.5" defer></script>
-  <script src="/assets/discussion.js?v=2.0.1" defer></script>
+  <script type="application/json" id="ui-text">{"loading":"正在加载讨论…","archiveEmpty":"暂无旧留言。","empty":"还没有主题，来发第一帖吧。","unavailable":"讨论区暂时不可用，请稍后再试。","preview":"本地预览未连接讨论区。","visit":"访问线上讨论区","previewButton":"仅供预览","newTopic":"发布新主题","reply":"回复这个主题","replyAction":"回复","recent":"最近的讨论","back":"返回全部主题","deleted":"已删除","verifying":"正在加载人机验证…","retry":"重新验证","widgetError":"人机验证加载失败。","temporaryKey":"发布成功。浏览器无法保存删除凭证，刷新或离开页面后将无法自行删除。","replies":"条回复","delete":"删除我的帖子","confirm":"确定删除这条内容吗？","posted":"发布成功。","removed":"已删除。","verify":"请先完成人机验证。","rate_limited":"发帖太频繁，请一分钟后再试。","verification_failed":"验证失败，请重试。","invalid_fields":"请检查昵称和内容长度。","not_yours":"当前浏览器没有这条内容的删除密钥。","server_error":"服务器暂时出错，请重试。","copied":"已复制","dark":"暗色模式","light":"亮色模式","collapse":"收起","section":"栏目","locate":"按 Enter 定位到页面中的对应位置","noResults":"没有找到，换个关键词试试。","log":"更新日志"}</script>
+  <script defer src="/assets/page-controls.js?v=2.3"></script>
+  <script src="/assets/app.js?v=2.3"></script>
+  <script src="/assets/shanghai.js?v=2.3" defer></script>
+  <script src="/assets/discussion.js?v=2.3" defer></script>
   <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"3c0896dc45254390b07fa67a037d1e5d"}'></script>
   <script defer src="https://site.hachile.org/guide/embed-v1.js" integrity="sha384-Jwi9i9OC1APZ2h+zSwaFtfD6y4o9ZO8B/gTj1KJpLCWQmmEM4Kt9HVjHb44LIB/c" crossorigin="anonymous" referrerpolicy="origin"></script>
 </body>

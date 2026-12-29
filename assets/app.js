@@ -161,7 +161,7 @@
     const status = dialog.querySelector('p');
     const entries = [];
     // Index only the public items displayed on this page, never discussion text or drafts.
-    const selector = 'section[id], .works a, .stories a, .site-recs a, .site-grid a, .group-card, .contact-card, .social-grid > *, .terminal, .changelog';
+    const selector = 'section[id], .works a, .stories a, .site-recs a, .site-grid a, .group-card, .contact-card, .friend-request, .forum-actions a, .social-grid > *, .terminal, .changelog';
     for (const target of document.querySelectorAll(selector)) {
       const heading = target.closest('section')?.querySelector('h2')?.textContent;
       const section = target.matches('section');

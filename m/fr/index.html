@@ -15,7 +15,7 @@
   <link rel="alternate" hreflang="it" href="https://home.hachile.org/m/it/">
   <title>Gunpowder Central</title>
   <link rel="icon" type="image/png" href="/火药.png">
-  <link rel="stylesheet" href="/assets/home.css?v=2.2.10">
+  <link rel="stylesheet" href="/assets/home.css?v=2.3">
   <script>
     try {
       document.documentElement.dataset.theme = localStorage.getItem('home-theme') === 'light' ? 'light' : 'dark';
@@ -146,7 +146,7 @@
         <div class="head"><h2>Me contacter</h2><small>CONTACT</small></div>
         <p class="lead">On échange des liens ? Merci, miaou QAQ</p>
         <div class="contact-grid"><button class="contact-card copy-card" data-copy="1213956808"><img loading="lazy" src="/assets/social/qq.svg" alt=""><span>QQ</span><strong>1213956808</strong><small>Copier le numéro</small></button><button class="contact-card copy-card" data-copy="gpddev"><img loading="lazy" src="/assets/social/wechat.svg" alt=""><span>WeChat</span><strong>gpddev</strong><small>Copier l’identifiant WeChat</small></button><a class="contact-card" href="mailto:hejiale.ai@outlook.com"><img loading="lazy" src="/assets/social/outlook.svg" alt=""><span>EMAIL</span><strong>hejiale.ai@outlook.com</strong><small>Envoyer un e-mail</small></a>
-          <button class="friend-request" type="button" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 15 6-6m-5 0 4-4a4 4 0 0 1 6 6l-4 4m-2 0-4 4a4 4 0 0 1-6-6l4-4"/></svg><span>Échange de liens</span><small>À venir</small></button>
+          <a class="friend-request" href="https://forum.hachile.org/#/new/links"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 15 6-6m-5 0 4-4a4 4 0 0 1 6 6l-4 4m-2 0-4 4a4 4 0 0 1-6-6l4-4"/></svg><span>Échange de liens</span><small>Hachile Forum</small></a>
         </div>
         <div class="subsection" id="social"><h3>Réseaux sociaux <small>SOCIAL</small></h3><div class="social-grid" id="social-list">
           <a href="https://space.bilibili.com/535607835"><img loading="lazy" src="/assets/social/bilibili.png" alt="">Bilibili</a>
@@ -172,22 +172,34 @@
       </section>
 
       <section class="page-section discussion" id="discussion">
-        <div class="head"><h2>On discute ?</h2><small>DISCUSSION</small></div>
-        <p class="lead">Une suggestion pour le site, un projet à discuter, un échange de liens ou juste un bonjour ? Tu peux écrire ici sans créer de compte. Ton pseudo et ton message seront publics. Ta clé de suppression sera conservée uniquement dans ce navigateur.</p>
+        <div class="head"><h2>On discute ?</h2><small>DISCUSSION</small><a href="https://forum.hachile.org/">Accéder au forum</a></div>
+        <p class="lead">Laissez-moi un message sur le forum ou échangez avec les autres visiteurs.</p>
         <div class="discussion-grid">
-          <div class="discussion-composer"><h3 id="discussion-form-title">Nouveau sujet</h3><p id="reply-target" hidden></p><form id="discussion-form">
-            <label>Pseudo <input name="author" required minlength="2" maxlength="32" autocomplete="nickname" placeholder="Comment t’appelles-tu ?"></label>
-            <label id="topic-title-field">Titre <input name="title" required minlength="4" maxlength="100" placeholder="De quoi veux-tu parler ?"></label>
-            <label>Message <textarea name="body" required minlength="2" maxlength="2000" rows="5" placeholder="Écris ton message…"></textarea></label>
-            <p class="privacy">Ton message sera public. La clé de suppression reste sur cet appareil. <a href="https://site.hachile.org/terms/en/#discussion" target="_blank" rel="noopener noreferrer">Règles du forum et confidentialité</a></p>
-            <div id="discussion-turnstile"></div><div class="discussion-form-actions"><button class="button primary" type="submit">Publier</button><button class="button quiet" id="cancel-reply" type="button" hidden>Annuler la réponse</button></div>
-            <p class="discussion-form-status" id="discussion-form-status" role="status"></p>
-          </form></div>
-          <div class="discussion-board"><div class="discussion-board-head"><h3 id="discussion-board-title">Discussions récentes</h3><button id="discussion-refresh" type="button">Actualiser</button></div><p id="discussion-status" role="status">Chargement des discussions…</p><div id="discussion-threads"></div><div id="discussion-detail" hidden></div></div>
+          <div class="discussion-board">
+            <div class="discussion-board-head"><h3>Derniers messages</h3><button type="button" id="forum-refresh">Actualiser</button></div>
+            <p id="forum-status" role="status">Chargement des discussions…</p>
+            <div id="forum-threads"></div>
+            <div class="forum-actions">
+              <a class="button" href="https://forum.hachile.org/#/new/home">Écrire un message</a>
+              <a href="https://forum.hachile.org/#/board/home">Tous les messages</a>
+            </div>
+          </div>
+          <details id="discussion-archive">
+            <summary>Anciens messages</summary>
+            <div class="discussion-board">
+              <div class="discussion-board-head">
+                <p class="privacy">Ces messages et réponses datent d’avant le forum. Pour supprimer vos contributions, utilisez le navigateur qui a servi à les publier. <a href="https://site.hachile.org/terms/en/#discussion" target="_blank" rel="noopener noreferrer">Règles du forum et confidentialité</a></p>
+                <button id="discussion-refresh" type="button">Actualiser</button>
+              </div>
+              <p id="discussion-status" role="status">Chargement des discussions…</p>
+              <div id="discussion-threads"></div>
+            </div>
+          </details>
         </div>
       </section>
-      <a class="changelog" id="changelog" href="https://status.hachile.org/#changelog"><strong class="current-version">v2.2.11</strong><span>Voir les mises à jour sur Status</span></a>
+      <a class="changelog" id="changelog" href="https://status.hachile.org/#changelog"><strong class="current-version">v2.3</strong><span>Voir les mises à jour sur Status</span></a>
       <template id="release-history">
+        <div class="release"><div><strong>v2.3</strong><time datetime="2026-12-30">2026 / 12 / 30</time></div><div><h4>Ouverture de Hachile Forum</h4><p>Sur forum.hachile.org, laisse-moi un message, propose un échange de liens, signale un problème ou lance une discussion. Tu peux publier, répondre et aimer des messages avec un profil de navigateur ou UniGun. L’accueil affiche les trois derniers messages. Tu peux toujours lire les anciens et supprimer les tiens.</p></div></div>
         <div class="release"><div><strong>v2.2.11</strong><time datetime="2026-12-30">2026 / 12 / 30</time></div><div><h4>Retour du curseur système dans Hachile Tools</h4><p>Sur tools.hachile.org, le déplacement de la souris ne laisse plus de traînée et les bords des cartes ne s’illuminent plus. Les étoiles apparaissent toujours au clic sur la page ou sur un favori.</p></div></div>
         <div class="release"><div><strong>v2.2.10</strong><time datetime="2026-12-30">2026 / 12 / 30</time></div><div><h4>Version et lien vers les mises à jour</h4><p>La version actuelle figure en bas de la page d’accueil. Un clic ouvre l’historique complet sur Status.</p></div></div>
         <div class="release"><div><strong>v2.2.9</strong><time datetime="2026-12-30">2026 / 12 / 30</time></div><div><h4>Sept communautés à découvrir sur l’accueil</h4><p>L’icône de la version 1.x revient en haut à gauche et mon avatar Gunpowder rejoint ma présentation. L’accueil présente sept communautés et un lien vers l’annuaire. Les rubriques consacrées aux projets et outils et aux autres identités ont été retirées.</p></div></div>
@@ -392,11 +404,11 @@
   </dialog>
   <div class="toast" aria-live="polite"></div>
   <script type="application/json" id="featured-data">{"works":[{"href":"https://dev.hachile.org/games/last-bus/","image":"/assets/featured/last-bus.jpg","text":["Jeu par navigateur / Jouer en chinois","Le dernier bus de la ligne Jiasong","Il est 23 h 47. Tu te réveilles seul dans le dernier bus. Il pleut toujours. Le téléphone sonne."]},{"href":"https://blog.hachile.org/posts/apriltag-bridge-deflection/","image":"/assets/featured/bridge.webp","text":["Carnet de labo / Vision par ordinateur","Mesurer la flèche d’un pont à haubans léger avec AprilTag","De combien le tablier s’abaisse-t-il au passage d’un véhicule ? Pour le savoir, nous avons construit un pont de 1,6 m et mesuré sa déformation sur vidéo."]},{"href":"https://dev.hachile.org/#metro:~:text=%E4%B8%8A%E6%B5%B7%E5%9C%B0%E9%93%81%E6%8D%A2%E4%B9%98%E6%8C%87%E5%8D%97","image":"/assets/featured/metro.svg","text":["Application de bureau / Itinéraires","Métro de Shanghai","Le moins de correspondances possible, puis le moins de stations. L’algorithme de Dijkstra trouve le trajet à tracer sur le plan."]},{"href":"https://dev.hachile.org/games/bbs-sysop/","image":"/assets/featured/bbs-sysop.png","text":["Jeu en ligne / Simulation en chinois","BBS Sysop 1998–2026","En 1998, tu ouvres un forum universitaire sur un vieux PC. Tes premiers membres obtiennent leur diplôme. Gardes-tu leurs comptes ?"]},{"href":"https://blog.hachile.org/posts/cellular-automaton-lithium/","image":"/assets/featured/lithium.webp","text":["Simulation / Science des matériaux","Dendrites de lithium et automates cellulaires","Une rangée de cases jaunes représente l’anode de lithium. Chaque case ne voit que ses huit voisines. Comment les branches se forment-elles ?"]},{"href":"https://blog.hachile.org/posts/oxford-lawns-and-rainbows/","image":"/assets/featured/oxford.jpg","text":["Photographie / Carnet de voyage","Pelouses, arcs-en-ciel et université sans murs","À Oxford, je passais souvent par les pelouses de Wolfson College avant les cours. Un après-midi, j’ai vu un double arc-en-ciel au-dessus de la Cherwell."]}],"stories":[{"href":"https://blog.hachile.org/posts/mtr-fare-gate-ergonomics/","date":"2026-07-24","text":["Ergonomie","Aux portillons du métro de Hong Kong, les voyageurs savent-ils quels moyens de paiement sont acceptés ?"]},{"href":"https://blog.hachile.org/posts/openloong-walking-simulation/","date":"2026-06-01","text":["Robotique","Comment un robot humanoïde garde-t-il l’équilibre en simulation ?"]},{"href":"https://blog.hachile.org/posts/a-wire-a-card-and-a-key/","date":"2025-12-18","text":["Vie étudiante","Une carte de cantine et des clés repêchées avec un fil de fer"]},{"href":"https://blog.hachile.org/posts/from-campus-bbs-to-social-feeds/","date":"2026-12-26","text":["Vie étudiante","Pourquoi notre université n’a-t-elle plus son propre forum ?"]},{"href":"https://blog.hachile.org/posts/elevators-and-neighborhood-negotiation/","date":"2026-12-14","text":["Vie urbaine","Installer un ascenseur dans un immeuble ancien, un compromis entre voisins"]},{"href":"https://blog.hachile.org/posts/scissor-linkage-ellipsograph/","date":"2026-12-12","text":["Mécanique","Construire un ellipsographe à ciseaux divisés en trois parties égales"]},{"href":"https://blog.hachile.org/posts/transformer-kv-cache-experiment/","date":"2026-12-01","text":["Apprentissage","Entraîner un petit Transformer et tester son cache KV"]},{"href":"https://blog.hachile.org/posts/bridge-traffic-simulation/","date":"2025-11-18","text":["Transports","Que se passe-t-il toutes les 0,02 seconde dans une simulation de trafic ?"]},{"href":"https://blog.hachile.org/posts/magnetic-newtons-cradle/","date":"2025-11-24","text":["Physique","Expériences avec un pendule de Newton magnétique"]},{"href":"https://blog.hachile.org/posts/mondrian-order-in-color/","date":"2026-04-07","text":["Critique d’art","La naissance de l’ordre dans la Composition en rouge, jaune et bleu de Mondrian"]},{"href":"https://blog.hachile.org/posts/natural-indicator-color-challenge/","date":"2025-11-28","text":["Chimie","Reproduire une couleur tirée au sort avec des pigments de fleurs"]},{"href":"https://blog.hachile.org/posts/lean-otn-pacs/","date":"2026-12-14","text":["Vision par ordinateur","Lean OTN et les champs de structure de luminance pour classer les images de PACS"]}]}</script>
-  <script type="application/json" id="ui-text">{"loading":"Chargement des discussions…","empty":"Aucun sujet pour le moment. Lance la première discussion !","unavailable":"Le forum est temporairement indisponible. Réessaie plus tard.","preview":"L’aperçu local n’est pas connecté au forum.","visit":"Ouvrir le forum en ligne","previewButton":"Aperçu uniquement","newTopic":"Nouveau sujet","reply":"Répondre à ce sujet","replyAction":"Répondre","recent":"Discussions récentes","back":"Tous les sujets","deleted":"Supprimé","verifying":"Chargement de la vérification…","retry":"Relancer la vérification","widgetError":"Impossible de charger la vérification.","temporaryKey":"Message publié. Le navigateur n’a pas pu enregistrer la clé de suppression. Si tu quittes ou actualises la page, tu ne pourras plus supprimer ce message toi-même.","replies":"réponses","delete":"Supprimer mon message","confirm":"Supprimer ce message ?","posted":"Message publié.","removed":"Message supprimé.","verify":"Termine d’abord la vérification.","rate_limited":"Tu publies trop vite. Réessaie dans une minute.","verification_failed":"Échec de la vérification. Réessaie.","invalid_fields":"Vérifie la longueur de ton pseudo et de ton message.","not_yours":"Ce navigateur ne possède pas la clé de suppression de ce message.","server_error":"Erreur temporaire du serveur. Réessaie.","copied":"Copié","dark":"Mode sombre","light":"Mode clair","collapse":"Réduire","section":"Rubrique","locate":"Appuie sur Entrée pour afficher le résultat dans la page","noResults":"Aucun résultat. Essaie un autre mot-clé.","log":"Journal des mises à jour"}</script>
-  <script defer src="/assets/page-controls.js"></script>
-  <script src="/assets/app.js?v=2.2.10"></script>
-  <script src="/assets/shanghai.js?v=2.2.5" defer></script>
-  <script src="/assets/discussion.js?v=2.0.1" defer></script>
+  <script type="application/json" id="ui-text">{"loading":"Chargement des discussions…","archiveEmpty":"Aucun ancien message.","empty":"Aucun sujet pour le moment. Lance la première discussion !","unavailable":"Le forum est temporairement indisponible. Réessaie plus tard.","preview":"L’aperçu local n’est pas connecté au forum.","visit":"Ouvrir le forum en ligne","previewButton":"Aperçu uniquement","newTopic":"Nouveau sujet","reply":"Répondre à ce sujet","replyAction":"Répondre","recent":"Discussions récentes","back":"Tous les sujets","deleted":"Supprimé","verifying":"Chargement de la vérification…","retry":"Relancer la vérification","widgetError":"Impossible de charger la vérification.","temporaryKey":"Message publié. Le navigateur n’a pas pu enregistrer la clé de suppression. Si tu quittes ou actualises la page, tu ne pourras plus supprimer ce message toi-même.","replies":"réponses","delete":"Supprimer mon message","confirm":"Supprimer ce message ?","posted":"Message publié.","removed":"Message supprimé.","verify":"Termine d’abord la vérification.","rate_limited":"Tu publies trop vite. Réessaie dans une minute.","verification_failed":"Échec de la vérification. Réessaie.","invalid_fields":"Vérifie la longueur de ton pseudo et de ton message.","not_yours":"Ce navigateur ne possède pas la clé de suppression de ce message.","server_error":"Erreur temporaire du serveur. Réessaie.","copied":"Copié","dark":"Mode sombre","light":"Mode clair","collapse":"Réduire","section":"Rubrique","locate":"Appuie sur Entrée pour afficher le résultat dans la page","noResults":"Aucun résultat. Essaie un autre mot-clé.","log":"Journal des mises à jour"}</script>
+  <script defer src="/assets/page-controls.js?v=2.3"></script>
+  <script src="/assets/app.js?v=2.3"></script>
+  <script src="/assets/shanghai.js?v=2.3" defer></script>
+  <script src="/assets/discussion.js?v=2.3" defer></script>
   <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"3c0896dc45254390b07fa67a037d1e5d"}'></script>
   <script defer src="https://site.hachile.org/guide/embed-v1.js" integrity="sha384-Jwi9i9OC1APZ2h+zSwaFtfD6y4o9ZO8B/gTj1KJpLCWQmmEM4Kt9HVjHb44LIB/c" crossorigin="anonymous" referrerpolicy="origin"></script>
 </body>

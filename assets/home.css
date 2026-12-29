@@ -60,7 +60,7 @@ h1 span { display: block; font: 750 clamp(49px,5vw,81px)/1.1 "Segoe UI",Arial,sa
 .shortcuts svg { color: var(--mint); width: 21px; height: 21px; }
 .shortcuts b { font-size: 17px; font-weight: 600; }
 .shortcuts small { font-size: 13px; color: var(--sub); }
-section,footer,.subsection,.discussion-board,.discussion-composer { scroll-margin-top: 22px; }
+section,footer,.subsection,.discussion-board { scroll-margin-top: 22px; }
 .head { display: flex; align-items: baseline; gap: 16px; margin: 37px 0 21px; }
 h2,h3,p { margin: 0; }
 h2 { font-size: 26px; letter-spacing: -.02em; line-height: 1.35; }
@@ -159,7 +159,7 @@ button.group-card span { margin-top: auto; color: var(--mint); }
 .group-card.featured span { color: inherit; }
 .more { display: block; color: var(--mint); padding: 12px 16px; margin: 10px auto 0; font-size: 14px; }
 .contact-grid { grid-template-columns: 1fr 1fr 1.4fr .9fr; }
-.friend-request { padding: 14px; cursor: default; display: grid; justify-items: center; align-content: center; gap: 3px; color: var(--sub); border-style: dashed; background: transparent; }
+.friend-request { padding: 14px; display: grid; justify-items: center; align-content: center; gap: 3px; color: var(--mint); background: var(--tint); }
 .friend-request svg { width: 24px; height: 24px; margin-bottom: 4px; }
 .friend-request span { font-size: 16px; font-weight: 600; }
 .friend-request small { color: var(--muted); font-size: 13px; }
@@ -182,39 +182,31 @@ button.group-card span { margin-top: auto; color: var(--mint); }
 .changelog:is(:hover,:focus-visible) { background: var(--over); border-color: var(--mint); }
 .changelog:is(:hover,:focus-visible) span { text-decoration: underline; text-underline-offset: 4px; }
 
-.discussion-grid { display: grid; grid-template-columns: minmax(360px,.9fr) minmax(0,1.1fr); gap: 20px; margin-top: 28px; }
-.discussion-composer,.discussion-board { min-width: 0; padding: 22px; border: 1px solid var(--line); border-radius: 10px; background: var(--rail); }
-.discussion h3 { margin: 0 0 17px; font-size: 18px; }
-.discussion-composer label { display: block; margin: 0 0 13px; color: var(--muted); font-size: 14px; font-weight: 700; }
-.discussion-composer input,.discussion-composer textarea { display: block; width: 100%; margin-top: 6px; padding: 11px 12px; border: 1px solid var(--line); border-radius: 7px; color: var(--txt); background: var(--bg); font-family: inherit; font-size: 16px; font-weight: 400; resize: vertical; }
-.discussion-composer input:focus,.discussion-composer textarea:focus { outline: 2px solid var(--mint); outline-offset: 1px; }
-.discussion-form-actions { display: flex; gap: 9px; margin-top: 14px; }
-.discussion-form-actions button { border: 0; cursor: pointer; }
-.discussion-form-actions .quiet { background: transparent; border: 1px solid #526660; }
-.discussion-form-status,.discussion #discussion-status { min-height: 1.5em; margin: 12px 0 0; color: var(--muted); font-size: 14px; }
-.discussion-board-head { display: flex; justify-content: space-between; gap: 10px; align-items: start; }
-.discussion-board-head button,.discussion-back,.discussion-delete { padding: 5px 9px; border: 1px solid var(--line); border-radius: 6px; background: transparent; color: var(--muted); cursor: pointer; font-size: 13px; }
+.discussion-grid { display: grid; gap: 15px; margin-top: 22px; }
+.discussion-board { min-width: 0; padding: 22px; border: 1px solid var(--line); border-radius: 10px; background: var(--rail); }
+.discussion h3 { margin: 0; font-size: 18px; }
+.discussion-board-head { display: flex; justify-content: space-between; gap: 14px; align-items: start; margin-bottom: 14px; }
+.discussion-board-head button,.discussion-back,.discussion-delete { flex: none; padding: 5px 9px; border: 1px solid var(--line); border-radius: 6px; color: var(--muted); font-size: 13px; }
 .discussion-board-head button:hover,.discussion-back:hover,.discussion-delete:hover { color: var(--mint); border-color: var(--mint); }
-.thread-card,.message-card { padding: 17px 0; border-top: 1px solid var(--line); }
-.thread-open { display: block; width: 100%; padding: 0; border: 0; text-align: left; color: var(--txt); background: none; cursor: pointer; font: inherit; }
-.thread-open:hover { color: var(--mint); }
-.thread-card strong,.message-card strong { display: block; font-size: 15px; line-height: 1.4; }
-.thread-meta { display: block; margin: 5px 0 8px; color: var(--muted); font-size: 13px; }
-.thread-card p,.message-card p { max-width: none; margin: 6px 0 0; color: var(--muted); font-size: 15px; white-space: pre-wrap; overflow-wrap: anywhere; }
+.discussion [role="status"],.discussion .privacy { color: var(--sub); font-size: 14px; }
+.discussion [role="status"]:empty { display: none; }
+.discussion button:disabled { opacity: .65; cursor: default; }
+.forum-preview,.thread-card,.message-card { display: block; padding: 16px 0; border-top: 1px solid var(--line); overflow-wrap: anywhere; }
+.forum-preview p { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 14px; color: var(--sub); margin-top: 4px; }
+.forum-preview strong { font-size: 17px; }
+.forum-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 14px 20px; margin-top: 16px; font-size: 14px; }
+.forum-actions .button { border-radius: 8px; background: var(--mint); color: var(--bg); padding: 10px 20px; font-weight: 600; }
+.forum-actions .button:hover { box-shadow: 0 0 0 3px var(--tint); }
+#discussion-archive summary { width: fit-content; color: var(--sub); cursor: pointer; font-size: 14px; padding-block: 6px; }
+#discussion-archive summary:is(:hover,:focus-visible) { color: var(--mint); }
+#discussion-archive[open] summary { margin-bottom: 8px; }
+.thread-open { display: block; width: 100%; text-align: left; font-weight: 600; }
+.thread-meta { display: block; margin-top: 5px; color: var(--muted); font-size: 13px; }
+.thread-card p,.message-card p { margin-top: 6px; color: var(--sub); white-space: pre-wrap; }
 .discussion-delete { margin-top: 11px; }
 .discussion-back { margin-bottom: 15px; }
 .toast { position: fixed; left: 50%; bottom: 20px; z-index: 60; transform: translate(-50%,12px); padding: 10px 15px; border: 1px solid #557e71; border-radius: 7px; background: #182823; color: #e5fff5; opacity: 0; pointer-events: none; transition: opacity .2s,transform .2s; font-size: 14px; box-shadow: 0 12px 30px #0008; }
 .toast.show { opacity: 1; transform: translate(-50%,0); }
-.discussion .button { display: inline-flex; align-items: center; border-radius: 8px; background: var(--mint); color: var(--bg); padding: 10px 22px; font-weight: 600; }
-.discussion .button.quiet { color: var(--sub); }
-.discussion-board-head>h3 { overflow-wrap: anywhere; }
-.discussion .privacy { color: var(--sub); font-size: 14px; }
-.discussion button:disabled { opacity: .65; cursor: default; }
-.discussion-back+.discussion-back { margin-inline-start: 8px; }
-.discussion-board { align-self: start; }
-.discussion #discussion-status:empty,.discussion-form-status:empty { display: none; }
-#reply-target { overflow-wrap: anywhere; padding-bottom: 12px; }
-#discussion-turnstile { margin-top: 12px; }
 .toast { max-width: min(90%,560px); overflow-wrap: anywhere; text-align: center; }
 
 .search { background: var(--rail); color: var(--txt); width: min(92vw,600px); padding: 0; border: 1px solid var(--line); border-radius: 16px; margin: 12dvh auto 0; max-height: 78dvh; }
@@ -283,8 +275,6 @@ html:has(.search[open]) { overflow: hidden; }
   .intro-title { gap: 12px; }
   .profile-avatar { width: 64px; }
   .intro-title h3 { font-size: clamp(18px,2.45cqi,21px); }
-  .discussion-grid { grid-template-columns: 1fr; }
-  .discussion-board { grid-row: 1; }
 }
 
 @container (min-width:891px) and (max-width:956px) {
@@ -356,8 +346,9 @@ html:has(.search[open]) { overflow: hidden; }
   .contact-card small { display: none; }
   .social-grid>* { gap: 9px; padding: 10px; font-size: 13px; }
   .social-grid img { width: 22px; height: 22px; }
+  .discussion .head { flex-wrap: wrap; gap: 8px 12px; }
   .discussion-grid { gap: 14px; margin-top: 18px; }
-  .discussion-board,.discussion-composer { padding: 16px; }
+  .discussion-board { padding: 16px; }
   .changelog { gap: 12px; padding: 14px; }
   .current-version { font-size: 14px; }
   .changelog span { font-size: 13px; }

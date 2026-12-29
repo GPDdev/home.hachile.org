@@ -15,7 +15,7 @@
   <link rel="alternate" hreflang="it" href="https://home.hachile.org/it/">
   <title>Gunpowder Central</title>
   <link rel="icon" type="image/png" href="/火药.png">
-  <link rel="stylesheet" href="/assets/home.css?v=2.2.10">
+  <link rel="stylesheet" href="/assets/home.css?v=2.3">
   <script>
     try {
       document.documentElement.dataset.theme = localStorage.getItem('home-theme') === 'light' ? 'light' : 'dark';
@@ -146,7 +146,7 @@
         <div class="head"><h2>連絡先</h2><small>CONTACT</small></div>
         <p class="lead">相互リンク大歓迎です。よろしくにゃ QAQ</p>
         <div class="contact-grid"><button class="contact-card copy-card" data-copy="1213956808"><img loading="lazy" src="/assets/social/qq.svg" alt=""><span>QQ</span><strong>1213956808</strong><small>番号をコピー</small></button><button class="contact-card copy-card" data-copy="gpddev"><img loading="lazy" src="/assets/social/wechat.svg" alt=""><span>WeChat</span><strong>gpddev</strong><small>WeChat IDをコピー</small></button><a class="contact-card" href="mailto:hejiale.ai@outlook.com"><img loading="lazy" src="/assets/social/outlook.svg" alt=""><span>EMAIL</span><strong>hejiale.ai@outlook.com</strong><small>メールを送る</small></a>
-          <button class="friend-request" type="button" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 15 6-6m-5 0 4-4a4 4 0 0 1 6 6l-4 4m-2 0-4 4a4 4 0 0 1-6-6l4-4"/></svg><span>相互リンク申請</span><small>準備中</small></button>
+          <a class="friend-request" href="https://forum.hachile.org/#/new/links"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 15 6-6m-5 0 4-4a4 4 0 0 1 6 6l-4 4m-2 0-4 4a4 4 0 0 1-6-6l4-4"/></svg><span>相互リンク申請</span><small>Hachile Forum</small></a>
         </div>
         <div class="subsection" id="social"><h3>SNS <small>SOCIAL</small></h3><div class="social-grid" id="social-list">
           <a href="https://space.bilibili.com/535607835"><img loading="lazy" src="/assets/social/bilibili.png" alt="">Bilibili</a>
@@ -172,22 +172,34 @@
       </section>
 
       <section class="page-section discussion" id="discussion">
-        <div class="head"><h2>お話ししませんか？</h2><small>DISCUSSION</small></div>
-        <p class="lead">サイトへのご意見やプロジェクトの話、相互リンクのご相談、ご挨拶など、アカウントなしで気軽に書き込めます。ニックネームと投稿内容は公開されます。削除用のキーはこのブラウザにのみ保存されます。</p>
+        <div class="head"><h2>お話ししませんか？</h2><small>DISCUSSION</small><a href="https://forum.hachile.org/">フォーラムへ</a></div>
+        <p class="lead">フォーラムで私にメッセージを送ったり、他の訪問者と話したりできます。</p>
         <div class="discussion-grid">
-          <div class="discussion-composer"><h3 id="discussion-form-title">新しいトピックを作成</h3><p id="reply-target" hidden></p><form id="discussion-form">
-            <label>ニックネーム <input name="author" required minlength="2" maxlength="32" autocomplete="nickname" placeholder="なんとお呼びしましょうか？"></label>
-            <label id="topic-title-field">タイトル <input name="title" required minlength="4" maxlength="100" placeholder="何について話しましょうか？"></label>
-            <label>本文 <textarea name="body" required minlength="2" maxlength="2000" rows="5" placeholder="思ったことを書いてください…"></textarea></label>
-            <p class="privacy">投稿は公開されます。削除用のキーはこの端末にのみ保存されます。 <a href="https://site.hachile.org/terms/en/#discussion" target="_blank" rel="noopener noreferrer">掲示板の利用規約とプライバシー</a></p>
-            <div id="discussion-turnstile"></div><div class="discussion-form-actions"><button class="button primary" type="submit">投稿する</button><button class="button quiet" id="cancel-reply" type="button" hidden>返信をキャンセル</button></div>
-            <p class="discussion-form-status" id="discussion-form-status" role="status"></p>
-          </form></div>
-          <div class="discussion-board"><div class="discussion-board-head"><h3 id="discussion-board-title">最近のトピック</h3><button id="discussion-refresh" type="button">更新</button></div><p id="discussion-status" role="status">トピックを読み込んでいます…</p><div id="discussion-threads"></div><div id="discussion-detail" hidden></div></div>
+          <div class="discussion-board">
+            <div class="discussion-board-head"><h3>最新のメッセージ</h3><button type="button" id="forum-refresh">更新</button></div>
+            <p id="forum-status" role="status">トピックを読み込んでいます…</p>
+            <div id="forum-threads"></div>
+            <div class="forum-actions">
+              <a class="button" href="https://forum.hachile.org/#/new/home">メッセージを書く</a>
+              <a href="https://forum.hachile.org/#/board/home">すべてのメッセージ</a>
+            </div>
+          </div>
+          <details id="discussion-archive">
+            <summary>過去のメッセージ</summary>
+            <div class="discussion-board">
+              <div class="discussion-board-head">
+                <p class="privacy">フォーラム開設前のメッセージと返信です。自分の投稿を削除するには、投稿時と同じブラウザーを使ってください。 <a href="https://site.hachile.org/terms/en/#discussion" target="_blank" rel="noopener noreferrer">掲示板の利用規約とプライバシー</a></p>
+                <button id="discussion-refresh" type="button">更新</button>
+              </div>
+              <p id="discussion-status" role="status">トピックを読み込んでいます…</p>
+              <div id="discussion-threads"></div>
+            </div>
+          </details>
         </div>
       </section>
-      <a class="changelog" id="changelog" href="https://status.hachile.org/#changelog"><strong class="current-version">v2.2.11</strong><span>Status で更新履歴を見る</span></a>
+      <a class="changelog" id="changelog" href="https://status.hachile.org/#changelog"><strong class="current-version">v2.3</strong><span>Status で更新履歴を見る</span></a>
       <template id="release-history">
+        <div class="release"><div><strong>v2.3</strong><time datetime="2026-12-30">2026 / 12 / 30</time></div><div><h4>Hachile Forum を公開しました</h4><p>forum.hachile.org で私へのメッセージや相互リンクの申請、不具合の報告、雑談ができます。ブラウザーのプロフィールか UniGun で投稿、返信、いいねができます。ホームには最新のメッセージが3件表示されます。以前のメッセージも閲覧でき、自分の投稿は削除できます。</p></div></div>
         <div class="release"><div><strong>v2.2.11</strong><time datetime="2026-12-30">2026 / 12 / 30</time></div><div><h4>Hachile Tools で標準カーソルを復元</h4><p>tools.hachile.org でマウスを動かしたときの星の軌跡と、カーソルを追うカードの光を削除しました。ページやお気に入りの星をクリックすると、これまでどおり星が輝きます。</p></div></div>
         <div class="release"><div><strong>v2.2.10</strong><time datetime="2026-12-30">2026 / 12 / 30</time></div><div><h4>ホームにバージョンと更新履歴へのリンクを表示</h4><p>ホーム下部のバージョンを選ぶと、Status ですべての更新履歴を確認できます。</p></div></div>
         <div class="release"><div><strong>v2.2.9</strong><time datetime="2026-12-30">2026 / 12 / 30</time></div><div><h4>ホームで紹介する七つのコミュニティ</h4><p>左上のアイコンを 1.x 版に戻し、自己紹介に Gunpowder のアバターを追加しました。七つのコミュニティと一覧へのリンクを残し、ツールと別名義の紹介欄を削除しました。</p></div></div>
@@ -392,11 +404,11 @@
   </dialog>
   <div class="toast" aria-live="polite"></div>
   <script type="application/json" id="featured-data">{"works":[{"href":"https://dev.hachile.org/games/last-bus/","image":"/assets/featured/last-bus.jpg","text":["ブラウザゲーム / 中国語で遊ぶ","嘉松線の最終バス","23:47、誰もいない最終バスで目を覚ます。雨はまだ降っている。電話が鳴った。"]},{"href":"https://blog.hachile.org/posts/apriltag-bridge-deflection/","image":"/assets/featured/bridge.webp","text":["実験ノート / コンピュータビジョン","AprilTagで軽量斜張橋のたわみを測る","車が通ると橋の路面はどれだけたわむのか。長さ1.6メートルの橋を作り、動画で測ってみました。"]},{"href":"https://dev.hachile.org/#metro:~:text=%E4%B8%8A%E6%B5%B7%E5%9C%B0%E9%93%81%E6%8D%A2%E4%B9%98%E6%8C%87%E5%8D%97","image":"/assets/featured/metro.svg","text":["デスクトップアプリ / 経路検索","上海地下鉄乗換ガイド","乗り換えが最少の経路から、駅数が最も少ないものを選びます。ダイクストラ法で求めた経路を路線図に表示します。"]},{"href":"https://dev.hachile.org/games/bbs-sysop/","image":"/assets/featured/bbs-sysop.png","text":["ブラウザゲーム / 運営シミュレーション","掲示板管理人 1998–2026","1998年、古いパソコンで大学の掲示板を開設。最初の利用者たちが卒業したら、アカウントは残しますか？"]},{"href":"https://blog.hachile.org/posts/cellular-automaton-lithium/","image":"/assets/featured/lithium.webp","text":["シミュレーション / 材料科学","セルオートマトンでリチウム樹枝状結晶の成長を追う","黄色いマスの列はリチウム負極です。周囲の8マスだけを見て、平らな境界からどう枝が伸びるのでしょうか。"]},{"href":"https://blog.hachile.org/posts/oxford-lawns-and-rainbows/","image":"/assets/featured/oxford.jpg","text":["写真 / 留学記","芝生と虹と、塀のない大学","オックスフォードでは、授業の前によくウルフソンカレッジの芝生を通って遠回りしました。チャーウェル川のほとりで二重の虹にも出会いました。"]}],"stories":[{"href":"https://blog.hachile.org/posts/mtr-fare-gate-ergonomics/","date":"2026-07-24","text":["人間工学","香港MTRの改札に並んだ乗客は、どの支払い方法が使えるかわかるのか？"]},{"href":"https://blog.hachile.org/posts/openloong-walking-simulation/","date":"2026-06-01","text":["ロボット工学","ヒューマノイドロボットはシミュレーションでどうバランスを保つのか？"]},{"href":"https://blog.hachile.org/posts/a-wire-a-card-and-a-key/","date":"2025-12-18","text":["キャンパス随筆","針金一本で拾い上げた食堂カードと鍵"]},{"href":"https://blog.hachile.org/posts/from-campus-bbs-to-social-feeds/","date":"2026-12-26","text":["キャンパス","私たちの大学から専用の掲示板が消えたのはなぜ？"]},{"href":"https://blog.hachile.org/posts/elevators-and-neighborhood-negotiation/","date":"2026-12-14","text":["都市生活","古い集合住宅へのエレベーター設置をめぐる住民の話し合い"]},{"href":"https://blog.hachile.org/posts/scissor-linkage-ellipsograph/","date":"2026-12-12","text":["機械設計","はさみ機構を三等分して楕円コンパスを作る"]},{"href":"https://blog.hachile.org/posts/transformer-kv-cache-experiment/","date":"2026-12-01","text":["機械学習","小型Transformerの学習とKVキャッシュの実験"]},{"href":"https://blog.hachile.org/posts/bridge-traffic-simulation/","date":"2025-11-18","text":["交通工学","0.02秒ごとに交通シミュレーションの中で何が起こるのか？"]},{"href":"https://blog.hachile.org/posts/magnetic-newtons-cradle/","date":"2025-11-24","text":["実験物理","磁力を使ったニュートンのゆりかごの実験"]},{"href":"https://blog.hachile.org/posts/mondrian-order-in-color/","date":"2026-04-07","text":["美術評論","モンドリアンの《赤、黄、青のコンポジション》に見る秩序の生まれ方"]},{"href":"https://blog.hachile.org/posts/natural-indicator-color-challenge/","date":"2025-11-28","text":["化学実験","花の色素でくじ引きの色を再現できるか？"]},{"href":"https://blog.hachile.org/posts/lean-otn-pacs/","date":"2026-12-14","text":["画像認識","輝度構造場に基づくPACSの異なる画風の画像分類（Lean OTN）"]}]}</script>
-  <script type="application/json" id="ui-text">{"loading":"トピックを読み込んでいます…","empty":"まだトピックはありません。最初の投稿をしてみませんか？","unavailable":"現在、掲示板は利用できません。しばらくしてからもう一度お試しください。","preview":"ローカルプレビューでは掲示板に接続していません。","visit":"公開サイトの掲示板を開く","previewButton":"プレビューのみ","newTopic":"新しいトピックを作成","reply":"このトピックに返信","replyAction":"返信","recent":"最近のトピック","back":"トピック一覧に戻る","deleted":"削除済み","verifying":"認証画面を読み込んでいます…","retry":"認証をやり直す","widgetError":"認証画面を読み込めませんでした。","temporaryKey":"投稿しました。削除用のキーをブラウザに保存できなかったため、このページを離れたり再読み込みしたりすると、自分で投稿を削除できなくなります。","replies":"件の返信","delete":"自分の投稿を削除","confirm":"この投稿を削除しますか？","posted":"投稿しました。","removed":"削除しました。","verify":"先に認証を完了してください。","rate_limited":"投稿の間隔が短すぎます。1分後にもう一度お試しください。","verification_failed":"認証に失敗しました。もう一度お試しください。","invalid_fields":"ニックネームと本文の長さを確認してください。","not_yours":"このブラウザには、この投稿を削除するためのキーがありません。","server_error":"サーバーでエラーが発生しました。もう一度お試しください。","copied":"コピーしました","dark":"ダークモード","light":"ライトモード","collapse":"折りたたむ","section":"セクション","locate":"Enterキーで該当箇所へ移動","noResults":"見つかりませんでした。別のキーワードをお試しください。","log":"更新履歴"}</script>
-  <script defer src="/assets/page-controls.js"></script>
-  <script src="/assets/app.js?v=2.2.10"></script>
-  <script src="/assets/shanghai.js?v=2.2.5" defer></script>
-  <script src="/assets/discussion.js?v=2.0.1" defer></script>
+  <script type="application/json" id="ui-text">{"loading":"トピックを読み込んでいます…","archiveEmpty":"過去のメッセージはありません。","empty":"まだトピックはありません。最初の投稿をしてみませんか？","unavailable":"現在、掲示板は利用できません。しばらくしてからもう一度お試しください。","preview":"ローカルプレビューでは掲示板に接続していません。","visit":"公開サイトの掲示板を開く","previewButton":"プレビューのみ","newTopic":"新しいトピックを作成","reply":"このトピックに返信","replyAction":"返信","recent":"最近のトピック","back":"トピック一覧に戻る","deleted":"削除済み","verifying":"認証画面を読み込んでいます…","retry":"認証をやり直す","widgetError":"認証画面を読み込めませんでした。","temporaryKey":"投稿しました。削除用のキーをブラウザに保存できなかったため、このページを離れたり再読み込みしたりすると、自分で投稿を削除できなくなります。","replies":"件の返信","delete":"自分の投稿を削除","confirm":"この投稿を削除しますか？","posted":"投稿しました。","removed":"削除しました。","verify":"先に認証を完了してください。","rate_limited":"投稿の間隔が短すぎます。1分後にもう一度お試しください。","verification_failed":"認証に失敗しました。もう一度お試しください。","invalid_fields":"ニックネームと本文の長さを確認してください。","not_yours":"このブラウザには、この投稿を削除するためのキーがありません。","server_error":"サーバーでエラーが発生しました。もう一度お試しください。","copied":"コピーしました","dark":"ダークモード","light":"ライトモード","collapse":"折りたたむ","section":"セクション","locate":"Enterキーで該当箇所へ移動","noResults":"見つかりませんでした。別のキーワードをお試しください。","log":"更新履歴"}</script>
+  <script defer src="/assets/page-controls.js?v=2.3"></script>
+  <script src="/assets/app.js?v=2.3"></script>
+  <script src="/assets/shanghai.js?v=2.3" defer></script>
+  <script src="/assets/discussion.js?v=2.3" defer></script>
   <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"3c0896dc45254390b07fa67a037d1e5d"}'></script>
   <script defer src="https://site.hachile.org/guide/embed-v1.js" integrity="sha384-Jwi9i9OC1APZ2h+zSwaFtfD6y4o9ZO8B/gTj1KJpLCWQmmEM4Kt9HVjHb44LIB/c" crossorigin="anonymous" referrerpolicy="origin"></script>
 </body>
