@@ -1,5 +1,7 @@
 {
   "在 Status 查看更新日志": "Voir les mises à jour sur Status",
+  "工具导航恢复系统光标": "Retour du curseur système dans Hachile Tools",
+  "在 tools.hachile.org 移动鼠标时不再出现星光拖尾和跟随光标的卡片高光，点击页面或收藏星标时仍会亮起星星。": "Sur tools.hachile.org, le déplacement de la souris ne laisse plus de traînée et les bords des cartes ne s’illuminent plus. Les étoiles apparaissent toujours au clic sur la page ou sur un favori.",
   "主页显示版本号与更新日志入口": "Version et lien vers les mises à jour",
   "个人主页底部保留当前版本号，点击即可在 Status 查看完整更新日志。": "La version actuelle figure en bas de la page d’accueil. Un clic ouvre l’historique complet sur Status.",
   "交流 AI 工具与项目": "Parler d’outils et de projets d’IA",
