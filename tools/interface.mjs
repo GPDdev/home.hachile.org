@@ -1,7 +1,6 @@
 export const chineseUI = {
   "loading": "正在加载讨论…",
-  "archiveEmpty": "暂无旧留言。",
-  "oldReplies": "管理旧回复",
+  "archiveEmpty": "没有可管理的留言或回复。",
   "empty": "还没有主题，来发第一帖吧。",
   "unavailable": "讨论区暂时不可用，请稍后再试。",
   "preview": "本地预览未连接讨论区。",

@@ -14,8 +14,8 @@
   <link rel="alternate" hreflang="fr" href="https://home.hachile.org/fr/">
   <link rel="alternate" hreflang="it" href="https://home.hachile.org/it/">
   <title>Gunpowder Central</title>
-  <link rel="icon" type="image/png" href="/火药.png">
-  <link rel="stylesheet" href="/assets/home.css?v=2.4.4">
+  <link rel="icon" type="image/png" sizes="32x32" href="/assets/images/gc-32.png">
+  <link rel="stylesheet" href="/assets/home.css?v=2.4.6">
   <script>
     try {
       document.documentElement.dataset.theme = localStorage.getItem('home-theme') === 'light' ? 'light' : 'dark';
@@ -25,7 +25,7 @@
 <body id="top">
   <a class="skip" href="#main">跳至主要內容</a>
   <aside class="sidebar">
-    <a class="brand" href="#top"><img class="brand-icon" src="/assets/images/gc-192.png" width="43" height="43" alt=""><span><b>Gunpowder Central</b><small>home.hachile.org</small></span></a>
+    <a class="brand" href="#top"><img class="brand-icon" src="/assets/images/gc-192.png?v=2.4.6" width="43" height="43" alt=""><span><b>Gunpowder Central</b><small>home.hachile.org</small></span></a>
     <nav class="side-nav" aria-label="主選單">
       <a href="#top" aria-current="location"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10 12 3l9 7v10H15v-7H9v7H3Z"/></svg>首頁</a>
       <a href="#featured"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 22 7v10l-10 5-10-5V7z M2 7l10 5 10-5M12 12v10M7 4.5 17 9.5"/></svg>作品</a>
@@ -184,11 +184,12 @@
               <a href="https://forum.hachile.org/#/board/home">查看全部留言</a>
             </div>
           </div>
-          <details id="discussion-archive">
-            <summary>舊留言</summary>
+          <p id="discussion-hint" role="status" hidden>請用發布留言時的瀏覽器開啟此頁，管理自己的留言和回覆。</p>
+          <details id="discussion-archive" hidden>
+            <summary>管理我的留言</summary>
             <div class="discussion-board">
               <div class="discussion-board-head">
-                <p class="privacy">點選標題到論壇閱讀和回覆。請用原瀏覽器在這裡刪除自己的舊留言，論壇會同步刪除。 <a href="https://site.hachile.org/terms/#discussion" target="_blank" rel="noopener noreferrer">討論區使用與隱私說明</a></p>
+                <p class="privacy">這裡只顯示用這個瀏覽器在首頁發布的留言和回覆。刪除後，論壇也會同步刪除。 <a href="https://site.hachile.org/terms/#discussion" target="_blank" rel="noopener noreferrer">討論區使用與隱私說明</a></p>
                 <button id="discussion-refresh" type="button">重新整理</button>
               </div>
               <p id="discussion-status" role="status">正在載入討論…</p>
@@ -197,8 +198,9 @@
           </details>
         </div>
       </section>
-      <a class="changelog" id="changelog" href="https://status.hachile.org/#changelog"><strong class="current-version">v2.4.5</strong><span>在 Status 查看更新日誌</span></a>
+      <a class="changelog" id="changelog" href="https://status.hachile.org/#changelog"><strong class="current-version">v2.4.6</strong><span>在 Status 查看更新日誌</span></a>
       <template id="release-history">
+        <div class="release"><div><strong>v2.4.6</strong><time datetime="2026-12-30">2026 / 12 / 30</time></div><div><h4>首頁夜景與貼文管理</h4><p>首頁與瀏覽器分頁換上放大 G 的 GC 圖示。夜景中的月亮位置固定，高樓窗燈陸續明滅。首頁移除公開的舊留言清單，原作者仍可管理自己的留言。論壇作者可直接在貼文清單刪除自己的主題。</p></div></div>
         <div class="release"><div><strong>v2.4.5</strong><time datetime="2026-12-30">2026 / 12 / 30</time></div><div><h4>微調首頁 GC 圖示</h4><p>將左上角 G 的上弧修圓，調整內側橫筆，讓縮小後的字形更清晰。</p></div></div>
         <div class="release"><div><strong>v2.4.4</strong><time datetime="2026-12-30">2026 / 12 / 30</time></div><div><h4>首頁舊留言移至論壇</h4><p>四則公開舊留言已移至 Hachile Forum 的「首頁留言」，可以繼續回覆和按讚。用原瀏覽器在 Home 刪除自己的舊留言時，論壇會同步刪除。</p></div></div>
         <div class="release"><div><strong>v2.4.3</strong><time datetime="2026-12-30">2026 / 12 / 30</time></div><div><h4>暫停動畫時一次只翻一頁</h4><p>修正了 Hachile 漫遊記在暫停動畫或開啟「減少動態效果」後，一次滑動偶爾連翻兩頁的問題。</p></div></div>
@@ -410,11 +412,11 @@
   </dialog>
   <div class="toast" aria-live="polite"></div>
   <script type="application/json" id="featured-data">{"works":[{"href":"https://dev.hachile.org/games/last-bus/","image":"/assets/featured/last-bus.jpg","text":["網頁遊戲 / 線上試玩","最後一班嘉松線","23:47，你在空無一人的末班車上醒來。雨還在下，電話響了。"]},{"href":"https://blog.hachile.org/posts/apriltag-bridge-deflection/","image":"/assets/featured/bridge.webp","text":["實驗筆記 / 電腦視覺","用 AprilTag 觀察輕量化斜拉橋的撓度","車過橋時，橋面往下彎了多少？我們搭了一座 1.6 公尺長的橋，從影片裡量了量。"]},{"href":"https://dev.hachile.org/#metro:~:text=%E4%B8%8A%E6%B5%B7%E5%9C%B0%E9%93%81%E6%8D%A2%E4%B9%98%E6%8C%87%E5%8D%97","image":"/assets/featured/metro.svg","text":["桌面應用 / 路線規劃","上海地鐵轉乘指南","先讓轉乘次數最少，再找站數最少的路。用 Dijkstra 演算法在地鐵圖上標出這條路線。"]},{"href":"https://dev.hachile.org/games/bbs-sysop/","image":"/assets/featured/bbs-sysop.png","text":["網頁遊戲 / 經營模擬","站長：1998—2026","1998 年，你用一臺舊電腦辦起校園論壇。第一屆使用者畢業了，你會保留他們的帳號嗎？"]},{"href":"https://blog.hachile.org/posts/cellular-automaton-lithium/","image":"/assets/featured/lithium.webp","text":["計算模擬 / 材料科學","用細胞自動機模擬鋰枝晶生長","一排黃色格子代表鋰負極。每個格子只看周圍八格，平整的邊界怎樣長出枝杈？"]},{"href":"https://blog.hachile.org/posts/oxford-lawns-and-rainbows/","image":"/assets/featured/oxford.jpg","text":["攝影 / 研學手記","草坪、彩虹，和一座沒有圍牆的大學","在牛津，我常繞道沃爾夫森學院的草坪去上課。在查韋爾河畔，還遇見了雙彩虹。"]}],"stories":[{"href":"https://blog.hachile.org/posts/mtr-fare-gate-ergonomics/","date":"2026-07-24","text":["人因工程","排到港鐵閘機前，乘客知道可以用哪些方式付款嗎？"]},{"href":"https://blog.hachile.org/posts/openloong-walking-simulation/","date":"2026-06-01","text":["機器人","人形機器人如何在模擬環境中保持平衡？"]},{"href":"https://blog.hachile.org/posts/a-wire-a-card-and-a-key/","date":"2025-12-18","text":["校園隨筆","一根鐵絲撈回的飯卡和鑰匙"]},{"href":"https://blog.hachile.org/posts/from-campus-bbs-to-social-feeds/","date":"2026-12-26","text":["校園觀察","我們的大學，為什麼沒有自己的論壇了？"]},{"href":"https://blog.hachile.org/posts/elevators-and-neighborhood-negotiation/","date":"2026-12-14","text":["城市生活","從老樓加裝電梯看社區協商如何化解分歧"]},{"href":"https://blog.hachile.org/posts/scissor-linkage-ellipsograph/","date":"2026-12-12","text":["機械設計","三等分剪叉橢圓規製作方案"]},{"href":"https://blog.hachile.org/posts/transformer-kv-cache-experiment/","date":"2026-12-01","text":["機器學習","小型 Transformer 訓練與 KV Cache 實驗報告"]},{"href":"https://blog.hachile.org/posts/bridge-traffic-simulation/","date":"2025-11-18","text":["交通模擬","每 0.02 秒更新一次，車流模擬裡發生了什麼？"]},{"href":"https://blog.hachile.org/posts/magnetic-newtons-cradle/","date":"2025-11-24","text":["實驗物理","磁力牛頓擺實驗研究報告"]},{"href":"https://blog.hachile.org/posts/mondrian-order-in-color/","date":"2026-04-07","text":["藝術評論","秩序的生成：蒙德里安《紅、黃、藍的構成》形式解析"]},{"href":"https://blog.hachile.org/posts/natural-indicator-color-challenge/","date":"2025-11-28","text":["化學實驗","天然花材盲盒調色挑戰"]},{"href":"https://blog.hachile.org/posts/lean-otn-pacs/","date":"2026-12-14","text":["電腦視覺","基於亮度結構場的 PACS 多風格影像分類研究（Lean OTN）"]}]}</script>
-  <script type="application/json" id="ui-text">{"loading":"正在載入討論…","archiveEmpty":"暫無舊留言。","oldReplies":"管理舊回覆","empty":"目前還沒有主題，來發第一篇文章吧。","unavailable":"討論區暫時無法使用，請稍後再試。","preview":"本機預覽尚未連上討論區。","visit":"前往線上討論區","previewButton":"僅供預覽","newTopic":"發表新主題","reply":"回覆這個主題","replyAction":"回覆","recent":"最近的討論","back":"返回所有主題","deleted":"已刪除","verifying":"正在載入人機驗證…","retry":"重新驗證","widgetError":"無法載入人機驗證。","temporaryKey":"已發表。瀏覽器無法儲存刪除憑證，重新整理或離開此頁後，將無法自行刪除。","replies":"則回覆","delete":"刪除我的貼文","confirm":"確定要刪除這則內容嗎？","posted":"已發表。","removed":"已刪除。","verify":"請先完成人機驗證。","rate_limited":"發文太頻繁，請一分鐘後再試。","verification_failed":"驗證失敗，請重試。","invalid_fields":"請檢查暱稱和內容的長度。","not_yours":"這個瀏覽器沒有這則內容的刪除金鑰。","server_error":"伺服器暫時發生錯誤，請再試一次。","copied":"已複製","dark":"深色模式","light":"淺色模式","collapse":"收合","section":"區塊","locate":"按 Enter 跳到頁面中對應的位置","noResults":"找不到結果，換個關鍵字試試。","log":"更新紀錄"}</script>
+  <script type="application/json" id="ui-text">{"loading":"正在載入討論…","archiveEmpty":"沒有可管理的留言或回覆。","empty":"目前還沒有主題，來發第一篇文章吧。","unavailable":"討論區暫時無法使用，請稍後再試。","preview":"本機預覽尚未連上討論區。","visit":"前往線上討論區","previewButton":"僅供預覽","newTopic":"發表新主題","reply":"回覆這個主題","replyAction":"回覆","recent":"最近的討論","back":"返回所有主題","deleted":"已刪除","verifying":"正在載入人機驗證…","retry":"重新驗證","widgetError":"無法載入人機驗證。","temporaryKey":"已發表。瀏覽器無法儲存刪除憑證，重新整理或離開此頁後，將無法自行刪除。","replies":"則回覆","delete":"刪除我的貼文","confirm":"確定要刪除這則內容嗎？","posted":"已發表。","removed":"已刪除。","verify":"請先完成人機驗證。","rate_limited":"發文太頻繁，請一分鐘後再試。","verification_failed":"驗證失敗，請重試。","invalid_fields":"請檢查暱稱和內容的長度。","not_yours":"這個瀏覽器沒有這則內容的刪除金鑰。","server_error":"伺服器暫時發生錯誤，請再試一次。","copied":"已複製","dark":"深色模式","light":"淺色模式","collapse":"收合","section":"區塊","locate":"按 Enter 跳到頁面中對應的位置","noResults":"找不到結果，換個關鍵字試試。","log":"更新紀錄"}</script>
   <script defer src="/assets/page-controls.js?v=2.3"></script>
   <script src="/assets/app.js?v=2.3"></script>
-  <script src="/assets/shanghai.js?v=2.3" defer></script>
-  <script src="/assets/discussion.js?v=2.4.4" defer></script>
+  <script src="/assets/shanghai.js?v=2.4.6" defer></script>
+  <script src="/assets/discussion.js?v=2.4.6" defer></script>
   <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"3c0896dc45254390b07fa67a037d1e5d"}'></script>
   <script defer src="https://site.hachile.org/guide/embed-v1.js" integrity="sha384-Jwi9i9OC1APZ2h+zSwaFtfD6y4o9ZO8B/gTj1KJpLCWQmmEM4Kt9HVjHb44LIB/c" crossorigin="anonymous" referrerpolicy="origin"></script>
 </body>

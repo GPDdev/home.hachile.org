@@ -13,6 +13,8 @@
   const track = document.createElement('canvas');
   const trees = document.createElement('canvas');
   const train = document.createElement('canvas');
+  const windowColors = ['#6198ac', '#ffca93'];
+  const lights = [];
   const carriageWidth = 42;
   train.width = carriageWidth * 5 + 5;
   train.height = 16;
@@ -129,7 +131,7 @@
         rect(left + span - 2, -i, 2, 1, color('#101d39', '#306783'));
         if (i % 3 === 0) {
           for (let j = 2; j < span - 2; j += 2) {
-            if (random() > .36) rect(j + left, -i, 1, 1, random() > .2 ? color('#6198ac', '#92cfe0') : color('#ffca93', '#fff9db'));
+            if (random() > .36) rect(j + left, -i, 1, 1, random() > .2 ? color(windowColors[0], '#92cfe0') : color(windowColors[1], '#fff9db'));
           }
         }
         if (taper > 3) rect(left + Math.floor((span - 3) * (.8 - .7 * t)), -i, 2, 1, color('#5eb1b4', '#a9ece8'));
@@ -245,6 +247,40 @@
     panel(1, 5, 4, 8, '#17324b');
     panel(0, 10, 4, 2, '#fff0c0');
     panel(1, 12, 8, 2, '#29948e');
+
+    // Sample only visible panes after the overlapping towers have been drawn.
+    lights.length = 0;
+    if (!day) {
+      const colors = windowColors.map(hex => parseInt(hex.slice(1), 16));
+      const pixels = city.getContext('2d').getImageData(0, 0, w, oy).data;
+      for (let y = oy - 3; y > 0; y -= 3) {
+        for (let x = 0; x < w; x++) {
+          const i = 4 * (y * w + x);
+          const pane = colors.indexOf((pixels[i] << 16) | (pixels[i + 1] << 8) | pixels[i + 2]);
+          if (pane < 0 || random() > .21) continue;
+          lights.push({ x, y, color: pane ? '#ffd69e' : '#8ac4ce',
+            period: 9000 + roll(14000), phase: random() });
+        }
+      }
+    }
+  }
+
+  function paintLights() {
+    if (!lights.length || reduced.matches) return;
+    const now = performance.now();
+    ctx.save();
+    for (const { x, y, color, period, phase } of lights) {
+      const t = (now / period + phase) % 1;
+      // A brief fade at each end, with longer periods of steady light and darkness.
+      const level = Math.max(0, Math.min(1, t * 10, (.66 - t) * 10));
+      ctx.globalAlpha = 1;
+      ctx.fillStyle = '#193149';
+      ctx.fillRect(x, y, 1, 1);
+      ctx.globalAlpha = level * level * (3 - 2 * level);
+      ctx.fillStyle = color;
+      ctx.fillRect(x, y, 1, 1);
+    }
+    ctx.restore();
   }
 
   let travel = 0, scroll = 0;
@@ -268,15 +304,18 @@
       const x = Math.round(28 * scroll), y = Math.round(h * .24 * scroll);
       ctx.drawImage(stars, x, y);
       if (y) ctx.drawImage(stars, x, y - horizon);
+      ctx.drawImage(orb, 0, 0);
+    } else {
+      ctx.drawImage(orb, Math.round(orbitX * scroll), Math.round(h * .4 * scroll));
     }
-    ctx.drawImage(orb, Math.round(orbitX * scroll), Math.round(h * .4 * scroll));
     ctx.drawImage(clouds, Math.round(37 * scroll), Math.round(h * .12 * scroll));
     ctx.drawImage(city, 0, 0);
+    paintLights();
     ctx.drawImage(trees, 0, h - trees.height);
     paintTrain();
   }
 
-  let inView = !('IntersectionObserver' in window), timer, frame, start, last, scrollFrame;
+  let inView = !('IntersectionObserver' in window), timer, lightTimer, frame, start, last, scrollFrame;
   function step(now) {
     const t = Math.min(1, (now - start) / 6500);
     if (now - last >= 1000 / 24 || t === 1) {
@@ -289,6 +328,7 @@
   }
   function schedule() {
     clearTimeout(timer);
+    clearInterval(lightTimer);
     cancelAnimationFrame(frame);
     cancelAnimationFrame(scrollFrame);
     scrollFrame = 0;
@@ -296,6 +336,7 @@
     if (reduced.matches) travel = 0;
     paintScene();
     if (document.hidden || !inView || reduced.matches) return;
+    if (lights.length) lightTimer = setInterval(paintLights, 125);
     timer = setTimeout(() => {
       last = performance.now();
       start = last - travel * 6500;

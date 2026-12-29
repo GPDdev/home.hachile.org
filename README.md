@@ -1,6 +1,6 @@
 # Gunpowder Central
 
-<div align="center"><img alt="Tests: Node test suite" src="https://img.shields.io/badge/tests-node%20test-blue"><img alt="License: Apache 2.0" src="https://img.shields.io/badge/license-Apache--2.0-green"><img alt="Version: 2.4.5" src="https://img.shields.io/badge/version-2.4.5-lightgrey"><img alt="Language: HTML and JavaScript" src="https://img.shields.io/badge/language-HTML%20%2F%20JavaScript-orange"></div>
+<div align="center"><img alt="Tests: Node test suite" src="https://img.shields.io/badge/tests-node%20test-blue"><img alt="License: Apache 2.0" src="https://img.shields.io/badge/license-Apache--2.0-green"><img alt="Version: 2.4.6" src="https://img.shields.io/badge/version-2.4.6-lightgrey"><img alt="Language: HTML and JavaScript" src="https://img.shields.io/badge/language-HTML%20%2F%20JavaScript-orange"></div>
 
 [访问网站](https://home.hachile.org/)
 
@@ -17,9 +17,9 @@
 
 `home.hachile.org` 的八语个人主页，汇集个人介绍、常用站点、社群、联系方式和 [Status 更新日志入口](https://status.hachile.org/#changelog)。静态页面由 GitHub Pages 托管。新留言和回复在 [Hachile Forum](https://forum.hachile.org/#/board/home) 发布，原有的公开留言也已迁入论坛。
 
-左上角的 GC 图标沿用 1.x 的双线设计，调整了 G 的弧线和横笔。原图保存在 `icon.png`，导航栏加载小尺寸的 `assets/images/gc-192.png`，自我介绍中的头像来自 `火药.png`。从自我介绍打开 [Hachile ID](https://id.hachile.org/) 可以查看五张身份卡，链接沿用主页的语言。主页展示七个社群，点击卡片可复制群号。完整名单见 [社群目录](https://groups.hachile.org/)。
+GC 图标沿用 1.x 的双线设计。原图保存在 `icon.png`，导航栏使用 `assets/images/gc-192.png`，浏览器标签页使用 `assets/images/gc-32.png`。自我介绍中的头像来自 `火药.png`。从自我介绍打开 [Hachile ID](https://id.hachile.org/) 可以查看五张身份卡，链接沿用主页的语言。主页展示七个社群，点击卡片可复制群号。完整名单见 [社群目录](https://groups.hachile.org/)。
 
-切换明暗模式可以看到上海街景的日夜变化。使用搜索按钮、Ctrl + K 或 ⌘ + K 查找作品、文章、站点和社群。点击右下角的 Hachi 可以询问站内入口。
+切换明暗模式可以看到上海街景的日夜变化。夜景中，月亮相对楼群保持静止，窗灯陆续亮起和熄灭。使用搜索按钮、Ctrl + K 或 ⌘ + K 查找作品、文章、站点和社群。点击右下角的 Hachi 可以询问站内入口。
 
 | 语言 | 桌面与自适应 | 手机版 |
 | --- | --- |
@@ -32,7 +32,7 @@
 | Français | [/fr/](https://home.hachile.org/fr/) | [/m/fr/](https://home.hachile.org/m/fr/) |
 | Italiano | [/it/](https://home.hachile.org/it/) | [/m/it/](https://home.hachile.org/m/it/) |
 
-语言菜单保留当前栏目和手机路径。开启系统的减少动态效果选项后，页面停用点击火花和街景滚动动效。访客提交的留言保留原文。
+语言菜单保留当前栏目和手机路径。开启系统的减少动态效果选项后，页面停用点击火花、窗灯变化和街景动效。访客提交的留言保留原文。
 
 刷新时更换两件作品和三篇文章，同一标签页中切换语言会保留当前选择。浏览器只在本次会话内保存展示顺序。联系方式里的「申请友链」直接打开[论坛申请表](https://forum.hachile.org/#/new/links)。
 
@@ -44,7 +44,7 @@
 python -m http.server 8000
 ```
 
-访问 http://localhost:8000/。本地预览只展示论坛和旧留言入口，Hachi 只在已登记的 HTTPS 站点上启动。讨论区的 Worker 配置见 [worker/README.md](worker/README.md)。
+访问 http://localhost:8000/。本地预览只展示论坛入口，Hachi 只在已登记的 HTTPS 站点上启动。讨论区的 Worker 配置见 [worker/README.md](worker/README.md)。
 
 ## 维护
 
@@ -79,7 +79,7 @@ node tools/build-en.mjs
 
 线上主页在接近留言区时，从 [Forum API](https://forum-api.hachile.org/api/threads?board=home&sort=new&limit=3&exclude=system) 读取最近三条非站务留言。点击主题可查看详情和回复，点「写留言」可发新帖。加载失败时仍可直接进入论坛。
 
-[旧留言管理](https://home.hachile.org/#discussion-archive) 按需读取原讨论区的主题和回复。公开主题的标题指向论坛中同一 UUID 的帖子，已删除的主题没有链接。原作者可用发布时的浏览器删除自己的内容，数据库同步移除对应的论坛内容，主页随即刷新最新三条留言。发布旧帖时保存在原浏览器的删除凭证只发送给 `home-api.hachile.org`，不会传给论坛。请保留旧 Worker 和数据库，部署说明见 [worker/README.md](worker/README.md)。请勿将密钥提交到仓库。
+访客可以在论坛的[我的帖子](https://forum.hachile.org/#/mine)删除自己的主题。对于从 Home 迁入的旧帖，只有保存了删除凭证的浏览器会显示[管理我的留言](https://home.hachile.org/#discussion-archive)。展开后按需读取旧讨论区，仅列出与本地凭证匹配的主题和回复。原作者可用发布时的浏览器删除自己的内容，数据库同步移除对应的论坛内容，主页随即刷新最新三条留言。发布旧帖时保存在原浏览器的删除凭证只发送给 `home-api.hachile.org`，不会传给论坛。请保留旧 Worker 和数据库，部署说明见 [worker/README.md](worker/README.md)。请勿将密钥提交到仓库。
 
 ## 参与贡献
 

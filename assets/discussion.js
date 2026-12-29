@@ -6,6 +6,7 @@
   const forum = 'https://forum.hachile.org/';
   const archiveOrigin = 'https://home-api.hachile.org';
   const archive = document.getElementById('discussion-archive');
+  const hint = document.getElementById('discussion-hint');
   const board = document.getElementById('discussion-threads');
   const boardStatus = document.getElementById('discussion-status');
   const refresh = document.getElementById('discussion-refresh');
@@ -66,56 +67,46 @@
   }
 
   // Old deletion keys belong to the Home origin. Never share them with Forum.
-  let selected = null;
   function ownership() {
-    try { return JSON.parse(localStorage.getItem('home-discussion-owned')) || {}; }
-    catch { return {}; }
+    try {
+      const saved = JSON.parse(localStorage.getItem('home-discussion-owned'));
+      return Object.fromEntries(Object.entries(saved || {}).filter(([id, key]) =>
+        /^[a-f0-9-]{36}$/.test(id) && typeof key === 'string' && /^[a-f0-9]{64}$/.test(key)));
+    } catch { return {}; }
   }
-  function archivedMessage(message, summary, owned) {
-    const card = node('article', message.parentId ? 'message-card' : 'thread-card');
-    if (!message.parentId && !message.hidden) {
+  function ownMessage(message) {
+    const card = node('article', 'message-card');
+    if (!message.parentId) {
       const title = forumLink(message, 'thread-open');
       title.textContent = message.title;
       card.append(title);
     }
-    card.append(meta(message, false));
-    if (message.parentId && !message.hidden) card.append(node('p', '', message.body));
-    if (summary && message.replyCount) {
-      const open = node('button', 'discussion-replies', labels.oldReplies + ' (' + message.replyCount + ')');
-      open.type = 'button';
-      open.addEventListener('click', () => loadArchive(message.id, true));
-      card.append(open);
-    }
-    if (!message.hidden && owned[message.id]) {
-      const remove = node('button', 'discussion-delete', labels.delete);
-      remove.type = 'button';
-      remove.addEventListener('click', () => removeMessage(message.id));
-      card.append(remove);
-    }
+    const remove = node('button', 'discussion-delete', labels.delete);
+    remove.type = 'button';
+    remove.addEventListener('click', () => removeMessage(message.id));
+    card.append(meta(message, false), node('p', '', message.body), remove);
     return card;
   }
-  async function loadArchive(id, navigate = false) {
+  async function loadArchive() {
     if (refresh.disabled) return;
+    const owned = ownership();
+    const count = Object.keys(owned).length;
+    if (!count) return updateAccess();
     refresh.disabled = board.inert = true;
     boardStatus.textContent = labels.loading;
     try {
-      const path = '/api/threads' + (id ? '/' + encodeURIComponent(id) : '');
-      const { thread, replies, threads } = await request(archiveOrigin + path);
-      const owned = ownership();
-      if (id) {
-        if (thread.id !== id) throw new Error('thread_not_found');
-        const back = node('button', 'discussion-back', labels.back);
-        back.type = 'button';
-        back.addEventListener('click', () => loadArchive(null, true));
-        board.replaceChildren(back, archivedMessage(thread, false, owned),
-          ...replies.map(item => archivedMessage(item, false, owned)));
-      } else {
-        const visible = threads.filter(item => !item.hidden || item.replyCount);
-        board.replaceChildren(...visible.map(item => archivedMessage(item, true, owned)));
+      const { threads } = await request(archiveOrigin + '/api/threads');
+      const mine = item => !item.hidden && Object.hasOwn(owned, item.id);
+      const messages = threads.filter(mine);
+      // The old browser stored message IDs without their parent thread IDs.
+      for (const thread of threads) {
+        if (messages.length === count) break;
+        if (!thread.replyCount) continue;
+        const { replies } = await request(archiveOrigin + '/api/threads/' + encodeURIComponent(thread.id));
+        messages.push(...replies.filter(mine));
       }
-      selected = id;
-      boardStatus.textContent = board.childElementCount ? '' : labels.archiveEmpty;
-      if (navigate) archive.scrollIntoView({ block: 'start' });
+      board.replaceChildren(...messages.map(ownMessage));
+      boardStatus.textContent = messages.length ? '' : labels.archiveEmpty;
     } catch {
       boardStatus.textContent = labels.unavailable;
     } finally {
@@ -124,11 +115,13 @@
   }
   async function removeMessage(id) {
     if (refresh.disabled || !confirm(labels.confirm)) return;
+    const deleteToken = ownership()[id];
+    if (!deleteToken) return updateAccess();
     refresh.disabled = board.inert = true;
     try {
       await request(archiveOrigin + '/api/messages/' + encodeURIComponent(id), {
         method: 'DELETE', headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ deleteToken: ownership()[id] })
+        body: JSON.stringify({ deleteToken })
       });
       const owned = ownership();
       delete owned[id];
@@ -142,29 +135,36 @@
     } finally {
       refresh.disabled = board.inert = false;
     }
-    loadArchive(selected);
+    if (Object.keys(ownership()).length) return loadArchive();
+    archive.hidden = true;
+    hint.hidden = false;
+    hint.textContent = labels.removed;
   }
 
-  function openArchive() {
-    if (location.hash !== '#discussion-archive') return;
-    archive.open = true;
-    archive.scrollIntoView({ block: 'start' });
+  function updateAccess() {
+    const linked = location.hash === '#discussion-archive';
+    archive.hidden = !Object.keys(ownership()).length;
+    hint.hidden = !linked || !archive.hidden;
+    if (archive.hidden) {
+      archive.open = false;
+      board.replaceChildren();
+    }
+    if (!linked) return;
+    if (!archive.hidden) archive.open = true;
+    (archive.hidden ? hint : archive).scrollIntoView({ block: 'center' });
   }
-  window.addEventListener('hashchange', openArchive);
-  openArchive();
 
   if (location.origin !== 'https://home.hachile.org') {
     recentStatus.textContent = labels.preview;
-    const visit = node('a', '', labels.visit);
-    visit.href = 'https://home.hachile.org' + location.pathname.replace(/index\.html$/, '') + '#discussion-archive';
-    boardStatus.replaceChildren(visit);
-    refresh.hidden = retry.hidden = true;
+    retry.hidden = true;
     return;
   }
   archive.addEventListener('toggle', () => {
-    if (archive.open && !board.childElementCount) loadArchive(null);
+    if (archive.open && !board.childElementCount) loadArchive();
   });
-  refresh.addEventListener('click', () => loadArchive(selected));
+  window.addEventListener('hashchange', updateAccess);
+  updateAccess();
+  refresh.addEventListener('click', loadArchive);
   retry.addEventListener('click', loadRecent);
   if (location.hash === '#discussion' || !('IntersectionObserver' in window)) {
     loadRecent();
