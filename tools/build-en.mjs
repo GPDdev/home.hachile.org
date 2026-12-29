@@ -582,6 +582,8 @@ const en = { ...translations, ...englishLabels, ...englishUI,
   "结识长三角高校同学": "Meet students in the Yangtze River Delta",
   "交流算法与备赛经验": "Talk algorithms and contest prep",
   "和我聊聊社群运营": "Talk community management with me",
+  "Hachile ID 上线": "Hachile ID is live",
+  "在 id.hachile.org 翻看我的五张身份卡。可以复制 QQ 号、打开对应站点，或分享某张卡片的专属链接。": "Browse my five identity cards at id.hachile.org. Copy a QQ number, visit the related site or share a direct link to any card.",
   "主页精选七个社群": "Seven communities on Home",
   "左上角恢复 1.x 版图标，自我介绍加入 Gunpowder 头像。主页保留七个社群和完整目录入口，移除「社群与工具」和「其他身份」栏目。": "The 1.x icon is back in the top left, and the Gunpowder avatar now sits in About me. Home highlights seven communities and links to the full directory. The Projects and tools and Other identities sections have been removed.",
   "Hachile Forum 上线": "Hachile Forum is open",
@@ -682,7 +684,11 @@ for (const [code, lang] of languages) {
       .replace('<!-- language -->', '<!-- language:start -->' + languageMenu(code, mobile, t('切换语言')) + '<!-- language:end -->')
       .replace('href="https://hachile.org/"', 'href="https://hachile.org' + route(code, mobile) + '"');
     if (code && code !== 'fz') page = page.replace('https://site.hachile.org/terms/#discussion', 'https://site.hachile.org/terms/en/#discussion');
-    if (code) page = page.replaceAll('href="https://dev.hachile.org/"', 'href="https://dev.hachile.org' + route(code, false) + '"');
+    if (code) {
+      for (const host of ['dev.hachile.org', 'id.hachile.org']) {
+        page = page.replaceAll('href="https://' + host + '/"', 'href="https://' + host + route(code, false) + '"');
+      }
+    }
     if (mobile) page = page.replace('<body id="top">', '<body id="top" class="mobile-page">');
     mkdirSync(dir, { recursive: true });
     writeFileSync(new URL('index.html', dir), page);
