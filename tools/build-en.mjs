@@ -540,6 +540,8 @@ const en = { ...translations, ...englishLabels, ...englishUI,
   '搜索本站': 'Search',
   '切换语言': 'Change language',
   '点击复制': 'click to copy',
+  "Dev 项目集改版，支持八种语言": "A new look for Dev in eight languages",
+  "在 dev.hachile.org 按类别浏览 25 个项目，也可以搜索项目名或技术栈。右上角可切换八种语言，当前分类与排序会保留。": "Browse 25 projects by category at dev.hachile.org or search by name or technology. Switch languages in the top right without losing your category or sort order.",
   "工具导航新增 60 个项目": "60 more projects in Hachile Tools",
   "在 tools.hachile.org 查同济空教室、找导师，或试用车流仿真等项目。八个栏目共收录 107 个入口，快捷区新增 UniGun Portal 和拾简工具箱。": "Find a study room at Tongji, look for a research supervisor or try a traffic simulation at tools.hachile.org. The directory now lists 107 resources in eight categories. UniGun Portal and Shijian Toolkit are now in Quick Links.",
   "博客新增背景音乐与光影特效": "Background music and light effects on the blog",
@@ -606,7 +608,8 @@ for (const [code, lang] of languages) {
     let page = rendered.replace('<title>', alternates('home.hachile.org', mobile) + '\n  <title>')
       .replace('<!-- language -->', '<!-- language:start -->' + languageMenu(code, mobile, t('切换语言')) + '<!-- language:end -->')
       .replace('href="https://hachile.org/"', 'href="https://hachile.org' + route(code, mobile) + '"');
-    if (code && code !== 'fz') page = page.replace('https://site.hachile.org/terms/#discussion', 'https://site.hachile.org/terms/en/#discussion').replaceAll('href="https://dev.hachile.org/"', 'href="https://dev.hachile.org/en/"');
+    if (code && code !== 'fz') page = page.replace('https://site.hachile.org/terms/#discussion', 'https://site.hachile.org/terms/en/#discussion');
+    if (code) page = page.replaceAll('href="https://dev.hachile.org/"', 'href="https://dev.hachile.org' + route(code, false) + '"');
     if (mobile) page = page.replace('<body id="top">', '<body id="top" class="mobile-page">');
     mkdirSync(dir, { recursive: true });
     writeFileSync(new URL('index.html', dir), page);
