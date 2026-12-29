@@ -1,6 +1,6 @@
 # Gunpowder Central
 
-<div align="center"><img alt="Tests: Node test suite" src="https://img.shields.io/badge/tests-node%20test-blue"><img alt="License: Apache 2.0" src="https://img.shields.io/badge/license-Apache--2.0-green"><img alt="Version: 2.4.7" src="https://img.shields.io/badge/version-2.4.7-lightgrey"><img alt="Language: HTML and JavaScript" src="https://img.shields.io/badge/language-HTML%20%2F%20JavaScript-orange"></div>
+<div align="center"><img alt="Tests: Node test suite" src="https://img.shields.io/badge/tests-node%20test-blue"><img alt="License: Apache 2.0" src="https://img.shields.io/badge/license-Apache--2.0-green"><img alt="Version: 2.4.8" src="https://img.shields.io/badge/version-2.4.8-lightgrey"><img alt="Language: HTML and JavaScript" src="https://img.shields.io/badge/language-HTML%20%2F%20JavaScript-orange"></div>
 
 [访问网站](https://home.hachile.org/)
 
@@ -18,6 +18,8 @@
 `home.hachile.org` 的八语个人主页，汇集个人介绍、常用站点、社群、联系方式和 [Status 更新日志入口](https://status.hachile.org/#changelog)。静态页面由 GitHub Pages 托管。新留言和回复在 [Hachile Forum](https://forum.hachile.org/#/board/home) 发布，原有的公开留言也已迁入论坛。
 
 GC 图标沿用 1.x 的双线设计。原图保存在 `icon.png`，导航栏使用 `assets/images/gc-192.png`，浏览器标签页使用 `assets/images/gc-32.png`。自我介绍中的头像来自 `火药.png`。从自我介绍打开 [Hachile ID](https://id.hachile.org/) 可以查看五张身份卡，链接沿用主页的语言。主页展示七个社群，点击卡片可复制群号。完整名单见 [社群目录](https://groups.hachile.org/)。
+
+推荐站点依次为 [HACH News](https://news.hachile.org/)、[UniGun Portal](https://unigun.hachile.org/) 和 [Site](https://site.hachile.org/)。各语言的「个人站点」都通过 [Sky](https://sky.hachile.org/en/) 打开英文版地图。
 
 切换明暗模式可以看到上海街景的日夜变化。夜景中，月亮相对楼群保持静止，窗灯陆续亮起和熄灭。使用搜索按钮、Ctrl + K 或 ⌘ + K 查找作品、文章、站点和社群。点击右下角的 Hachi 可以询问站内入口。
 
