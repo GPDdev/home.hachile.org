@@ -1,6 +1,6 @@
 # Gunpowder Central
 
-<div align="center"><img alt="Tests: Node test suite" src="https://img.shields.io/badge/tests-node%20test-blue"><img alt="License: Apache 2.0" src="https://img.shields.io/badge/license-Apache--2.0-green"><img alt="Version: 2.2.3" src="https://img.shields.io/badge/version-2.2.3-lightgrey"><img alt="Language: HTML and JavaScript" src="https://img.shields.io/badge/language-HTML%20%2F%20JavaScript-orange"></div>
+<div align="center"><img alt="Tests: Node test suite" src="https://img.shields.io/badge/tests-node%20test-blue"><img alt="License: Apache 2.0" src="https://img.shields.io/badge/license-Apache--2.0-green"><img alt="Version: 2.2.4" src="https://img.shields.io/badge/version-2.2.4-lightgrey"><img alt="Language: HTML and JavaScript" src="https://img.shields.io/badge/language-HTML%20%2F%20JavaScript-orange"></div>
 
 [访问网站](https://home.hachile.org/)
 
@@ -60,6 +60,8 @@ python -m http.server 8000
 ```sh
 node tools/build-en.mjs
 ```
+
+各语言共用同一版本号。发布时请将新增的中文记录同步到 [Hachile 明信片集的更新日志](https://site.hachile.org/#changelog)，并核对两个站点的版本、日期和正文。
 
 添加文案时，在生成器中补充英文映射，同时更新 `tools/locales/` 下对应语言的字典。早期日志按版本号保存在 `history-*.json` 和 `notes-*.json` 中。运行生成命令后，一起提交所有生成的 HTML。
 
