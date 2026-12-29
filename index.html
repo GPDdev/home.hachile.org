@@ -15,7 +15,7 @@
   <link rel="alternate" hreflang="it" href="https://home.hachile.org/it/">
   <title>Gunpowder Central</title>
   <link rel="icon" type="image/png" href="/火药.png">
-  <link rel="stylesheet" href="/assets/home.css?v=2.0.1">
+  <link rel="stylesheet" href="/assets/home.css?v=2.2.5">
   <script>
     try {
       document.documentElement.dataset.theme = localStorage.getItem('home-theme') === 'light' ? 'light' : 'dark';
@@ -25,7 +25,7 @@
 <body id="top">
   <a class="skip" href="#main">跳到正文</a>
   <aside class="sidebar">
-    <a class="brand" href="#top"><img src="/火药.png" width="46" height="46" alt=""><span><b>Gunpowder Central</b><small>home.hachile.org</small></span></a>
+    <a class="brand" href="#top"><span class="brand-icon"><img src="/火药.png" width="90" height="90" alt=""></span><span><b>Gunpowder Central</b><small>home.hachile.org</small></span></a>
     <nav class="side-nav" aria-label="主导航">
       <a href="#top" aria-current="location"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10 12 3l9 7v10H15v-7H9v7H3Z"/></svg>首页</a>
       <a href="#featured"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 22 7v10l-10 5-10-5V7z M2 7l10 5 10-5M12 12v10M7 4.5 17 9.5"/></svg>作品</a>
@@ -67,13 +67,13 @@
         <div class="head"><h2>精选作品</h2><small>SELECTED WORK</small><a href="https://dev.hachile.org/">更多项目</a></div>
         <div class="works">
           <a href="https://dev.hachile.org/games/last-bus/">
-            <figure><img src="/assets/featured/last-bus.jpg" alt="雨夜中的嘉松线末班车"></figure>
+            <figure><img loading="lazy" src="/assets/featured/last-bus.jpg" alt="雨夜中的嘉松线末班车"></figure>
             <small class="kind">网页游戏 / 在线试玩</small>
             <h3>最后一班嘉松线</h3>
             <p>23:47，你在空无一人的末班车上醒来。雨还在下，电话响了。</p>
           </a>
           <a href="https://blog.hachile.org/posts/apriltag-bridge-deflection/">
-            <figure><img src="/assets/featured/bridge.webp" alt="用桐木条和蜡线搭出的双塔斜拉桥模型"></figure>
+            <figure><img loading="lazy" src="/assets/featured/bridge.webp" alt="用桐木条和蜡线搭出的双塔斜拉桥模型"></figure>
             <small class="kind">实验笔记 / 计算机视觉</small>
             <h3>用 AprilTag 看一座轻量化斜拉桥的挠度</h3>
             <p>车过桥时，桥面往下弯了多少？我们搭了一座 1.6 米长的桥，用视频量了量。</p>
@@ -109,13 +109,17 @@
       <section class="page-section" id="my-sites">
         <div class="head"><h2>我的常用网站</h2><small>MY WEBSITES</small></div>
         <p class="lead">我写的、维护的，或经常打开的站点。</p>
+        <div class="subsection"><h3>推荐的 Hachile 站点 <small>HACHILE PICKS</small></h3><div class="site-recs">
+          <a href="https://3.hachile.org/"><svg viewBox="0 0 74 62" aria-hidden="true"><circle cx="38" cy="31" r="22"/><ellipse cx="38" cy="31" rx="10" ry="22"/><path d="M17 24h42M17 38h42M38 9v44"/><path class="accent" d="M12 45C-2 43 21 28 40 23s33-5 27 1Q61 31 58 31"/><circle class="pin" cx="60" cy="19" r="3"/></svg><strong>Gunpowder Atlas</strong><span>沿着地图，读上海、香港和牛津的故事。</span></a>
+          <a href="https://ai.hachile.org/"><svg viewBox="0 0 74 62" aria-hidden="true"><path d="M10 32 28 11l20 6 16 15-16 15-20 6zM10 32h54M28 11l20 36M28 53l20-36M28 11v42M48 17v30"/><path class="accent" d="m10 32 18-21 20 36 16-15"/><circle class="pin" cx="28" cy="11" r="3"/><circle class="pin" cx="48" cy="47" r="3"/><circle class="pin" cx="10" cy="32" r="3"/><circle class="pin" cx="64" cy="32" r="3"/></svg><strong>Hachile AI</strong><span>从编程到具身智能，选一条路线动手练习。</span></a>
+          <a href="https://unigun.hachile.org/"><svg viewBox="0 0 74 62" aria-hidden="true"><path d="M7 52h60M11 52V30h16m20 0h16v22M27 52V19h20v33M24 19 37 9l13 10zM32 52V40a5 5 0 0 1 10 0v12M16 36v4m6-4v4m30-4v4m6-4v4M37 9V4"/><circle class="accent" cx="37" cy="27" r="5"/><path class="accent" d="M37 24v3h2M7 52h60"/></svg><strong>UniGun Portal</strong><span>在同济找活动、约队友、选自习室。</span></a>
+        </div></div>
         <div class="subsection"><h3>个人站点 <small>HACHILE NETWORK</small></h3><div class="site-grid">
           <a href="https://blog.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h9M4 4v16h16v-9M9 15l1-4L19 2l3 3-9 9zM16 5l3 3"/></svg><strong>Blog</strong><small>文章与笔记</small><span>blog.hachile.org</span></a>
-          <a href="https://dev.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></svg><strong>Dev</strong><small>开发项目</small><span>dev.hachile.org</span></a>
-          <a href="https://gpddev.forkfolio.dev/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v17H5zM9 3v17M12 8h4m-4 4h3"/></svg><strong>Forkfolio</strong><small>开发项目展示</small><span>gpddev.forkfolio.dev</span></a>
           <a href="https://research.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M7 21v-3M5 15h9M11 2l5 2-4 9-5-2zM16 9c7 2 5 12-3 12M9 12l-1 2"/></svg><strong>Research</strong><small>研究与作品</small><span>research.hachile.org</span></a>
+          <a href="https://dev.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></svg><strong>Dev</strong><small>开发项目</small><span>dev.hachile.org</span></a>
           <a href="https://tools.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16v12H4zM9 8V4h6v4M4 12h16M10 12v2h4v-2"/></svg><strong>Tools</strong><small>常用在线工具</small><span>tools.hachile.org</span></a>
-          <a href="https://status.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h5l3-8 4 16 3-8h5"/></svg><strong>Hachile Status</strong><small>站群运行状态、目录与更新日志</small><span>status.hachile.org</span></a>
+          <a href="https://site.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6v5H9zM3 16h6v5H3zM15 16h6v5h-6zM12 8v4M6 16v-4h12v4"/></svg><strong>Site</strong><small>站点目录与更新日志</small><span>site.hachile.org</span></a>
         </div></div>
         <div class="subsection" id="my-projects"><h3>社群与工具 <small>PROJECTS & TOOLS</small></h3><div class="resource-list">
           <a href="https://ghc.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5zM6 11v6q6 5 12 0v-6M22 9v8"/></svg><strong>GHC</strong><span>国豪相关站点</span><small>ghc.hachile.org</small></a>
@@ -159,7 +163,9 @@
       <section class="page-section" id="contact">
         <div class="head"><h2>联系方式</h2><small>CONTACT</small></div>
         <p class="lead">欢迎交换友链谢谢喵QAQ</p>
-        <div class="contact-grid"><button class="contact-card copy-card" data-copy="1213956808"><img loading="lazy" src="/assets/social/qq.svg" alt=""><span>QQ</span><strong>1213956808</strong><small>点击复制号码</small></button><button class="contact-card copy-card" data-copy="gpddev"><img loading="lazy" src="/assets/social/wechat.svg" alt=""><span>微信</span><strong>gpddev</strong><small>点击复制微信号</small></button><a class="contact-card" href="mailto:hejiale.ai@outlook.com"><img loading="lazy" src="/assets/social/outlook.svg" alt=""><span>EMAIL</span><strong>hejiale.ai@outlook.com</strong><small>发送邮件</small></a></div>
+        <div class="contact-grid"><button class="contact-card copy-card" data-copy="1213956808"><img loading="lazy" src="/assets/social/qq.svg" alt=""><span>QQ</span><strong>1213956808</strong><small>点击复制号码</small></button><button class="contact-card copy-card" data-copy="gpddev"><img loading="lazy" src="/assets/social/wechat.svg" alt=""><span>微信</span><strong>gpddev</strong><small>点击复制微信号</small></button><a class="contact-card" href="mailto:hejiale.ai@outlook.com"><img loading="lazy" src="/assets/social/outlook.svg" alt=""><span>EMAIL</span><strong>hejiale.ai@outlook.com</strong><small>发送邮件</small></a>
+          <button class="friend-request" type="button" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 15 6-6m-5 0 4-4a4 4 0 0 1 6 6l-4 4m-2 0-4 4a4 4 0 0 1-6-6l4-4"/></svg><span>申请友链</span><small>暂未开放</small></button>
+        </div>
         <div class="subsection" id="social"><h3>社交媒体 <small>SOCIAL</small></h3><div class="social-grid" id="social-list">
           <a href="https://space.bilibili.com/535607835"><img loading="lazy" src="/assets/social/bilibili.png" alt="">Bilibili</a>
           <a href="https://www.zhihu.com/people/gunpowder-92"><img loading="lazy" src="/assets/social/zhihu.png" alt="">知乎</a>
@@ -206,6 +212,7 @@
         </div>
       </section>
       <details class="changelog" id="changelog"><summary><span><strong>Changelog</strong><small>HACHILE.ORG</small></span><span class="changelog-toggle">展开查看更新日志</span></summary><div class="changelog-body">
+        <div class="release"><div><strong>v2.2.5</strong><time datetime="2026-12-30">2026 / 12 / 30</time></div><div><h4>主页精选随刷新更换</h4><p>每次刷新主页，换两件作品和三篇文章。滚动时，上海夜空和列车随之移动。常用网站新增三个推荐站点，联系方式预留了友链申请入口。</p></div></div>
         <div class="release"><div><strong>v2.2.4</strong><time datetime="2026-12-30">2026 / 12 / 30</time></div><div><h4>Hachile 明信片集上线</h4><p>在 site.hachile.org 点邮票，翻看五张插画，走进画里的站点。背面有一封写给你的信。想找其他网站，可以在索引里搜站名或域名。</p></div></div>
         <div class="release"><div><strong>v2.2.3</strong><time datetime="2026-12-30">2026 / 12 / 30</time></div><div><h4>Dev 项目集改版，支持八种语言</h4><p>在 dev.hachile.org 按类别浏览 25 个项目，也可以搜索项目名或技术栈。右上角可切换八种语言，当前分类与排序会保留。</p></div></div>
         <div class="release"><div><strong>v2.2.2</strong><time datetime="2026-12-30">2026 / 12 / 30</time></div><div><h4>工具导航新增 60 个项目</h4><p>在 tools.hachile.org 查同济空教室、找导师，或试用车流仿真等项目。八个栏目共收录 107 个入口，快捷区新增 UniGun Portal 和拾简工具箱。</p></div></div>
@@ -403,10 +410,11 @@
     <p role="status"></p>
   </dialog>
   <div class="toast" aria-live="polite"></div>
+  <script type="application/json" id="featured-data">{"works":[{"href":"https://dev.hachile.org/games/last-bus/","image":"/assets/featured/last-bus.jpg","text":["网页游戏 / 在线试玩","最后一班嘉松线","23:47，你在空无一人的末班车上醒来。雨还在下，电话响了。"]},{"href":"https://blog.hachile.org/posts/apriltag-bridge-deflection/","image":"/assets/featured/bridge.webp","text":["实验笔记 / 计算机视觉","用 AprilTag 看一座轻量化斜拉桥的挠度","车过桥时，桥面往下弯了多少？我们搭了一座 1.6 米长的桥，用视频量了量。"]},{"href":"https://dev.hachile.org/#metro:~:text=%E4%B8%8A%E6%B5%B7%E5%9C%B0%E9%93%81%E6%8D%A2%E4%B9%98%E6%8C%87%E5%8D%97","image":"/assets/featured/metro.svg","text":["桌面应用 / 路线规划","上海地铁换乘指南","先让换乘次数最少，再找站数最少的路。用 Dijkstra 算法在地铁图上标出这条路线。"]},{"href":"https://dev.hachile.org/games/bbs-sysop/","image":"/assets/featured/bbs-sysop.png","text":["网页游戏 / 经营模拟","站长：1998—2026","1998 年，你用一台旧电脑办起校园论坛。第一届用户毕业了，你会保留他们的账号吗？"]},{"href":"https://blog.hachile.org/posts/cellular-automaton-lithium/","image":"/assets/featured/lithium.webp","text":["计算模拟 / 材料科学","用元胞自动机模拟锂枝晶生长","一排黄色格子代表锂负极。每个格子只看周围八格，平整的边界怎样长出枝杈？"]},{"href":"https://blog.hachile.org/posts/oxford-lawns-and-rainbows/","image":"/assets/featured/oxford.jpg","text":["摄影 / 研学手记","草坪、彩虹，和一座没有围墙的大学","在牛津，我常绕道沃尔夫森学院的草坪去上课。在查韦尔河畔，我还遇见了双彩虹。"]}],"stories":[{"href":"https://blog.hachile.org/posts/mtr-fare-gate-ergonomics/","date":"2026-07-24","text":["人因工程","排到港铁闸机前，乘客知道能用哪种支付方式吗？"]},{"href":"https://blog.hachile.org/posts/openloong-walking-simulation/","date":"2026-06-01","text":["机器人","人形机器人怎样在仿真中稳住身体？"]},{"href":"https://blog.hachile.org/posts/a-wire-a-card-and-a-key/","date":"2025-12-18","text":["校园随笔","一根铁丝捞回的饭卡和钥匙"]},{"href":"https://blog.hachile.org/posts/from-campus-bbs-to-social-feeds/","date":"2026-12-26","text":["校园观察","我们的大学，为什么没有自己的论坛了？"]},{"href":"https://blog.hachile.org/posts/elevators-and-neighborhood-negotiation/","date":"2026-12-14","text":["城市生活","从老楼加装电梯看基层协商如何化解分歧"]},{"href":"https://blog.hachile.org/posts/scissor-linkage-ellipsograph/","date":"2026-12-12","text":["机械设计","三等分剪叉椭圆规制作方案"]},{"href":"https://blog.hachile.org/posts/transformer-kv-cache-experiment/","date":"2026-12-01","text":["机器学习","小型 Transformer 训练与 KV Cache 实验报告"]},{"href":"https://blog.hachile.org/posts/bridge-traffic-simulation/","date":"2025-11-18","text":["交通仿真","每 0.02 秒更新一次，车流模拟里发生了什么？"]},{"href":"https://blog.hachile.org/posts/magnetic-newtons-cradle/","date":"2025-11-24","text":["实验物理","磁力牛顿摆实验研究报告"]},{"href":"https://blog.hachile.org/posts/mondrian-order-in-color/","date":"2026-04-07","text":["艺术评论","秩序的生成：蒙德里安《红、黄、蓝的构成》形式解析"]},{"href":"https://blog.hachile.org/posts/natural-indicator-color-challenge/","date":"2025-11-28","text":["化学实验","天然花类盲盒配色挑战"]},{"href":"https://blog.hachile.org/posts/lean-otn-pacs/","date":"2026-12-14","text":["计算机视觉","基于亮度结构场的 PACS 多风格图像分类研究（Lean OTN）"]}]}</script>
   <script type="application/json" id="ui-text">{"loading":"正在加载讨论…","empty":"还没有主题，来发第一帖吧。","unavailable":"讨论区暂时不可用，请稍后再试。","preview":"本地预览未连接讨论区。","visit":"访问线上讨论区","previewButton":"仅供预览","newTopic":"发布新主题","reply":"回复这个主题","replyAction":"回复","recent":"最近的讨论","back":"返回全部主题","deleted":"已删除","verifying":"正在加载人机验证…","retry":"重新验证","widgetError":"人机验证加载失败。","temporaryKey":"发布成功。浏览器无法保存删除凭证，刷新或离开页面后将无法自行删除。","replies":"条回复","delete":"删除我的帖子","confirm":"确定删除这条内容吗？","posted":"发布成功。","removed":"已删除。","verify":"请先完成人机验证。","rate_limited":"发帖太频繁，请一分钟后再试。","verification_failed":"验证失败，请重试。","invalid_fields":"请检查昵称和内容长度。","not_yours":"当前浏览器没有这条内容的删除密钥。","server_error":"服务器暂时出错，请重试。","copied":"已复制","dark":"暗色模式","light":"亮色模式","collapse":"收起","section":"栏目","locate":"按 Enter 定位到页面中的对应位置","noResults":"没有找到，换个关键词试试。","log":"更新日志"}</script>
   <script defer src="/assets/page-controls.js"></script>
-  <script src="/assets/app.js?v=2.0.1"></script>
-  <script src="/assets/shanghai.js?v=2.0.1" defer></script>
+  <script src="/assets/app.js?v=2.2.5"></script>
+  <script src="/assets/shanghai.js?v=2.2.5" defer></script>
   <script src="/assets/discussion.js?v=2.0.1" defer></script>
   <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"3c0896dc45254390b07fa67a037d1e5d"}'></script>
   <script defer src="https://site.hachile.org/guide/embed-v1.js" integrity="sha384-Jwi9i9OC1APZ2h+zSwaFtfD6y4o9ZO8B/gTj1KJpLCWQmmEM4Kt9HVjHb44LIB/c" crossorigin="anonymous" referrerpolicy="origin"></script>

@@ -1,6 +1,6 @@
 # Gunpowder Central
 
-<div align="center"><img alt="Tests: Node test suite" src="https://img.shields.io/badge/tests-node%20test-blue"><img alt="License: Apache 2.0" src="https://img.shields.io/badge/license-Apache--2.0-green"><img alt="Version: 2.2.4" src="https://img.shields.io/badge/version-2.2.4-lightgrey"><img alt="Language: HTML and JavaScript" src="https://img.shields.io/badge/language-HTML%20%2F%20JavaScript-orange"></div>
+<div align="center"><img alt="Tests: Node test suite" src="https://img.shields.io/badge/tests-node%20test-blue"><img alt="License: Apache 2.0" src="https://img.shields.io/badge/license-Apache--2.0-green"><img alt="Version: 2.2.5" src="https://img.shields.io/badge/version-2.2.5-lightgrey"><img alt="Language: HTML and JavaScript" src="https://img.shields.io/badge/language-HTML%20%2F%20JavaScript-orange"></div>
 
 [访问网站](https://home.hachile.org/)
 
@@ -30,7 +30,9 @@
 | Français | [/fr/](https://home.hachile.org/fr/) | [/m/fr/](https://home.hachile.org/m/fr/) |
 | Italiano | [/it/](https://home.hachile.org/it/) | [/m/it/](https://home.hachile.org/m/it/) |
 
-语言菜单保留当前栏目和手机路径。开启系统的减少动态效果选项后，页面停用点击火花。访客提交的留言保留原文。
+语言菜单保留当前栏目和手机路径。开启系统的减少动态效果选项后，页面停用点击火花和街景滚动动效。访客提交的留言保留原文。
+
+刷新时更换两件作品和三篇文章，同一标签页中切换语言会保留当前选择。浏览器只在本次会话内保存展示顺序。联系方式里的「申请友链」暂未开放，不提交任何数据。
 
 ## 本地预览
 
@@ -47,6 +49,7 @@ python -m http.server 8000
 | 文件 | 用途 |
 | --- | --- |
 | `index.html` | 中文桌面版源页面与更新日志 |
+| `tools/features.json` | 精选作品和文章的链接、配图、日期及八语文案 |
 | `tools/build-en.mjs` | 读取中文源文件，生成八种语言的桌面和手机页面 |
 | `tools/languages.mjs`、`tools/interface.mjs`、`tools/locales/` | 路由、交互文案和各语言的页面及日志译文 |
 | `en/index.html`、`m/index.html`、`m/en/index.html` | 生成的英文与移动版页面示例 |
@@ -55,7 +58,11 @@ python -m http.server 8000
 | `assets/discussion.js` | 讨论区前端 |
 | `worker/` | 讨论区 API 与数据库迁移 |
 
-修改中文主页或更新日志后，在仓库根目录运行：
+每件作品填写分类、标题、简介和本地封面，每篇文章填写分类、标题和发布日期。作品至少保留 4 件，文章至少保留 6 篇，以免相邻两次刷新出现重复条目。构建时会检查链接是否重复、图片是否存在和八语文案是否齐全。
+
+地铁示意图和《站长》截图见 [Dev 素材说明](https://github.com/GPDdev/dev.hachile.org/blob/main/assets/README.md)，作品权利归原作者所有。
+
+修改中文主页、精选内容或更新日志后，在仓库根目录运行以下命令。
 
 ```sh
 node tools/build-en.mjs

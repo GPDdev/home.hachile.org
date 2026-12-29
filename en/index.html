@@ -15,7 +15,7 @@
   <link rel="alternate" hreflang="it" href="https://home.hachile.org/it/">
   <title>Gunpowder Central</title>
   <link rel="icon" type="image/png" href="/火药.png">
-  <link rel="stylesheet" href="/assets/home.css?v=2.0.1">
+  <link rel="stylesheet" href="/assets/home.css?v=2.2.5">
   <script>
     try {
       document.documentElement.dataset.theme = localStorage.getItem('home-theme') === 'light' ? 'light' : 'dark';
@@ -25,7 +25,7 @@
 <body id="top">
   <a class="skip" href="#main">Skip to content</a>
   <aside class="sidebar">
-    <a class="brand" href="#top"><img src="/火药.png" width="46" height="46" alt=""><span><b>Gunpowder Central</b><small>home.hachile.org</small></span></a>
+    <a class="brand" href="#top"><span class="brand-icon"><img src="/火药.png" width="90" height="90" alt=""></span><span><b>Gunpowder Central</b><small>home.hachile.org</small></span></a>
     <nav class="side-nav" aria-label="Main navigation">
       <a href="#top" aria-current="location"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10 12 3l9 7v10H15v-7H9v7H3Z"/></svg>Home</a>
       <a href="#featured"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 22 7v10l-10 5-10-5V7z M2 7l10 5 10-5M12 12v10M7 4.5 17 9.5"/></svg>Work</a>
@@ -67,13 +67,13 @@
         <div class="head"><h2>Selected work</h2><small>SELECTED WORK</small><a href="https://dev.hachile.org/en/">More projects</a></div>
         <div class="works">
           <a href="https://dev.hachile.org/games/last-bus/">
-            <figure><img src="/assets/featured/last-bus.jpg" alt="The last bus on the Jiasong Line on a rainy night"></figure>
+            <figure><img loading="lazy" src="/assets/featured/last-bus.jpg" alt="The last bus on the Jiasong Line on a rainy night"></figure>
             <small class="kind">Browser game / Play in Chinese</small>
             <h3>Last Bus on the Jiasong Line</h3>
             <p>At 23:47 you wake up alone on the last bus. It’s still raining. A phone rings.</p>
           </a>
           <a href="https://blog.hachile.org/posts/apriltag-bridge-deflection/">
-            <figure><img src="/assets/featured/bridge.webp" alt="Our model cable-stayed bridge made of paulownia wood and waxed thread"></figure>
+            <figure><img loading="lazy" src="/assets/featured/bridge.webp" alt="Our model cable-stayed bridge made of paulownia wood and waxed thread"></figure>
             <small class="kind">Lab notes / Computer vision</small>
             <h3>Measuring bridge deflection with an AprilTag</h3>
             <p>How far does a bridge bend as a vehicle crosses it? We built a 1.6-metre model and measured it on video.</p>
@@ -109,13 +109,17 @@
       <section class="page-section" id="my-sites">
         <div class="head"><h2>My websites</h2><small>MY WEBSITES</small></div>
         <p class="lead">Sites I build, maintain, or visit often.</p>
+        <div class="subsection"><h3>Hachile picks <small>HACHILE PICKS</small></h3><div class="site-recs">
+          <a href="https://3.hachile.org/"><svg viewBox="0 0 74 62" aria-hidden="true"><circle cx="38" cy="31" r="22"/><ellipse cx="38" cy="31" rx="10" ry="22"/><path d="M17 24h42M17 38h42M38 9v44"/><path class="accent" d="M12 45C-2 43 21 28 40 23s33-5 27 1Q61 31 58 31"/><circle class="pin" cx="60" cy="19" r="3"/></svg><strong>Gunpowder Atlas</strong><span>Explore stories from Shanghai, Hong Kong and Oxford on a globe.</span></a>
+          <a href="https://ai.hachile.org/"><svg viewBox="0 0 74 62" aria-hidden="true"><path d="M10 32 28 11l20 6 16 15-16 15-20 6zM10 32h54M28 11l20 36M28 53l20-36M28 11v42M48 17v30"/><path class="accent" d="m10 32 18-21 20 36 16-15"/><circle class="pin" cx="28" cy="11" r="3"/><circle class="pin" cx="48" cy="47" r="3"/><circle class="pin" cx="10" cy="32" r="3"/><circle class="pin" cx="64" cy="32" r="3"/></svg><strong>Hachile AI</strong><span>Try a project in programming, machine learning or embodied AI.</span></a>
+          <a href="https://unigun.hachile.org/"><svg viewBox="0 0 74 62" aria-hidden="true"><path d="M7 52h60M11 52V30h16m20 0h16v22M27 52V19h20v33M24 19 37 9l13 10zM32 52V40a5 5 0 0 1 10 0v12M16 36v4m6-4v4m30-4v4m6-4v4M37 9V4"/><circle class="accent" cx="37" cy="27" r="5"/><path class="accent" d="M37 24v3h2M7 52h60"/></svg><strong>UniGun Portal</strong><span>Find events, teammates and study rooms at Tongji.</span></a>
+        </div></div>
         <div class="subsection"><h3>Personal sites <small>HACHILE NETWORK</small></h3><div class="site-grid">
           <a href="https://blog.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h9M4 4v16h16v-9M9 15l1-4L19 2l3 3-9 9zM16 5l3 3"/></svg><strong>Blog</strong><small>Articles and notes</small><span>blog.hachile.org</span></a>
-          <a href="https://dev.hachile.org/en/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></svg><strong>Dev</strong><small>Development projects</small><span>dev.hachile.org</span></a>
-          <a href="https://gpddev.forkfolio.dev/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v17H5zM9 3v17M12 8h4m-4 4h3"/></svg><strong>Forkfolio</strong><small>Development portfolio</small><span>gpddev.forkfolio.dev</span></a>
           <a href="https://research.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21h18M7 21v-3M5 15h9M11 2l5 2-4 9-5-2zM16 9c7 2 5 12-3 12M9 12l-1 2"/></svg><strong>Research</strong><small>Research and work</small><span>research.hachile.org</span></a>
+          <a href="https://dev.hachile.org/en/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7-5 5 5 5m10-10 5 5-5 5M14 4l-4 16"/></svg><strong>Dev</strong><small>Development projects</small><span>dev.hachile.org</span></a>
           <a href="https://tools.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16v12H4zM9 8V4h6v4M4 12h16M10 12v2h4v-2"/></svg><strong>Tools</strong><small>Everyday online tools</small><span>tools.hachile.org</span></a>
-          <a href="https://status.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h5l3-8 4 16 3-8h5"/></svg><strong>Hachile Status</strong><small>Network status, directory and changelog</small><span>status.hachile.org</span></a>
+          <a href="https://site.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6v5H9zM3 16h6v5H3zM15 16h6v5h-6zM12 8v4M6 16v-4h12v4"/></svg><strong>Site</strong><small>Directory and changelog</small><span>site.hachile.org</span></a>
         </div></div>
         <div class="subsection" id="my-projects"><h3>Communities and tools <small>PROJECTS & TOOLS</small></h3><div class="resource-list">
           <a href="https://ghc.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5zM6 11v6q6 5 12 0v-6M22 9v8"/></svg><strong>GHC</strong><span>Guohao College site</span><small>ghc.hachile.org</small></a>
@@ -159,7 +163,9 @@
       <section class="page-section" id="contact">
         <div class="head"><h2>Contact</h2><small>CONTACT</small></div>
         <p class="lead">Feel free to exchange site links, meow QAQ</p>
-        <div class="contact-grid"><button class="contact-card copy-card" data-copy="1213956808"><img loading="lazy" src="/assets/social/qq.svg" alt=""><span>QQ</span><strong>1213956808</strong><small>Click to copy</small></button><button class="contact-card copy-card" data-copy="gpddev"><img loading="lazy" src="/assets/social/wechat.svg" alt=""><span>WeChat</span><strong>gpddev</strong><small>Click to copy WeChat ID</small></button><a class="contact-card" href="mailto:hejiale.ai@outlook.com"><img loading="lazy" src="/assets/social/outlook.svg" alt=""><span>EMAIL</span><strong>hejiale.ai@outlook.com</strong><small>Send email</small></a></div>
+        <div class="contact-grid"><button class="contact-card copy-card" data-copy="1213956808"><img loading="lazy" src="/assets/social/qq.svg" alt=""><span>QQ</span><strong>1213956808</strong><small>Click to copy</small></button><button class="contact-card copy-card" data-copy="gpddev"><img loading="lazy" src="/assets/social/wechat.svg" alt=""><span>WeChat</span><strong>gpddev</strong><small>Click to copy WeChat ID</small></button><a class="contact-card" href="mailto:hejiale.ai@outlook.com"><img loading="lazy" src="/assets/social/outlook.svg" alt=""><span>EMAIL</span><strong>hejiale.ai@outlook.com</strong><small>Send email</small></a>
+          <button class="friend-request" type="button" disabled><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 15 6-6m-5 0 4-4a4 4 0 0 1 6 6l-4 4m-2 0-4 4a4 4 0 0 1-6-6l4-4"/></svg><span>Exchange links</span><small>Coming soon</small></button>
+        </div>
         <div class="subsection" id="social"><h3>Social media <small>SOCIAL</small></h3><div class="social-grid" id="social-list">
           <a href="https://space.bilibili.com/535607835"><img loading="lazy" src="/assets/social/bilibili.png" alt="">Bilibili</a>
           <a href="https://www.zhihu.com/people/gunpowder-92"><img loading="lazy" src="/assets/social/zhihu.png" alt="">Zhihu</a>
@@ -206,6 +212,7 @@
         </div>
       </section>
       <details class="changelog" id="changelog"><summary><span><strong>Changelog</strong><small>HACHILE.ORG</small></span><span class="changelog-toggle">Expand changelog</span></summary><div class="changelog-body">
+        <div class="release"><div><strong>v2.2.5</strong><time datetime="2026-12-30">2026 / 12 / 30</time></div><div><h4>Fresh picks on every reload</h4><p>Reload Home for two different projects and three new reads. Scroll to move the train and the night sky over Shanghai. Explore three recommended sites and preview the link exchange button under Contact.</p></div></div>
         <div class="release"><div><strong>v2.2.4</strong><time datetime="2026-12-30">2026 / 12 / 30</time></div><div><h4>Postcards from Hachile</h4><p>Choose a stamp at site.hachile.org to explore five illustrated postcards and visit the sites they depict. Read the letter on the back or search the full index by name or domain.</p></div></div>
         <div class="release"><div><strong>v2.2.3</strong><time datetime="2026-12-30">2026 / 12 / 30</time></div><div><h4>A new look for Dev in eight languages</h4><p>Browse 25 projects by category at dev.hachile.org or search by name or technology. Switch languages in the top right without losing your category or sort order.</p></div></div>
         <div class="release"><div><strong>v2.2.2</strong><time datetime="2026-12-30">2026 / 12 / 30</time></div><div><h4>60 more projects in Hachile Tools</h4><p>Find a study room at Tongji, look for a research supervisor or try a traffic simulation at tools.hachile.org. The directory now lists 107 resources in eight categories. UniGun Portal and Shijian Toolkit are now in Quick Links.</p></div></div>
@@ -403,10 +410,11 @@
     <p role="status"></p>
   </dialog>
   <div class="toast" aria-live="polite"></div>
+  <script type="application/json" id="featured-data">{"works":[{"href":"https://dev.hachile.org/games/last-bus/","image":"/assets/featured/last-bus.jpg","text":["Browser game / Play in Chinese","Last Bus on the Jiasong Line","At 23:47 you wake up alone on the last bus. It’s still raining. A phone rings."]},{"href":"https://blog.hachile.org/posts/apriltag-bridge-deflection/","image":"/assets/featured/bridge.webp","text":["Lab notes / Computer vision","Measuring bridge deflection with an AprilTag","How far does a bridge bend as a vehicle crosses it? We built a 1.6-metre model and measured it on video."]},{"href":"https://dev.hachile.org/#metro:~:text=%E4%B8%8A%E6%B5%B7%E5%9C%B0%E9%93%81%E6%8D%A2%E4%B9%98%E6%8C%87%E5%8D%97","image":"/assets/featured/metro.svg","text":["Desktop app / Route planning","Shanghai Metro Planner","Fewer transfers first, then fewer stops. Dijkstra’s algorithm finds the route and highlights it on the map."]},{"href":"https://dev.hachile.org/games/bbs-sysop/","image":"/assets/featured/bbs-sysop.png","text":["Browser game / Simulation in Chinese","BBS Sysop 1998–2026","In 1998 you start a campus forum on an old PC. Your first members graduate. Do you keep their accounts?"]},{"href":"https://blog.hachile.org/posts/cellular-automaton-lithium/","image":"/assets/featured/lithium.webp","text":["Simulation / Materials science","Growing lithium dendrites with cellular automata","A row of yellow cells represents the lithium anode. Each cell sees just eight neighbours. How does a flat edge start branching?"]},{"href":"https://blog.hachile.org/posts/oxford-lawns-and-rainbows/","image":"/assets/featured/oxford.jpg","text":["Photography / Travel journal","Lawns, rainbows and a university without walls","In Oxford I took the long way to class across the lawns of Wolfson College. One afternoon I saw a double rainbow over the Cherwell."]}],"stories":[{"href":"https://blog.hachile.org/posts/mtr-fare-gate-ergonomics/","date":"2026-07-24","text":["Ergonomics","At the MTR gates, do passengers know how they can pay?"]},{"href":"https://blog.hachile.org/posts/openloong-walking-simulation/","date":"2026-06-01","text":["Robotics","How does a humanoid robot keep its balance in simulation?"]},{"href":"https://blog.hachile.org/posts/a-wire-a-card-and-a-key/","date":"2025-12-18","text":["Campus life","A lost card, a key and a piece of wire"]},{"href":"https://blog.hachile.org/posts/from-campus-bbs-to-social-feeds/","date":"2026-12-26","text":["Campus life","Why doesn’t our university have its own forum anymore?"]},{"href":"https://blog.hachile.org/posts/elevators-and-neighborhood-negotiation/","date":"2026-12-14","text":["Urban life","How neighbours find common ground on adding a lift to an old building"]},{"href":"https://blog.hachile.org/posts/scissor-linkage-ellipsograph/","date":"2026-12-12","text":["Mechanisms","Building an ellipsograph with a scissor linkage divided into thirds"]},{"href":"https://blog.hachile.org/posts/transformer-kv-cache-experiment/","date":"2026-12-01","text":["Machine learning","Training a small Transformer and testing its KV cache"]},{"href":"https://blog.hachile.org/posts/bridge-traffic-simulation/","date":"2025-11-18","text":["Traffic simulation","What happens every 0.02 seconds in a traffic simulation?"]},{"href":"https://blog.hachile.org/posts/magnetic-newtons-cradle/","date":"2025-11-24","text":["Physics","Experiments with a magnetic Newton’s cradle"]},{"href":"https://blog.hachile.org/posts/mondrian-order-in-color/","date":"2026-04-07","text":["Art criticism","How order emerges in Mondrian’s Composition with Red, Yellow and Blue"]},{"href":"https://blog.hachile.org/posts/natural-indicator-color-challenge/","date":"2025-11-28","text":["Chemistry","Matching a mystery colour with natural flower pigments"]},{"href":"https://blog.hachile.org/posts/lean-otn-pacs/","date":"2026-12-14","text":["Computer vision","Lean OTN and luminance structure fields for classifying images across PACS styles"]}]}</script>
   <script type="application/json" id="ui-text">{"loading":"Loading discussions…","empty":"No topics yet. Start the first one.","unavailable":"Discussions are temporarily unavailable. Please try again later.","preview":"This preview is disconnected from the live discussion.","visit":"Open live discussions","previewButton":"Preview only","newTopic":"Start a topic","reply":"Reply to this topic","replyAction":"Reply","recent":"Recent discussions","back":"All topics","deleted":"Deleted","verifying":"Loading verification…","retry":"Retry verification","widgetError":"Unable to load verification.","temporaryKey":"Published. Your browser could not save the deletion key. You can only delete this post until you leave or reload this page.","replies":"replies","delete":"Delete my post","confirm":"Delete this post?","posted":"Published.","removed":"Deleted.","verify":"Please complete the verification.","rate_limited":"Please wait a minute before posting again.","verification_failed":"Verification failed. Please try again.","invalid_fields":"Please check the length of your name and message.","not_yours":"This browser does not hold the deletion key.","server_error":"Server error. Please try again.","copied":"Copied","dark":"Dark mode","light":"Light mode","collapse":"Show fewer","section":"Section","locate":"Enter to locate an item on the page","noResults":"No results. Try another keyword.","log":"Changelog"}</script>
   <script defer src="/assets/page-controls.js"></script>
-  <script src="/assets/app.js?v=2.0.1"></script>
-  <script src="/assets/shanghai.js?v=2.0.1" defer></script>
+  <script src="/assets/app.js?v=2.2.5"></script>
+  <script src="/assets/shanghai.js?v=2.2.5" defer></script>
   <script src="/assets/discussion.js?v=2.0.1" defer></script>
   <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"3c0896dc45254390b07fa67a037d1e5d"}'></script>
   <script defer src="https://site.hachile.org/guide/embed-v1.js" integrity="sha384-Jwi9i9OC1APZ2h+zSwaFtfD6y4o9ZO8B/gTj1KJpLCWQmmEM4Kt9HVjHb44LIB/c" crossorigin="anonymous" referrerpolicy="origin"></script>

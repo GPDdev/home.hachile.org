@@ -1,0 +1,738 @@
+{
+  "works": [
+    {
+      "href": "https://dev.hachile.org/games/last-bus/",
+      "image": "/assets/featured/last-bus.jpg",
+      "text": {
+        "zh": [
+          "网页游戏 / 在线试玩",
+          "最后一班嘉松线",
+          "23:47，你在空无一人的末班车上醒来。雨还在下，电话响了。"
+        ],
+        "fz": [
+          "網頁遊戲 / 線上試玩",
+          "最後一班嘉松線",
+          "23:47，你在空無一人的末班車上醒來。雨還在下，電話響了。"
+        ],
+        "en": [
+          "Browser game / Play in Chinese",
+          "Last Bus on the Jiasong Line",
+          "At 23:47 you wake up alone on the last bus. It’s still raining. A phone rings."
+        ],
+        "ja": [
+          "ブラウザゲーム / 中国語で遊ぶ",
+          "嘉松線の最終バス",
+          "23:47、誰もいない最終バスで目を覚ます。雨はまだ降っている。電話が鳴った。"
+        ],
+        "ko": [
+          "웹 게임 / 중국어로 플레이",
+          "자쑹선 막차",
+          "23:47, 텅 빈 막차 안에서 눈을 뜬다. 여전히 비가 내린다. 전화벨이 울린다."
+        ],
+        "de": [
+          "Browserspiel / Auf Chinesisch spielen",
+          "Der letzte Bus der Jiasong-Linie",
+          "23:47 Uhr. Du wachst im letzten Bus auf. Niemand sonst ist da. Es regnet noch immer. Ein Telefon klingelt."
+        ],
+        "fr": [
+          "Jeu par navigateur / Jouer en chinois",
+          "Le dernier bus de la ligne Jiasong",
+          "Il est 23 h 47. Tu te réveilles seul dans le dernier bus. Il pleut toujours. Le téléphone sonne."
+        ],
+        "it": [
+          "Gioco per browser / Gioca in cinese",
+          "L’ultimo autobus della linea Jiasong",
+          "Sono le 23:47. Ti svegli sull’ultimo autobus, non c’è nessun altro. Piove ancora. Squilla il telefono."
+        ]
+      }
+    },
+    {
+      "href": "https://blog.hachile.org/posts/apriltag-bridge-deflection/",
+      "image": "/assets/featured/bridge.webp",
+      "text": {
+        "zh": [
+          "实验笔记 / 计算机视觉",
+          "用 AprilTag 看一座轻量化斜拉桥的挠度",
+          "车过桥时，桥面往下弯了多少？我们搭了一座 1.6 米长的桥，用视频量了量。"
+        ],
+        "fz": [
+          "實驗筆記 / 電腦視覺",
+          "用 AprilTag 觀察輕量化斜拉橋的撓度",
+          "車過橋時，橋面往下彎了多少？我們搭了一座 1.6 公尺長的橋，從影片裡量了量。"
+        ],
+        "en": [
+          "Lab notes / Computer vision",
+          "Measuring bridge deflection with an AprilTag",
+          "How far does a bridge bend as a vehicle crosses it? We built a 1.6-metre model and measured it on video."
+        ],
+        "ja": [
+          "実験ノート / コンピュータビジョン",
+          "AprilTagで軽量斜張橋のたわみを測る",
+          "車が通ると橋の路面はどれだけたわむのか。長さ1.6メートルの橋を作り、動画で測ってみました。"
+        ],
+        "ko": [
+          "실험 노트 / 컴퓨터 비전",
+          "AprilTag로 경량 사장교의 처짐 측정하기",
+          "차가 지나가면 다리 상판은 얼마나 휘어질까요? 길이 1.6m의 다리를 만들어 영상으로 측정해 봤습니다."
+        ],
+        "de": [
+          "Versuchsnotizen / Maschinelles Sehen",
+          "Mit AprilTag die Durchbiegung einer leichten Schrägseilbrücke messen",
+          "Wie weit senkt sich die Fahrbahn, wenn ein Fahrzeug über die Brücke fährt? Wir haben ein 1,6 Meter langes Modell gebaut und die Bewegung per Video gemessen."
+        ],
+        "fr": [
+          "Carnet de labo / Vision par ordinateur",
+          "Mesurer la flèche d’un pont à haubans léger avec AprilTag",
+          "De combien le tablier s’abaisse-t-il au passage d’un véhicule ? Pour le savoir, nous avons construit un pont de 1,6 m et mesuré sa déformation sur vidéo."
+        ],
+        "it": [
+          "Note di laboratorio / Visione artificiale",
+          "Misurare la flessione di un ponte strallato leggero con AprilTag",
+          "Di quanto si abbassa l’impalcato al passaggio di un veicolo? Abbiamo costruito un ponte lungo 1,6 m e misurato la flessione con un video."
+        ]
+      }
+    },
+    {
+      "href": "https://dev.hachile.org/#metro:~:text=%E4%B8%8A%E6%B5%B7%E5%9C%B0%E9%93%81%E6%8D%A2%E4%B9%98%E6%8C%87%E5%8D%97",
+      "image": "/assets/featured/metro.svg",
+      "text": {
+        "zh": [
+          "桌面应用 / 路线规划",
+          "上海地铁换乘指南",
+          "先让换乘次数最少，再找站数最少的路。用 Dijkstra 算法在地铁图上标出这条路线。"
+        ],
+        "fz": [
+          "桌面應用 / 路線規劃",
+          "上海地鐵轉乘指南",
+          "先讓轉乘次數最少，再找站數最少的路。用 Dijkstra 演算法在地鐵圖上標出這條路線。"
+        ],
+        "en": [
+          "Desktop app / Route planning",
+          "Shanghai Metro Planner",
+          "Fewer transfers first, then fewer stops. Dijkstra’s algorithm finds the route and highlights it on the map."
+        ],
+        "ja": [
+          "デスクトップアプリ / 経路検索",
+          "上海地下鉄乗換ガイド",
+          "乗り換えが最少の経路から、駅数が最も少ないものを選びます。ダイクストラ法で求めた経路を路線図に表示します。"
+        ],
+        "ko": [
+          "데스크톱 앱 / 경로 탐색",
+          "상하이 지하철 환승 안내",
+          "환승 횟수가 가장 적은 경로 중 정차역이 가장 적은 길을 찾습니다. 다익스트라 알고리즘으로 찾은 경로를 노선도에 표시합니다."
+        ],
+        "de": [
+          "Desktop-App / Routenplanung",
+          "Routenplaner für die Metro Shanghai",
+          "Erst möglichst selten umsteigen, dann möglichst wenige Stationen fahren. Dijkstras Algorithmus findet den Weg für die Anzeige im Netzplan."
+        ],
+        "fr": [
+          "Application de bureau / Itinéraires",
+          "Métro de Shanghai",
+          "Le moins de correspondances possible, puis le moins de stations. L’algorithme de Dijkstra trouve le trajet à tracer sur le plan."
+        ],
+        "it": [
+          "App desktop / Percorsi",
+          "Metropolitana di Shanghai",
+          "Prima meno cambi, poi meno fermate. L’algoritmo di Dijkstra trova il percorso da evidenziare sulla mappa."
+        ]
+      }
+    },
+    {
+      "href": "https://dev.hachile.org/games/bbs-sysop/",
+      "image": "/assets/featured/bbs-sysop.png",
+      "text": {
+        "zh": [
+          "网页游戏 / 经营模拟",
+          "站长：1998—2026",
+          "1998 年，你用一台旧电脑办起校园论坛。第一届用户毕业了，你会保留他们的账号吗？"
+        ],
+        "fz": [
+          "網頁遊戲 / 經營模擬",
+          "站長：1998—2026",
+          "1998 年，你用一臺舊電腦辦起校園論壇。第一屆使用者畢業了，你會保留他們的帳號嗎？"
+        ],
+        "en": [
+          "Browser game / Simulation in Chinese",
+          "BBS Sysop 1998–2026",
+          "In 1998 you start a campus forum on an old PC. Your first members graduate. Do you keep their accounts?"
+        ],
+        "ja": [
+          "ブラウザゲーム / 運営シミュレーション",
+          "掲示板管理人 1998–2026",
+          "1998年、古いパソコンで大学の掲示板を開設。最初の利用者たちが卒業したら、アカウントは残しますか？"
+        ],
+        "ko": [
+          "웹 게임 / 운영 시뮬레이션",
+          "게시판 운영자 1998–2026",
+          "1998년, 낡은 컴퓨터 한 대로 대학 게시판을 열었습니다. 첫 회원들이 졸업하면 계정을 남겨 둘 건가요?"
+        ],
+        "de": [
+          "Browserspiel / Simulation auf Chinesisch",
+          "BBS Sysop 1998–2026",
+          "1998 gründest du auf einem alten PC ein Uniforum. Die ersten Mitglieder machen ihren Abschluss. Behältst du ihre Konten?"
+        ],
+        "fr": [
+          "Jeu en ligne / Simulation en chinois",
+          "BBS Sysop 1998–2026",
+          "En 1998, tu ouvres un forum universitaire sur un vieux PC. Tes premiers membres obtiennent leur diplôme. Gardes-tu leurs comptes ?"
+        ],
+        "it": [
+          "Gioco online / Simulazione in cinese",
+          "BBS Sysop 1998–2026",
+          "Nel 1998 apri un forum universitario su un vecchio PC. I primi iscritti si laureano. Conserverai i loro account?"
+        ]
+      }
+    },
+    {
+      "href": "https://blog.hachile.org/posts/cellular-automaton-lithium/",
+      "image": "/assets/featured/lithium.webp",
+      "text": {
+        "zh": [
+          "计算模拟 / 材料科学",
+          "用元胞自动机模拟锂枝晶生长",
+          "一排黄色格子代表锂负极。每个格子只看周围八格，平整的边界怎样长出枝杈？"
+        ],
+        "fz": [
+          "計算模擬 / 材料科學",
+          "用細胞自動機模擬鋰枝晶生長",
+          "一排黃色格子代表鋰負極。每個格子只看周圍八格，平整的邊界怎樣長出枝杈？"
+        ],
+        "en": [
+          "Simulation / Materials science",
+          "Growing lithium dendrites with cellular automata",
+          "A row of yellow cells represents the lithium anode. Each cell sees just eight neighbours. How does a flat edge start branching?"
+        ],
+        "ja": [
+          "シミュレーション / 材料科学",
+          "セルオートマトンでリチウム樹枝状結晶の成長を追う",
+          "黄色いマスの列はリチウム負極です。周囲の8マスだけを見て、平らな境界からどう枝が伸びるのでしょうか。"
+        ],
+        "ko": [
+          "시뮬레이션 / 재료 과학",
+          "셀룰러 오토마타로 본 리튬 수지상 결정의 성장",
+          "노란색 한 줄이 리튬 음극입니다. 각 칸이 주변 여덟 칸만 살핀다면 평평한 경계에서 어떻게 가지가 뻗어 나올까요?"
+        ],
+        "de": [
+          "Simulation / Werkstoffkunde",
+          "Lithiumdendriten im zellulären Automaten",
+          "Eine gelbe Zellreihe steht für die Lithiumanode. Jede Zelle kennt nur ihre acht Nachbarn. Wie entstehen aus der glatten Kante Verästelungen?"
+        ],
+        "fr": [
+          "Simulation / Science des matériaux",
+          "Dendrites de lithium et automates cellulaires",
+          "Une rangée de cases jaunes représente l’anode de lithium. Chaque case ne voit que ses huit voisines. Comment les branches se forment-elles ?"
+        ],
+        "it": [
+          "Simulazione / Scienza dei materiali",
+          "Dendriti di litio e automi cellulari",
+          "Una fila di celle gialle rappresenta l’anodo di litio. Ogni cella vede solo le otto vicine. Come nascono le ramificazioni da un bordo piatto?"
+        ]
+      }
+    },
+    {
+      "href": "https://blog.hachile.org/posts/oxford-lawns-and-rainbows/",
+      "image": "/assets/featured/oxford.jpg",
+      "text": {
+        "zh": [
+          "摄影 / 研学手记",
+          "草坪、彩虹，和一座没有围墙的大学",
+          "在牛津，我常绕道沃尔夫森学院的草坪去上课。在查韦尔河畔，我还遇见了双彩虹。"
+        ],
+        "fz": [
+          "攝影 / 研學手記",
+          "草坪、彩虹，和一座沒有圍牆的大學",
+          "在牛津，我常繞道沃爾夫森學院的草坪去上課。在查韋爾河畔，還遇見了雙彩虹。"
+        ],
+        "en": [
+          "Photography / Travel journal",
+          "Lawns, rainbows and a university without walls",
+          "In Oxford I took the long way to class across the lawns of Wolfson College. One afternoon I saw a double rainbow over the Cherwell."
+        ],
+        "ja": [
+          "写真 / 留学記",
+          "芝生と虹と、塀のない大学",
+          "オックスフォードでは、授業の前によくウルフソンカレッジの芝生を通って遠回りしました。チャーウェル川のほとりで二重の虹にも出会いました。"
+        ],
+        "ko": [
+          "사진 / 연수 일지",
+          "잔디밭과 무지개, 담장이 없는 대학",
+          "옥스퍼드에서 수업을 들으러 갈 때면 울프슨 칼리지 잔디밭으로 돌아가곤 했습니다. 처웰강에서는 쌍무지개도 만났습니다."
+        ],
+        "de": [
+          "Fotografie / Reisetagebuch",
+          "Rasen, Regenbögen und eine Uni ohne Mauern",
+          "In Oxford nahm ich vor dem Unterricht oft den Umweg über den Rasen des Wolfson College. Am Cherwell sah ich einen doppelten Regenbogen."
+        ],
+        "fr": [
+          "Photographie / Carnet de voyage",
+          "Pelouses, arcs-en-ciel et université sans murs",
+          "À Oxford, je passais souvent par les pelouses de Wolfson College avant les cours. Un après-midi, j’ai vu un double arc-en-ciel au-dessus de la Cherwell."
+        ],
+        "it": [
+          "Fotografia / Diario di viaggio",
+          "Prati, arcobaleni e un’università senza mura",
+          "A Oxford allungavo spesso la strada per attraversare i prati del Wolfson College prima delle lezioni. Sul Cherwell ho visto un doppio arcobaleno."
+        ]
+      }
+    }
+  ],
+  "stories": [
+    {
+      "href": "https://blog.hachile.org/posts/mtr-fare-gate-ergonomics/",
+      "date": "2026-07-24",
+      "text": {
+        "zh": [
+          "人因工程",
+          "排到港铁闸机前，乘客知道能用哪种支付方式吗？"
+        ],
+        "fz": [
+          "人因工程",
+          "排到港鐵閘機前，乘客知道可以用哪些方式付款嗎？"
+        ],
+        "en": [
+          "Ergonomics",
+          "At the MTR gates, do passengers know how they can pay?"
+        ],
+        "ja": [
+          "人間工学",
+          "香港MTRの改札に並んだ乗客は、どの支払い方法が使えるかわかるのか？"
+        ],
+        "ko": [
+          "인간공학",
+          "홍콩 MTR 개찰구 앞에 선 승객은 어떤 결제 수단을 쓸 수 있는지 알 수 있을까?"
+        ],
+        "de": [
+          "Ergonomie",
+          "Wissen die Fahrgäste an den Zugangssperren der Hongkonger MTR, wie sie bezahlen können?"
+        ],
+        "fr": [
+          "Ergonomie",
+          "Aux portillons du métro de Hong Kong, les voyageurs savent-ils quels moyens de paiement sont acceptés ?"
+        ],
+        "it": [
+          "Ergonomia",
+          "Ai tornelli della metropolitana di Hong Kong i passeggeri sanno quali metodi di pagamento possono usare?"
+        ]
+      }
+    },
+    {
+      "href": "https://blog.hachile.org/posts/openloong-walking-simulation/",
+      "date": "2026-06-01",
+      "text": {
+        "zh": [
+          "机器人",
+          "人形机器人怎样在仿真中稳住身体？"
+        ],
+        "fz": [
+          "機器人",
+          "人形機器人如何在模擬環境中保持平衡？"
+        ],
+        "en": [
+          "Robotics",
+          "How does a humanoid robot keep its balance in simulation?"
+        ],
+        "ja": [
+          "ロボット工学",
+          "ヒューマノイドロボットはシミュレーションでどうバランスを保つのか？"
+        ],
+        "ko": [
+          "로봇공학",
+          "휴머노이드 로봇은 시뮬레이션에서 어떻게 균형을 잡을까?"
+        ],
+        "de": [
+          "Robotik",
+          "Wie hält ein humanoider Roboter in der Simulation das Gleichgewicht?"
+        ],
+        "fr": [
+          "Robotique",
+          "Comment un robot humanoïde garde-t-il l’équilibre en simulation ?"
+        ],
+        "it": [
+          "Robotica",
+          "Come fa un robot umanoide a mantenere l’equilibrio in una simulazione?"
+        ]
+      }
+    },
+    {
+      "href": "https://blog.hachile.org/posts/a-wire-a-card-and-a-key/",
+      "date": "2025-12-18",
+      "text": {
+        "zh": [
+          "校园随笔",
+          "一根铁丝捞回的饭卡和钥匙"
+        ],
+        "fz": [
+          "校園隨筆",
+          "一根鐵絲撈回的飯卡和鑰匙"
+        ],
+        "en": [
+          "Campus life",
+          "A lost card, a key and a piece of wire"
+        ],
+        "ja": [
+          "キャンパス随筆",
+          "針金一本で拾い上げた食堂カードと鍵"
+        ],
+        "ko": [
+          "캠퍼스 단상",
+          "철사 한 가닥으로 건져 올린 학생 식당 카드와 열쇠"
+        ],
+        "de": [
+          "Campusgeschichten",
+          "Ein Stück Draht rettet Mensakarte und Schlüssel"
+        ],
+        "fr": [
+          "Vie étudiante",
+          "Une carte de cantine et des clés repêchées avec un fil de fer"
+        ],
+        "it": [
+          "Vita nel campus",
+          "Un filo di ferro per ripescare la tessera della mensa e le chiavi"
+        ]
+      }
+    },
+    {
+      "href": "https://blog.hachile.org/posts/from-campus-bbs-to-social-feeds/",
+      "date": "2026-12-26",
+      "text": {
+        "zh": [
+          "校园观察",
+          "我们的大学，为什么没有自己的论坛了？"
+        ],
+        "fz": [
+          "校園觀察",
+          "我們的大學，為什麼沒有自己的論壇了？"
+        ],
+        "en": [
+          "Campus life",
+          "Why doesn’t our university have its own forum anymore?"
+        ],
+        "ja": [
+          "キャンパス",
+          "私たちの大学から専用の掲示板が消えたのはなぜ？"
+        ],
+        "ko": [
+          "대학 생활",
+          "우리 대학의 자체 게시판은 왜 사라졌을까?"
+        ],
+        "de": [
+          "Campusleben",
+          "Warum hat unsere Uni kein eigenes Forum mehr?"
+        ],
+        "fr": [
+          "Vie étudiante",
+          "Pourquoi notre université n’a-t-elle plus son propre forum ?"
+        ],
+        "it": [
+          "Vita universitaria",
+          "Perché la nostra università non ha più un forum tutto suo?"
+        ]
+      }
+    },
+    {
+      "href": "https://blog.hachile.org/posts/elevators-and-neighborhood-negotiation/",
+      "date": "2026-12-14",
+      "text": {
+        "zh": [
+          "城市生活",
+          "从老楼加装电梯看基层协商如何化解分歧"
+        ],
+        "fz": [
+          "城市生活",
+          "從老樓加裝電梯看社區協商如何化解分歧"
+        ],
+        "en": [
+          "Urban life",
+          "How neighbours find common ground on adding a lift to an old building"
+        ],
+        "ja": [
+          "都市生活",
+          "古い集合住宅へのエレベーター設置をめぐる住民の話し合い"
+        ],
+        "ko": [
+          "도시 생활",
+          "오래된 건물에 엘리베이터를 설치할 때 주민들은 어떻게 의견 차이를 좁힐까?"
+        ],
+        "de": [
+          "Stadtleben",
+          "Ein Aufzug im Altbau – wie Nachbarn eine Lösung aushandeln"
+        ],
+        "fr": [
+          "Vie urbaine",
+          "Installer un ascenseur dans un immeuble ancien, un compromis entre voisins"
+        ],
+        "it": [
+          "Vita urbana",
+          "Un ascensore in un vecchio edificio, come si mettono d’accordo i vicini?"
+        ]
+      }
+    },
+    {
+      "href": "https://blog.hachile.org/posts/scissor-linkage-ellipsograph/",
+      "date": "2026-12-12",
+      "text": {
+        "zh": [
+          "机械设计",
+          "三等分剪叉椭圆规制作方案"
+        ],
+        "fz": [
+          "機械設計",
+          "三等分剪叉橢圓規製作方案"
+        ],
+        "en": [
+          "Mechanisms",
+          "Building an ellipsograph with a scissor linkage divided into thirds"
+        ],
+        "ja": [
+          "機械設計",
+          "はさみ機構を三等分して楕円コンパスを作る"
+        ],
+        "ko": [
+          "기계 설계",
+          "가위식 링크를 삼등분해 타원 컴퍼스 만들기"
+        ],
+        "de": [
+          "Mechanik",
+          "Ein Ellipsenzirkel mit gedritteter Scherenmechanik"
+        ],
+        "fr": [
+          "Mécanique",
+          "Construire un ellipsographe à ciseaux divisés en trois parties égales"
+        ],
+        "it": [
+          "Meccanica",
+          "Costruire un ellissografo con un meccanismo a forbice diviso in tre parti"
+        ]
+      }
+    },
+    {
+      "href": "https://blog.hachile.org/posts/transformer-kv-cache-experiment/",
+      "date": "2026-12-01",
+      "text": {
+        "zh": [
+          "机器学习",
+          "小型 Transformer 训练与 KV Cache 实验报告"
+        ],
+        "fz": [
+          "機器學習",
+          "小型 Transformer 訓練與 KV Cache 實驗報告"
+        ],
+        "en": [
+          "Machine learning",
+          "Training a small Transformer and testing its KV cache"
+        ],
+        "ja": [
+          "機械学習",
+          "小型Transformerの学習とKVキャッシュの実験"
+        ],
+        "ko": [
+          "머신러닝",
+          "소형 Transformer 학습과 KV 캐시 실험"
+        ],
+        "de": [
+          "Maschinelles Lernen",
+          "Einen kleinen Transformer trainieren und seinen KV-Cache testen"
+        ],
+        "fr": [
+          "Apprentissage",
+          "Entraîner un petit Transformer et tester son cache KV"
+        ],
+        "it": [
+          "Apprendimento",
+          "Addestrare un piccolo Transformer e provarne la cache KV"
+        ]
+      }
+    },
+    {
+      "href": "https://blog.hachile.org/posts/bridge-traffic-simulation/",
+      "date": "2025-11-18",
+      "text": {
+        "zh": [
+          "交通仿真",
+          "每 0.02 秒更新一次，车流模拟里发生了什么？"
+        ],
+        "fz": [
+          "交通模擬",
+          "每 0.02 秒更新一次，車流模擬裡發生了什麼？"
+        ],
+        "en": [
+          "Traffic simulation",
+          "What happens every 0.02 seconds in a traffic simulation?"
+        ],
+        "ja": [
+          "交通工学",
+          "0.02秒ごとに交通シミュレーションの中で何が起こるのか？"
+        ],
+        "ko": [
+          "교통 시뮬레이션",
+          "0.02초마다 교통 시뮬레이션 안에서 어떤 일이 벌어질까?"
+        ],
+        "de": [
+          "Verkehr",
+          "Was passiert alle 0,02 Sekunden in einer Verkehrssimulation?"
+        ],
+        "fr": [
+          "Transports",
+          "Que se passe-t-il toutes les 0,02 seconde dans une simulation de trafic ?"
+        ],
+        "it": [
+          "Trasporti",
+          "Che cosa succede ogni 0,02 secondi in una simulazione del traffico?"
+        ]
+      }
+    },
+    {
+      "href": "https://blog.hachile.org/posts/magnetic-newtons-cradle/",
+      "date": "2025-11-24",
+      "text": {
+        "zh": [
+          "实验物理",
+          "磁力牛顿摆实验研究报告"
+        ],
+        "fz": [
+          "實驗物理",
+          "磁力牛頓擺實驗研究報告"
+        ],
+        "en": [
+          "Physics",
+          "Experiments with a magnetic Newton’s cradle"
+        ],
+        "ja": [
+          "実験物理",
+          "磁力を使ったニュートンのゆりかごの実験"
+        ],
+        "ko": [
+          "실험 물리",
+          "자기력을 이용한 뉴턴의 요람 실험"
+        ],
+        "de": [
+          "Physik",
+          "Versuche mit einem magnetischen Newtonpendel"
+        ],
+        "fr": [
+          "Physique",
+          "Expériences avec un pendule de Newton magnétique"
+        ],
+        "it": [
+          "Fisica",
+          "Esperimenti con un pendolo di Newton magnetico"
+        ]
+      }
+    },
+    {
+      "href": "https://blog.hachile.org/posts/mondrian-order-in-color/",
+      "date": "2026-04-07",
+      "text": {
+        "zh": [
+          "艺术评论",
+          "秩序的生成：蒙德里安《红、黄、蓝的构成》形式解析"
+        ],
+        "fz": [
+          "藝術評論",
+          "秩序的生成：蒙德里安《紅、黃、藍的構成》形式解析"
+        ],
+        "en": [
+          "Art criticism",
+          "How order emerges in Mondrian’s Composition with Red, Yellow and Blue"
+        ],
+        "ja": [
+          "美術評論",
+          "モンドリアンの《赤、黄、青のコンポジション》に見る秩序の生まれ方"
+        ],
+        "ko": [
+          "미술 비평",
+          "몬드리안의 〈빨강, 노랑, 파랑의 구성〉에서 질서가 생겨나는 방식"
+        ],
+        "de": [
+          "Kunstkritik",
+          "Wie in Mondrians „Komposition mit Rot, Gelb und Blau“ Ordnung entsteht"
+        ],
+        "fr": [
+          "Critique d’art",
+          "La naissance de l’ordre dans la Composition en rouge, jaune et bleu de Mondrian"
+        ],
+        "it": [
+          "Critica d’arte",
+          "Come nasce l’ordine nella Composizione con rosso, giallo e blu di Mondrian"
+        ]
+      }
+    },
+    {
+      "href": "https://blog.hachile.org/posts/natural-indicator-color-challenge/",
+      "date": "2025-11-28",
+      "text": {
+        "zh": [
+          "化学实验",
+          "天然花类盲盒配色挑战"
+        ],
+        "fz": [
+          "化學實驗",
+          "天然花材盲盒調色挑戰"
+        ],
+        "en": [
+          "Chemistry",
+          "Matching a mystery colour with natural flower pigments"
+        ],
+        "ja": [
+          "化学実験",
+          "花の色素でくじ引きの色を再現できるか？"
+        ],
+        "ko": [
+          "화학 실험",
+          "꽃에서 얻은 천연 색소로 무작위 목표 색 만들기"
+        ],
+        "de": [
+          "Chemie",
+          "Mit Blütenfarbstoffen einen ausgelosten Farbton mischen"
+        ],
+        "fr": [
+          "Chimie",
+          "Reproduire une couleur tirée au sort avec des pigments de fleurs"
+        ],
+        "it": [
+          "Chimica",
+          "Riprodurre un colore estratto a sorte con pigmenti floreali"
+        ]
+      }
+    },
+    {
+      "href": "https://blog.hachile.org/posts/lean-otn-pacs/",
+      "date": "2026-12-14",
+      "text": {
+        "zh": [
+          "计算机视觉",
+          "基于亮度结构场的 PACS 多风格图像分类研究（Lean OTN）"
+        ],
+        "fz": [
+          "電腦視覺",
+          "基於亮度結構場的 PACS 多風格影像分類研究（Lean OTN）"
+        ],
+        "en": [
+          "Computer vision",
+          "Lean OTN and luminance structure fields for classifying images across PACS styles"
+        ],
+        "ja": [
+          "画像認識",
+          "輝度構造場に基づくPACSの異なる画風の画像分類（Lean OTN）"
+        ],
+        "ko": [
+          "컴퓨터 비전",
+          "휘도 구조장을 활용한 PACS의 다양한 스타일 이미지 분류 연구(Lean OTN)"
+        ],
+        "de": [
+          "Bildverarbeitung",
+          "Bildstile in PACS mit Lean OTN und Helligkeitsstrukturfeldern klassifizieren"
+        ],
+        "fr": [
+          "Vision par ordinateur",
+          "Lean OTN et les champs de structure de luminance pour classer les images de PACS"
+        ],
+        "it": [
+          "Visione artificiale",
+          "Classificare le immagini di PACS con Lean OTN e i campi di struttura della luminanza"
+        ]
+      }
+    }
+  ]
+}

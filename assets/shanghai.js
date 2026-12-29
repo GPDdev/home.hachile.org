@@ -5,13 +5,18 @@
 
   const compact = matchMedia('(max-width: 680px)');
   const reduced = matchMedia('(prefers-reduced-motion: reduce)');
+  const sky = document.createElement('canvas');
+  const stars = document.createElement('canvas');
+  const orb = document.createElement('canvas');
+  const clouds = document.createElement('canvas');
+  const city = document.createElement('canvas');
   const track = document.createElement('canvas');
   const trees = document.createElement('canvas');
   const train = document.createElement('canvas');
   const carriageWidth = 42;
   train.width = carriageWidth * 5 + 5;
   train.height = 16;
-  let stop, railY, lastTheme;
+  let stop, railY, lastTheme, horizon, orbitX;
 
   function drawCity(w, h, small, day) {
     const color = (night, light) => day ? light : night;
@@ -20,6 +25,9 @@
     // World origin at the Pudong waterfront. The desktop left edge sits under the intro.
     const ox = Math.round(w * (small ? .62 : .779));
     const oy = Math.round(h * .735);
+    horizon = oy;
+    // Keep the sun and moon clear of the tower on either side of the compact breakpoint.
+    orbitX = small ? 8 : -19;
     const scale = small ? .63 : 1;
     let seed = 84;
     const random = () => (seed = seed * 16807 % 2147483647) / 2147483647;
@@ -38,14 +46,22 @@
         rect(x - r, y + i, r * 2 + 1, 1, fill, brush);
       }
     }
-    const sky = ctx.createLinearGradient(0, 0, 0, h);
+    // Rasterize each depth once. Scroll frames only composite integer-pixel layers.
+    function cache(layer) {
+      layer.width = w;
+      layer.height = h;
+      layer.getContext('2d').drawImage(canvas, 0, 0);
+      ctx.clearRect(-ox, -oy, w, h);
+    }
+    const gradient = ctx.createLinearGradient(0, 0, 0, h);
     const shades = day
       ? ['#69b8e2', '#88d1f1', '#b0e6f7', '#d8f3f5', '#fff3cd', '#61bdd5', '#267995']
       : ['#0d182b', '#132d49', '#1c5168', '#539799', '#f6b980', '#183651', '#060f1c'];
-    [0, .25, .47, .63, .735, .74, 1].forEach((at, i) => sky.addColorStop(at, shades[i]));
-    rect(0, 0, w, h, sky);
+    [0, .25, .47, .63, .735, .74, 1].forEach((at, i) => gradient.addColorStop(at, shades[i]));
+    rect(0, 0, w, h, gradient);
     ctx.save();
     ctx.translate(ox, oy);
+    cache(sky);
 
     const mx = small ? 55 : -54, my = -oy * (small ? .72 : .67);
     if (!day) {
@@ -57,11 +73,18 @@
           rect(x, y - 1, 1, 3, '#dffbffbb');
         }
       }
+      cache(stars);
     }
     for (let j = 36; j > 12; j -= 3) disc(mx, my, j, color('#cbffff08', '#ffffde17'));
     disc(mx, my, 12, color('#fff6cf', '#fff6bd'));
+    if (day) disc(mx, my, 10, '#fffcdf');
+    else {
+      disc(mx - 4, my - 3, 2, '#ffe6b8');
+      rect(mx - 8, my, 3, 1, '#ffe6b8');
+      rect(mx + 5, my + 4, 4, 2, '#ffebbe');
+    }
+    cache(orb);
     if (day) {
-      disc(mx, my, 10, '#fffcdf');
       for (const [x, y] of [[-107, -69], [29, -72], [88, -50], [-47, -49]]) {
         const top = Math.round(y * scale);
         disc(x - 10, top, 6, '#fffdf5');
@@ -70,10 +93,6 @@
         rect(x - 20, top + 1, 42, 4, '#fffdf5');
         rect(x - 17, top + 4, 36, 2, '#e3f7ff');
       }
-    } else {
-      disc(mx - 4, my - 3, 2, '#ffe6b8');
-      rect(mx - 8, my, 3, 1, '#ffe6b8');
-      rect(mx + 5, my + 4, 4, 2, '#ffebbe');
     }
     for (let i = 0; i < 19; i++) {
       const x = random() * 300 - 170, y = -9 - random() * oy * .56;
@@ -83,6 +102,7 @@
       }
     }
 
+    cache(clouds);
     // Use the same buildings and window positions when switching between day and night.
     seed = 331;
     for (const [base, height] of [[color('#336171', '#91c6d9'), 30], [color('#16364c', '#639fb8'), 20]]) {
@@ -176,6 +196,7 @@
       line(x + 31, fy - 29, x + 63, fy - 34, rail);
     }
     rect(-ox, fy - 24, w, 1, rail);
+    cache(city);
     ctx.restore();
 
     // Cache the narrow moving strip, including a separate foreground for occlusion.
@@ -184,7 +205,9 @@
     track.width = trees.width = w;
     track.height = train.height;
     trees.height = 32;
-    track.getContext('2d').drawImage(canvas, 0, -railY);
+    const strip = track.getContext('2d');
+    strip.drawImage(sky, 0, -railY);
+    strip.drawImage(city, 0, -railY);
     const front = trees.getContext('2d');
     for (let x = -ox; x < w - ox + 8; x += 5) {
       if (x >= -125 && x <= 93) continue;
@@ -193,7 +216,6 @@
         disc(ox + x + random() * 6, trees.height - j, 3 + roll(4), color('#081625', '#165661'), front);
       }
     }
-    ctx.drawImage(trees, 0, h - trees.height);
 
     // Rolling stock is rasterized once per palette and size, never per animation frame.
     const car = train.getContext('2d');
@@ -225,20 +247,41 @@
     panel(1, 12, 8, 2, '#29948e');
   }
 
-  function paintTrain(progress) {
+  let travel = 0, scroll = 0;
+  function paintTrain() {
     ctx.drawImage(track, 0, railY);
-    const x = Math.round(stop - (canvas.width + train.width) * progress);
+    const loop = canvas.width + train.width;
+    const offset = loop * travel * travel * (3 - 2 * travel) + scroll * canvas.width * .46;
+    const x = Math.round(stop - offset % loop);
     ctx.drawImage(train, x, railY);
-    if (x < 0) ctx.drawImage(train, x + canvas.width + train.width, railY);
+    if (x < 0) ctx.drawImage(train, x + loop, railY);
     ctx.drawImage(trees, 0, trees.height - 11 - train.height, trees.width, train.height,
       0, railY, trees.width, train.height);
   }
 
-  let inView = false, timer, frame, start, last;
+  function paintScene() {
+    const h = canvas.height;
+    const bottom = canvas.getBoundingClientRect().bottom + window.scrollY;
+    scroll = reduced.matches ? 0 : Math.min(1, Math.max(0, window.scrollY / Math.max(1, bottom)));
+    ctx.drawImage(sky, 0, 0);
+    if (!lastTheme) {
+      const x = Math.round(28 * scroll), y = Math.round(h * .24 * scroll);
+      ctx.drawImage(stars, x, y);
+      if (y) ctx.drawImage(stars, x, y - horizon);
+    }
+    ctx.drawImage(orb, Math.round(orbitX * scroll), Math.round(h * .4 * scroll));
+    ctx.drawImage(clouds, Math.round(37 * scroll), Math.round(h * .12 * scroll));
+    ctx.drawImage(city, 0, 0);
+    ctx.drawImage(trees, 0, h - trees.height);
+    paintTrain();
+  }
+
+  let inView = !('IntersectionObserver' in window), timer, frame, start, last, scrollFrame;
   function step(now) {
     const t = Math.min(1, (now - start) / 6500);
     if (now - last >= 1000 / 24 || t === 1) {
-      paintTrain(t * t * (3 - 2 * t));
+      travel = t === 1 ? 0 : t;
+      paintTrain();
       last = now;
     }
     if (t < 1) frame = requestAnimationFrame(step);
@@ -247,13 +290,17 @@
   function schedule() {
     clearTimeout(timer);
     cancelAnimationFrame(frame);
-    if (!track.width || railY === undefined) return;
-    paintTrain(0);
+    cancelAnimationFrame(scrollFrame);
+    scrollFrame = 0;
+    if (railY === undefined) return;
+    if (reduced.matches) travel = 0;
+    paintScene();
     if (document.hidden || !inView || reduced.matches) return;
     timer = setTimeout(() => {
-      start = last = performance.now();
+      last = performance.now();
+      start = last - travel * 6500;
       frame = requestAnimationFrame(step);
-    }, 12000);
+    }, travel ? 0 : 12000);
   }
   function refresh() {
     if (!canvas.clientWidth || !canvas.clientHeight) return;
@@ -267,6 +314,13 @@
     schedule();
   }
   refresh();
+  window.addEventListener('scroll', () => {
+    if (scrollFrame || document.hidden || !inView || reduced.matches || railY === undefined) return;
+    scrollFrame = requestAnimationFrame(() => {
+      scrollFrame = 0;
+      paintScene();
+    });
+  }, { passive: true });
   if ('ResizeObserver' in window) new ResizeObserver(refresh).observe(canvas);
   else window.addEventListener('resize', refresh);
   if ('IntersectionObserver' in window) {

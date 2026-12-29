@@ -27,6 +27,73 @@
 
   // Home-only, progressive enhancement: content stays readable without animation.
   if (!document.querySelector('.hero')) return;
+  // Keep the same selections when switching languages, then advance on reload.
+  const catalog = JSON.parse(document.getElementById('featured-data')?.textContent || 'null');
+  if (catalog) {
+    const key = 'home-featured-v1';
+    let state = history.state?.[key] || {};
+    try { state = JSON.parse(sessionStorage.getItem(key)) || state; } catch {}
+    if (!state || typeof state !== 'object' || Array.isArray(state)) state = {};
+    const switching = state.path && state.path !== location.pathname &&
+      performance.getEntriesByType('navigation')[0]?.type !== 'reload';
+    function shuffle(list) {
+      for (let i = list.length - 1; i > 0; i--) {
+        const j = Math.floor(Math.random() * (i + 1));
+        [list[i], list[j]] = [list[j], list[i]];
+      }
+      return list;
+    }
+    function rotate(name, render) {
+      const cards = document.querySelectorAll('.' + name + ' > a');
+      const items = catalog[name];
+      const byURL = new Map(items.map(item => [item.href, item]));
+      let { order, offset } = state[name] || {};
+      if (!Array.isArray(order) || order.length !== items.length ||
+          new Set(order).size !== items.length || order.some(url => !byURL.has(url)) ||
+          !Number.isInteger(offset) || offset < 0 || offset >= items.length) {
+        order = shuffle([...byURL.keys()]);
+        offset = 0;
+      } else if (!switching) {
+        offset += cards.length;
+        if (offset >= order.length) {
+          // Exclude the last visible group when starting a new rotation.
+          const previous = order.splice(offset - cards.length);
+          previous.push(...order.splice(0, cards.length - previous.length));
+          const next = shuffle(order).splice(0, cards.length);
+          order = next.concat(shuffle(order.concat(previous)));
+          offset = 0;
+        }
+      }
+      state[name] = { order, offset };
+      cards.forEach((card, index) => {
+        const item = byURL.get(order[(offset + index) % order.length]);
+        card.href = item.href;
+        render(card, item);
+      });
+    }
+    rotate('works', (card, {image, text: [kind, title, summary]}) => {
+      const img = card.querySelector('img');
+      img.alt = '';
+      img.src = image;
+      card.querySelector('.kind').textContent = kind;
+      card.querySelector('h3').textContent = title;
+      card.querySelector('p').textContent = summary;
+    });
+    rotate('stories', (card, {date, text: [kind, title]}) => {
+      card.querySelector('span').textContent = kind;
+      card.querySelector('strong').textContent = title;
+      const time = card.querySelector('time');
+      time.dateTime = date;
+      time.textContent = date.replaceAll('-', ' / ');
+    });
+    state.path = location.pathname;
+    try {
+      sessionStorage.setItem(key, JSON.stringify(state));
+    } catch {
+      try { history.replaceState({ ...history.state, [key]: state }, ''); } catch {}
+    }
+  }
+
   const root = document.documentElement;
   const themeButton = document.querySelector('.theme-toggle');
   function applyTheme(theme) {
@@ -100,7 +167,7 @@
     const status = dialog.querySelector('p');
     const entries = [];
     // Index only the public items displayed on this page, never discussion text or drafts.
-    const selector = 'section[id], .works a, .stories a, .site-grid a, .resource-list a, .group-card, .contact-card, .social-grid > *, .identity-item, .terminal, .changelog';
+    const selector = 'section[id], .works a, .stories a, .site-recs a, .site-grid a, .resource-list a, .group-card, .contact-card, .social-grid > *, .identity-item, .terminal, .changelog';
     for (const target of document.querySelectorAll(selector)) {
       const heading = target.closest('section')?.querySelector('h2')?.textContent;
       const section = target.matches('section');
@@ -133,7 +200,7 @@
           if (target.id === 'changelog') target.open = true;
           const anchor = target.id || target.closest('section')?.id || 'top';
           if (anchor && location.hash !== '#' + anchor) {
-            history.replaceState(null, '', '#' + anchor);
+            history.replaceState(history.state, '', '#' + anchor);
             syncFragment();
           }
           if (target.tabIndex < 0) target.tabIndex = -1;
@@ -217,7 +284,7 @@
 
   document.querySelectorAll(
     '.head, .intro-panel, .stories a, .subsection > h3, ' +
-    '.site-grid > a, .resource-list > a, .group-grid > *, .contact-grid > *, ' +
+    '.site-recs > a, .site-grid > a, .resource-list > a, .group-grid > *, .contact-grid > *, ' +
     '.social-grid > *, .identity-list > *, .discussion > .lead, ' +
     '.discussion-grid, .changelog'
   ).forEach((element) => observer.observe(element));

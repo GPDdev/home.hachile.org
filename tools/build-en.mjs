@@ -1,6 +1,6 @@
 import { languages, route, languageMenu, alternates } from './languages.mjs';
 import { chineseUI, englishUI } from './interface.mjs';
-import { readFileSync, mkdirSync, writeFileSync } from 'node:fs';
+import { existsSync, readFileSync, mkdirSync, writeFileSync } from 'node:fs';
 
 const translations = {
   '跳到正文': 'Skip to content', '首页': 'Home', '作品': 'Work', '社群': 'Groups', '联系': 'Contact', '留言': 'Discuss',
@@ -527,8 +527,36 @@ const englishLabels = {
 const base = new URL('../', import.meta.url);
 const load = file => readFileSync(new URL(file, base), 'utf8');
 const json = file => JSON.parse(load('tools/locales/' + file + '.json'));
+const features = JSON.parse(load('tools/features.json'));
+const seen = new Set();
+for (const [name, count] of [['works', 2], ['stories', 3]]) {
+  const items = features[name];
+  if (items.length < 2 * count) throw Error('Too few entries to rotate ' + name);
+  for (const {href, image, date, text} of items) {
+    if (new URL(href).protocol !== 'https:' || seen.has(href)) throw Error('Check URL: ' + href);
+    seen.add(href);
+    if (name === 'works') {
+      if (!image.startsWith('/assets/featured/') || !existsSync(new URL('.' + image, base))) throw Error('Missing image: ' + image);
+    } else if (!/^\d{4}-\d{2}-\d{2}$/.test(date)) throw Error('Check date: ' + href);
+    for (const [code] of languages) {
+      const fields = text[code || 'zh'];
+      if (fields?.length !== (name === 'works' ? 3 : 2) || !fields.every(x => x.trim())) {
+        throw Error('Missing feature translation: ' + code + ' ' + href);
+      }
+    }
+  }
+}
+
+function featureData(code) {
+  const localize = ({text, ...item}) => ({...item, text: text[code || 'zh']});
+  const data = {works: features.works.map(localize), stories: features.stories.map(localize)};
+  return '<script type="application/json" id="featured-data">' +
+    JSON.stringify(data).replaceAll('<', '\\u003c') + '</script>\n  ';
+}
+
 const source = load('index.html').replaceAll('\r\n', '\n')
   .replace(/<!-- language:start -->[\s\S]+?<!-- language:end -->/, '<!-- language -->')
+  .replace(/<script type="application\/json" id="featured-data">[^\n]+<\/script>\n  /, '')
   .replace(/<script type="application\/json" id="ui-text">[^\n]+<\/script>/, '<!-- ui -->')
   .replace(/<link rel="alternate" [^\n]+\n  /g, '');
 const escape = text => text.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;').replaceAll('"', '&quot;');
@@ -536,6 +564,15 @@ const en = { ...translations, ...englishLabels, ...englishUI,
   "同济野史新增人物索引和时间线": "A people index and timeline for Tongji Wild",
   "在 tjwild.hachile.org 从四篇精选读起，或按人物、年代和主题找文章。检索时可组合栏目、年代、文体和置信度。长文加了提要、随页目录和字号按钮。": "Start with four picks on tjwild.hachile.org or explore by person, decade and theme. Combine filters for section, decade, format and confidence. Features now include a summary, a contents panel that stays in view and text size controls.",
   'Gunpowder 的个人主页：作品、文章、常用站点、社群、联系方式与讨论区。': 'Gunpowder Central brings together my projects, writing, communities and contact details.',
+  "推荐的 Hachile 站点": "Hachile picks",
+  "沿着地图，读上海、香港和牛津的故事。": "Explore stories from Shanghai, Hong Kong and Oxford on a globe.",
+  "从编程到具身智能，选一条路线动手练习。": "Try a project in programming, machine learning or embodied AI.",
+  "在同济找活动、约队友、选自习室。": "Find events, teammates and study rooms at Tongji.",
+  "站点目录与更新日志": "Directory and changelog",
+  "申请友链": "Exchange links",
+  "暂未开放": "Coming soon",
+  "主页精选随刷新更换": "Fresh picks on every reload",
+  "每次刷新主页，换两件作品和三篇文章。滚动时，上海夜空和列车随之移动。常用网站新增三个推荐站点，联系方式预留了友链申请入口。": "Reload Home for two different projects and three new reads. Scroll to move the train and the night sky over Shanghai. Explore three recommended sites and preview the link exchange button under Contact.",
   '更新日志': 'Changelog',
   '搜索本站': 'Search',
   '切换语言': 'Change language',
@@ -604,7 +641,7 @@ for (const [code, lang] of languages) {
         return '>' + inner.replace(raw, () => escape(value)) + '<';
       })).join('')
     .replace('<html lang="zh-CN">', '<html lang="' + lang + '">')
-    .replace('<!-- ui -->', '<script type="application/json" id="ui-text">' + JSON.stringify(ui).replaceAll('<', '\\u003c') + '</script>');
+    .replace('<!-- ui -->', () => featureData(code) + '<script type="application/json" id="ui-text">' + JSON.stringify(ui).replaceAll('<', '\\u003c') + '</script>');
   for (const mobile of [false, true]) {
     const dir = new URL('.' + route(code, mobile), base);
     let page = rendered.replace('<title>', alternates('home.hachile.org', mobile) + '\n  <title>')
