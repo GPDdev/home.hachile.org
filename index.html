@@ -15,7 +15,7 @@
   <link rel="alternate" hreflang="it" href="https://home.hachile.org/it/">
   <title>Gunpowder Central</title>
   <link rel="icon" type="image/png" href="/火药.png">
-  <link rel="stylesheet" href="/assets/home.css?v=2.2.8">
+  <link rel="stylesheet" href="/assets/home.css?v=2.2.9">
   <script>
     try {
       document.documentElement.dataset.theme = localStorage.getItem('home-theme') === 'light' ? 'light' : 'dark';
@@ -25,7 +25,7 @@
 <body id="top">
   <a class="skip" href="#main">跳到正文</a>
   <aside class="sidebar">
-    <a class="brand" href="#top"><span class="brand-icon"><img src="/火药.png" width="90" height="90" alt=""></span><span><b>Gunpowder Central</b><small>home.hachile.org</small></span></a>
+    <a class="brand" href="#top"><img class="brand-icon" src="/icon.png" width="43" height="43" alt=""><span><b>Gunpowder Central</b><small>home.hachile.org</small></span></a>
     <nav class="side-nav" aria-label="主导航">
       <a href="#top" aria-current="location"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10 12 3l9 7v10H15v-7H9v7H3Z"/></svg>首页</a>
       <a href="#featured"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 22 7v10l-10 5-10-5V7z M2 7l10 5 10-5M12 12v10M7 4.5 17 9.5"/></svg>作品</a>
@@ -94,7 +94,11 @@
         <div class="head"><h2>自我介绍</h2><small>ABOUT ME</small></div>
         <div class="intro-panel">
           <div>
-            <h3>从小镇做题家和 OIer，<br>到机器人与具身智能的探索者。</h3><p>曾经选科物化生、热衷政史地；现在就读于同济大学机器人专业，正在探索具身智能、世界模型等科研方向。Gunpowder 这个头像和网名从 2020 年开始使用。除此之外，我还有十几个不同的网络身份，现在被统一归入 Hachile 网站。</p>
+            <div class="intro-title">
+              <img class="profile-avatar" src="/火药.png" width="96" height="96" loading="lazy" alt="Gunpowder">
+              <h3>从小镇做题家和 OIer，<br>到机器人与具身智能的探索者。</h3>
+            </div>
+            <p>曾经选科物化生、热衷政史地；现在就读于同济大学机器人专业，正在探索具身智能、世界模型等科研方向。Gunpowder 这个头像和网名从 2020 年开始使用。除此之外，我还有十几个不同的网络身份，现在被统一归入 Hachile 网站。</p>
             <div class="subsection" id="interests"><h3>兴趣与方向 <small>INTERESTS</small></h3><p>喜欢历史、时政、人文地理；</p><p>偶尔打音游、P 社游戏和 io 小游戏；</p><p>也对军事、城市规划、哲学、轨道交通、板绘与作曲感兴趣。</p></div>
           </div>
           <ol class="journey">
@@ -121,43 +125,21 @@
           <a href="https://tools.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16v12H4zM9 8V4h6v4M4 12h16M10 12v2h4v-2"/></svg><strong>Tools</strong><small>常用在线工具</small><span>tools.hachile.org</span></a>
           <a href="https://site.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6v5H9zM3 16h6v5H3zM15 16h6v5h-6zM12 8v4M6 16v-4h12v4"/></svg><strong>Site</strong><small>站点目录与更新日志</small><span>site.hachile.org</span></a>
         </div></div>
-        <div class="subsection" id="my-projects"><h3>社群与工具 <small>PROJECTS & TOOLS</small></h3><div class="resource-list">
-          <a href="https://ghc.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5zM6 11v6q6 5 12 0v-6M22 9v8"/></svg><strong>GHC</strong><span>国豪相关站点</span><small>ghc.hachile.org</small></a>
-          <a href="https://iasrcloud.streamlit.app/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12l8-8M14 3a9 9 0 1 0 7 7M12 7a5 5 0 1 0 5 5"/></svg><strong>IASR Cloud</strong><span>综合空情识别系统网页版</span><small>iasrcloud.streamlit.app</small></a>
-          <a href="https://news.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h14v15q0 2 2 2H5q-2 0-2-2zM17 9h4v10q0 2-2 2M7 8h6M7 12h6M7 16h3"/></svg><strong>HACH News</strong><span>AI 早报与 HACH 日报</span><small>news.hachile.org</small></a>
-        </div></div>
       </section>
 
       <section class="page-section" id="groups-school">
         <div class="head"><h2>我的社群</h2><small>COMMUNITIES</small></div>
         <p class="lead">我创建并运营100+个网络社群，触及10000+人的学生群体和100000+人的网络群体。</p>
         <div class="group-grid" id="group-list">
-          <button class="group-card copy-card" data-copy="1093103829"><strong>Gunpowder Central</strong><span>1093103829 点击复制</span></button>
-          <div class="group-card"><strong>同济大学国豪书院 25 级学生群</strong><span>暂不开放加入</span></div>
-          <button class="group-card copy-card" data-copy="959672765"><strong>同济国豪联谊会</strong><span>959672765 点击复制</span></button>
-          <button class="group-card copy-card" data-copy="1103021149"><strong>同济 AI 与大模型交流群</strong><span>1103021149 点击复制</span></button>
-          <button class="group-card copy-card" data-copy="1048413641"><strong>香港理工大学研学交换互助群</strong><span>1048413641 点击复制</span></button>
-          <button class="group-card copy-card" data-copy="275358079"><strong>数学建模竞赛交流与组队群</strong><span>275358079 点击复制</span></button>
-          <button class="group-card copy-card" data-copy="612716470"><strong>同济国豪竞赛信息交流与组队群</strong><span>612716470 点击复制</span></button>
-          <button class="group-card copy-card" data-copy="1056591162"><strong>铜陵同济校友会</strong><span>1056591162 点击复制</span></button>
-          <button class="group-card copy-card" data-copy="1079121860"><strong>主义主义哲学研究中心</strong><span>1079121860 点击复制</span></button>
-          <button class="group-card copy-card" data-copy="956114875"><strong>XCPC 集训营</strong><span>956114875 点击复制</span></button>
-          <button class="group-card copy-card" data-copy="1059689430"><strong>同济未来技术学院交流群</strong><span>1059689430 点击复制</span></button>
-          <button class="group-card copy-card" data-copy="812158779"><strong>同济安徽同学群</strong><span>812158779 点击复制</span></button>
-          <button class="group-card copy-card" data-icon="🤖" data-copy="984780741"><strong>济星公社 J-Star Commune</strong><span>984780741 点击复制</span></button>
-          <button class="group-card copy-card" data-icon="🤖" data-copy="1101135584"><strong>同舟共济会</strong><span>1101135584 点击复制</span></button>
-          <button class="group-card copy-card" data-icon="🤖" data-copy="1058537029"><strong>长三角大学生交流群</strong><span>1058537029 点击复制</span></button>
-          <button class="group-card copy-card" data-icon="🤖" data-copy="1031490587"><strong>铜陵学生交流群</strong><span>1031490587 点击复制</span></button>
-          <button class="group-card copy-card" data-icon="🤖" data-copy="1025032254"><strong>HTML 学习交流群</strong><span>1025032254 点击复制</span></button>
-          <button class="group-card copy-card" data-icon="🤖" data-copy="742369846"><strong>Minecraft 好望角服务器交流群</strong><span>742369846 点击复制</span></button>
-          <button class="group-card copy-card" data-icon="🤖" data-copy="934139029"><strong>同济体育锻炼群</strong><span>934139029 点击复制</span></button>
-          <button class="group-card copy-card" data-icon="🤖" data-copy="972970419"><strong>俄乌冲突交流群</strong><span>972970419 点击复制</span></button>
-          <button class="group-card copy-card" data-icon="🤖" data-copy="567832207"><strong>OIer 集训交流群</strong><span>567832207 点击复制</span></button>
-          <button class="group-card copy-card" data-icon="🎒" data-copy="1013781138"><strong>西安交通大学少年班备考群</strong><span>1013781138 点击复制</span></button>
-          <button class="group-card copy-card" data-icon="🎒" data-copy="751079198"><strong>中科大少年班备考交流群</strong><span>751079198 点击复制</span></button>
+          <button type="button" class="group-card copy-card" data-copy="1103021149"><strong>同济 AI 与大模型交流群</strong><small>交流 AI 工具与项目</small><span>1103021149 点击复制</span></button>
+          <button type="button" class="group-card copy-card" data-copy="612716470"><strong>同济国豪竞赛信息交流与组队群</strong><small>找跨专业竞赛队友</small><span>612716470 点击复制</span></button>
+          <button type="button" class="group-card copy-card" data-copy="275358079"><strong>数学建模竞赛交流与组队群</strong><small>按技能组建建模队伍</small><span>275358079 点击复制</span></button>
+          <button type="button" class="group-card copy-card" data-copy="1048413641"><strong>香港理工大学研学交换互助群</strong><small>分享研学与交换经验</small><span>1048413641 点击复制</span></button>
+          <button type="button" class="group-card copy-card" data-copy="1058537029"><strong>长三角大学生交流群</strong><small>结识长三角高校同学</small><span>1058537029 点击复制</span></button>
+          <button type="button" class="group-card copy-card" data-copy="956114875"><strong>XCPC 集训营</strong><small>交流算法与备赛经验</small><span>956114875 点击复制</span></button>
+          <button type="button" class="group-card copy-card" data-copy="1093103829"><strong>Gunpowder Central</strong><small>和我聊聊社群运营</small><span>1093103829 点击复制</span></button>
           <a class="group-card featured" href="https://groups.hachile.org/"><strong>点击查看所有社群</strong><span>groups.hachile.org</span></a>
         </div>
-        <button type="button" class="more" aria-expanded="false" aria-controls="group-list" hidden>展开全部 23 个群聊</button>
       </section>
 
       <section class="page-section" id="contact">
@@ -189,13 +171,6 @@
         </div>
       </section>
 
-      <section class="page-section" id="identities">
-        <div class="head"><h2>其他身份</h2><small>IDENTITIES</small></div>
-        <p class="lead">在不同社群和项目里使用的其他账号。</p>
-        <div class="identity-list"><button class="identity-item copy-card" data-icon="💻" data-copy="3696952445"><span>GPDdev</span><strong>让信息流动！</strong><small>QQ 3696952445 · 点击复制</small></button><button class="identity-item copy-card" data-icon="🧠" data-copy="3783862560"><span>TJAI Admin</span><strong>同济 AI 大模型交流群管理员</strong><small>QQ 3783862560 · 点击复制</small></button><button class="identity-item copy-card" data-icon="🤖" data-copy="4017722384"><span>hachile bot</span><strong>QQ 官方 Bot</strong><small>QQ 4017722384 · 点击复制</small></button><button class="identity-item copy-card" data-icon="🛡️" data-copy="2472813533"><span>小五</span><strong>社群管理 Bot</strong><small>QQ 2472813533 · 点击复制</small></button><a class="identity-item" data-icon="❓️" href="https://id.hachile.org/"><span>？？？</span><strong>还有更多尚未解锁……</strong><small>id.hachile.org</small></a></div>
-        <p class="community-more">查看机器人账号请访问 <a href="https://bot.hachile.org/">bot.hachile.org</a></p>
-      </section>
-
       <section class="page-section discussion" id="discussion">
         <div class="head"><h2>来聊聊？</h2><small>DISCUSSION</small></div>
         <p class="lead">网站建议、项目交流、友链申请，或只是打个招呼，都可以直接在这里发帖，无需账号。昵称和内容会公开；删除密钥只留在当前浏览器。</p>
@@ -212,6 +187,7 @@
         </div>
       </section>
       <details class="changelog" id="changelog"><summary><span><strong>Changelog</strong><small>HACHILE.ORG</small></span><span class="changelog-toggle">展开查看更新日志</span></summary><div class="changelog-body">
+        <div class="release"><div><strong>v2.2.9</strong><time datetime="2026-12-30">2026 / 12 / 30</time></div><div><h4>主页精选七个社群</h4><p>左上角恢复 1.x 版图标，自我介绍加入 Gunpowder 头像。主页保留七个社群和完整目录入口，移除「社群与工具」和「其他身份」栏目。</p></div></div>
         <div class="release"><div><strong>v2.2.8</strong><time datetime="2026-12-30">2026 / 12 / 30</time></div><div><h4>调整精选作品封面构图</h4><p>在宽屏上浏览主页时，上海地铁换乘指南和《站长》的封面标题现在能完整显示。</p></div></div>
         <div class="release"><div><strong>v2.2.7</strong><time datetime="2026-12-30">2026 / 12 / 30</time></div><div><h4>工具导航支持八种语言</h4><p>在 tools.hachile.org 右上角切换语言和亮暗模式。原来的横向导航已移除，电脑端从左侧栏选择分类，手机端点左上角打开分类菜单。</p></div></div>
         <div class="release"><div><strong>v2.2.6</strong><time datetime="2026-12-30">2026 / 12 / 30</time></div><div><h4>博客首页恢复亮色和暗色背景图</h4><p>blog.hachile.org 亮色模式显示湖畔树木，暗色模式显示星空。加载图片或切换主题时，首页不再露出内页的游戏画面。</p></div></div>
@@ -416,7 +392,7 @@
   <script type="application/json" id="featured-data">{"works":[{"href":"https://dev.hachile.org/games/last-bus/","image":"/assets/featured/last-bus.jpg","text":["网页游戏 / 在线试玩","最后一班嘉松线","23:47，你在空无一人的末班车上醒来。雨还在下，电话响了。"]},{"href":"https://blog.hachile.org/posts/apriltag-bridge-deflection/","image":"/assets/featured/bridge.webp","text":["实验笔记 / 计算机视觉","用 AprilTag 看一座轻量化斜拉桥的挠度","车过桥时，桥面往下弯了多少？我们搭了一座 1.6 米长的桥，用视频量了量。"]},{"href":"https://dev.hachile.org/#metro:~:text=%E4%B8%8A%E6%B5%B7%E5%9C%B0%E9%93%81%E6%8D%A2%E4%B9%98%E6%8C%87%E5%8D%97","image":"/assets/featured/metro.svg","text":["桌面应用 / 路线规划","上海地铁换乘指南","先让换乘次数最少，再找站数最少的路。用 Dijkstra 算法在地铁图上标出这条路线。"]},{"href":"https://dev.hachile.org/games/bbs-sysop/","image":"/assets/featured/bbs-sysop.png","text":["网页游戏 / 经营模拟","站长：1998—2026","1998 年，你用一台旧电脑办起校园论坛。第一届用户毕业了，你会保留他们的账号吗？"]},{"href":"https://blog.hachile.org/posts/cellular-automaton-lithium/","image":"/assets/featured/lithium.webp","text":["计算模拟 / 材料科学","用元胞自动机模拟锂枝晶生长","一排黄色格子代表锂负极。每个格子只看周围八格，平整的边界怎样长出枝杈？"]},{"href":"https://blog.hachile.org/posts/oxford-lawns-and-rainbows/","image":"/assets/featured/oxford.jpg","text":["摄影 / 研学手记","草坪、彩虹，和一座没有围墙的大学","在牛津，我常绕道沃尔夫森学院的草坪去上课。在查韦尔河畔，我还遇见了双彩虹。"]}],"stories":[{"href":"https://blog.hachile.org/posts/mtr-fare-gate-ergonomics/","date":"2026-07-24","text":["人因工程","排到港铁闸机前，乘客知道能用哪种支付方式吗？"]},{"href":"https://blog.hachile.org/posts/openloong-walking-simulation/","date":"2026-06-01","text":["机器人","人形机器人怎样在仿真中稳住身体？"]},{"href":"https://blog.hachile.org/posts/a-wire-a-card-and-a-key/","date":"2025-12-18","text":["校园随笔","一根铁丝捞回的饭卡和钥匙"]},{"href":"https://blog.hachile.org/posts/from-campus-bbs-to-social-feeds/","date":"2026-12-26","text":["校园观察","我们的大学，为什么没有自己的论坛了？"]},{"href":"https://blog.hachile.org/posts/elevators-and-neighborhood-negotiation/","date":"2026-12-14","text":["城市生活","从老楼加装电梯看基层协商如何化解分歧"]},{"href":"https://blog.hachile.org/posts/scissor-linkage-ellipsograph/","date":"2026-12-12","text":["机械设计","三等分剪叉椭圆规制作方案"]},{"href":"https://blog.hachile.org/posts/transformer-kv-cache-experiment/","date":"2026-12-01","text":["机器学习","小型 Transformer 训练与 KV Cache 实验报告"]},{"href":"https://blog.hachile.org/posts/bridge-traffic-simulation/","date":"2025-11-18","text":["交通仿真","每 0.02 秒更新一次，车流模拟里发生了什么？"]},{"href":"https://blog.hachile.org/posts/magnetic-newtons-cradle/","date":"2025-11-24","text":["实验物理","磁力牛顿摆实验研究报告"]},{"href":"https://blog.hachile.org/posts/mondrian-order-in-color/","date":"2026-04-07","text":["艺术评论","秩序的生成：蒙德里安《红、黄、蓝的构成》形式解析"]},{"href":"https://blog.hachile.org/posts/natural-indicator-color-challenge/","date":"2025-11-28","text":["化学实验","天然花类盲盒配色挑战"]},{"href":"https://blog.hachile.org/posts/lean-otn-pacs/","date":"2026-12-14","text":["计算机视觉","基于亮度结构场的 PACS 多风格图像分类研究（Lean OTN）"]}]}</script>
   <script type="application/json" id="ui-text">{"loading":"正在加载讨论…","empty":"还没有主题，来发第一帖吧。","unavailable":"讨论区暂时不可用，请稍后再试。","preview":"本地预览未连接讨论区。","visit":"访问线上讨论区","previewButton":"仅供预览","newTopic":"发布新主题","reply":"回复这个主题","replyAction":"回复","recent":"最近的讨论","back":"返回全部主题","deleted":"已删除","verifying":"正在加载人机验证…","retry":"重新验证","widgetError":"人机验证加载失败。","temporaryKey":"发布成功。浏览器无法保存删除凭证，刷新或离开页面后将无法自行删除。","replies":"条回复","delete":"删除我的帖子","confirm":"确定删除这条内容吗？","posted":"发布成功。","removed":"已删除。","verify":"请先完成人机验证。","rate_limited":"发帖太频繁，请一分钟后再试。","verification_failed":"验证失败，请重试。","invalid_fields":"请检查昵称和内容长度。","not_yours":"当前浏览器没有这条内容的删除密钥。","server_error":"服务器暂时出错，请重试。","copied":"已复制","dark":"暗色模式","light":"亮色模式","collapse":"收起","section":"栏目","locate":"按 Enter 定位到页面中的对应位置","noResults":"没有找到，换个关键词试试。","log":"更新日志"}</script>
   <script defer src="/assets/page-controls.js"></script>
-  <script src="/assets/app.js?v=2.2.5"></script>
+  <script src="/assets/app.js?v=2.2.9"></script>
   <script src="/assets/shanghai.js?v=2.2.5" defer></script>
   <script src="/assets/discussion.js?v=2.0.1" defer></script>
   <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"3c0896dc45254390b07fa67a037d1e5d"}'></script>

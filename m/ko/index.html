@@ -15,7 +15,7 @@
   <link rel="alternate" hreflang="it" href="https://home.hachile.org/m/it/">
   <title>Gunpowder Central</title>
   <link rel="icon" type="image/png" href="/火药.png">
-  <link rel="stylesheet" href="/assets/home.css?v=2.2.8">
+  <link rel="stylesheet" href="/assets/home.css?v=2.2.9">
   <script>
     try {
       document.documentElement.dataset.theme = localStorage.getItem('home-theme') === 'light' ? 'light' : 'dark';
@@ -25,7 +25,7 @@
 <body id="top" class="mobile-page">
   <a class="skip" href="#main">본문으로 건너뛰기</a>
   <aside class="sidebar">
-    <a class="brand" href="#top"><span class="brand-icon"><img src="/火药.png" width="90" height="90" alt=""></span><span><b>Gunpowder Central</b><small>home.hachile.org</small></span></a>
+    <a class="brand" href="#top"><img class="brand-icon" src="/icon.png" width="43" height="43" alt=""><span><b>Gunpowder Central</b><small>home.hachile.org</small></span></a>
     <nav class="side-nav" aria-label="주 메뉴">
       <a href="#top" aria-current="location"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10 12 3l9 7v10H15v-7H9v7H3Z"/></svg>홈</a>
       <a href="#featured"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 22 7v10l-10 5-10-5V7z M2 7l10 5 10-5M12 12v10M7 4.5 17 9.5"/></svg>작품</a>
@@ -94,7 +94,11 @@
         <div class="head"><h2>자기소개</h2><small>ABOUT ME</small></div>
         <div class="intro-panel">
           <div>
-            <h3>작은 마을에서 입시와 정보올림피아드에 매달리던 OIer에서<br>로봇과 체화형 AI를 탐구하는 사람으로.</h3><p>고등학교에서 물리, 화학, 생물을 선택했지만 정치와 역사, 지리에도 푹 빠져 있었습니다. 지금은 퉁지대학교에서 로봇공학을 전공하며 체화형 AI와 월드 모델을 연구하고 있습니다. Gunpowder라는 닉네임과 이 프로필 사진은 2020년부터 사용했습니다. 그 밖에도 온라인에서 쓰는 이름이 열 개가 넘는데, 지금은 모두 Hachile에 모아 두었습니다.</p>
+            <div class="intro-title">
+              <img class="profile-avatar" src="/火药.png" width="96" height="96" loading="lazy" alt="Gunpowder">
+              <h3>작은 마을에서 입시와 정보올림피아드에 매달리던 OIer에서<br>로봇과 체화형 AI를 탐구하는 사람으로.</h3>
+            </div>
+            <p>고등학교에서 물리, 화학, 생물을 선택했지만 정치와 역사, 지리에도 푹 빠져 있었습니다. 지금은 퉁지대학교에서 로봇공학을 전공하며 체화형 AI와 월드 모델을 연구하고 있습니다. Gunpowder라는 닉네임과 이 프로필 사진은 2020년부터 사용했습니다. 그 밖에도 온라인에서 쓰는 이름이 열 개가 넘는데, 지금은 모두 Hachile에 모아 두었습니다.</p>
             <div class="subsection" id="interests"><h3>관심 분야와 취미 <small>INTERESTS</small></h3><p>역사, 시사, 인문지리를 좋아합니다.</p><p>가끔 리듬 게임, 패러독스 게임, .io 게임도 즐깁니다.</p><p>군사, 도시계획, 철학, 철도, 디지털 드로잉과 작곡에도 관심이 있습니다.</p></div>
           </div>
           <ol class="journey">
@@ -121,43 +125,21 @@
           <a href="https://tools.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16v12H4zM9 8V4h6v4M4 12h16M10 12v2h4v-2"/></svg><strong>Tools</strong><small>자주 쓰는 온라인 도구</small><span>tools.hachile.org</span></a>
           <a href="https://site.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6v5H9zM3 16h6v5H3zM15 16h6v5h-6zM12 8v4M6 16v-4h12v4"/></svg><strong>Site</strong><small>사이트 목록과 변경 기록</small><span>site.hachile.org</span></a>
         </div></div>
-        <div class="subsection" id="my-projects"><h3>커뮤니티와 도구 <small>PROJECTS & TOOLS</small></h3><div class="resource-list">
-          <a href="https://ghc.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5zM6 11v6q6 5 12 0v-6M22 9v8"/></svg><strong>GHC</strong><span>궈하오서원 관련 사이트</span><small>ghc.hachile.org</small></a>
-          <a href="https://iasrcloud.streamlit.app/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12l8-8M14 3a9 9 0 1 0 7 7M12 7a5 5 0 1 0 5 5"/></svg><strong>IASR Cloud</strong><span>통합 공중 상황 인식 시스템 웹 버전</span><small>iasrcloud.streamlit.app</small></a>
-          <a href="https://news.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h14v15q0 2 2 2H5q-2 0-2-2zM17 9h4v10q0 2-2 2M7 8h6M7 12h6M7 16h3"/></svg><strong>HACH News</strong><span>AI 아침 소식과 HACH 일보</span><small>news.hachile.org</small></a>
-        </div></div>
       </section>
 
       <section class="page-section" id="groups-school">
         <div class="head"><h2>내가 운영하는 커뮤니티</h2><small>COMMUNITIES</small></div>
         <p class="lead">온라인 커뮤니티 100개 이상을 직접 만들고 운영하며 학생 1만 명 이상과 온라인 이용자 10만 명 이상에게 소식을 전합니다.</p>
         <div class="group-grid" id="group-list">
-          <button class="group-card copy-card" data-copy="1093103829"><strong>Gunpowder Central</strong><span>1093103829 복사</span></button>
-          <div class="group-card"><strong>퉁지대 궈하오서원 25학번</strong><span>현재 가입 불가</span></div>
-          <button class="group-card copy-card" data-copy="959672765"><strong>퉁지대 궈하오서원 친목회</strong><span>959672765 복사</span></button>
-          <button class="group-card copy-card" data-copy="1103021149"><strong>퉁지대 AI 및 대규모 언어 모델 모임</strong><span>1103021149 복사</span></button>
-          <button class="group-card copy-card" data-copy="1048413641"><strong>홍콩이공대 연수 및 교환학생 도우미 모임</strong><span>1048413641 복사</span></button>
-          <button class="group-card copy-card" data-copy="275358079"><strong>수학 모델링 대회 정보 공유 및 팀 모집</strong><span>275358079 복사</span></button>
-          <button class="group-card copy-card" data-copy="612716470"><strong>퉁지대 궈하오서원 대회 정보 및 팀 모집</strong><span>612716470 복사</span></button>
-          <button class="group-card copy-card" data-copy="1056591162"><strong>퉁지대 퉁링 동문회</strong><span>1056591162 복사</span></button>
-          <button class="group-card copy-card" data-copy="1079121860"><strong>주의주의 철학연구센터</strong><span>1079121860 복사</span></button>
-          <button class="group-card copy-card" data-copy="956114875"><strong>XCPC 집중 훈련 캠프</strong><span>956114875 복사</span></button>
-          <button class="group-card copy-card" data-copy="1059689430"><strong>퉁지대 미래기술대학 교류 모임</strong><span>1059689430 복사</span></button>
-          <button class="group-card copy-card" data-copy="812158779"><strong>퉁지대 안후이성 향우회</strong><span>812158779 복사</span></button>
-          <button class="group-card copy-card" data-icon="🤖" data-copy="984780741"><strong>지싱공사 J-Star Commune</strong><span>984780741 복사</span></button>
-          <button class="group-card copy-card" data-icon="🤖" data-copy="1101135584"><strong>동주공제회</strong><span>1101135584 복사</span></button>
-          <button class="group-card copy-card" data-icon="🤖" data-copy="1058537029"><strong>창장 삼각주 대학생 모임</strong><span>1058537029 복사</span></button>
-          <button class="group-card copy-card" data-icon="🤖" data-copy="1031490587"><strong>퉁링 학생 모임</strong><span>1031490587 복사</span></button>
-          <button class="group-card copy-card" data-icon="🤖" data-copy="1025032254"><strong>HTML 스터디</strong><span>1025032254 복사</span></button>
-          <button class="group-card copy-card" data-icon="🤖" data-copy="742369846"><strong>Minecraft 희망봉 서버 모임</strong><span>742369846 복사</span></button>
-          <button class="group-card copy-card" data-icon="🤖" data-copy="934139029"><strong>퉁지대 운동 모임</strong><span>934139029 복사</span></button>
-          <button class="group-card copy-card" data-icon="🤖" data-copy="972970419"><strong>러시아와 우크라이나 분쟁 토론방</strong><span>972970419 복사</span></button>
-          <button class="group-card copy-card" data-icon="🤖" data-copy="567832207"><strong>OIer 집중 훈련 모임</strong><span>567832207 복사</span></button>
-          <button class="group-card copy-card" data-icon="🎒" data-copy="1013781138"><strong>시안교통대 영재반 입시 준비</strong><span>1013781138 복사</span></button>
-          <button class="group-card copy-card" data-icon="🎒" data-copy="751079198"><strong>중국과학기술대 영재반 입시 준비</strong><span>751079198 복사</span></button>
+          <button type="button" class="group-card copy-card" data-copy="1103021149"><strong>퉁지대 AI 및 대규모 언어 모델 모임</strong><small>AI 도구와 프로젝트 이야기</small><span>1103021149 복사</span></button>
+          <button type="button" class="group-card copy-card" data-copy="612716470"><strong>퉁지대 궈하오서원 대회 정보 및 팀 모집</strong><small>다른 전공의 대회 팀원 찾기</small><span>612716470 복사</span></button>
+          <button type="button" class="group-card copy-card" data-copy="275358079"><strong>수학 모델링 대회 정보 공유 및 팀 모집</strong><small>강점에 맞춰 모델링 팀 꾸리기</small><span>275358079 복사</span></button>
+          <button type="button" class="group-card copy-card" data-copy="1048413641"><strong>홍콩이공대 연수 및 교환학생 도우미 모임</strong><small>연수와 교환학생 경험 나누기</small><span>1048413641 복사</span></button>
+          <button type="button" class="group-card copy-card" data-copy="1058537029"><strong>창장 삼각주 대학생 모임</strong><small>양쯔강 삼각주 대학생들과 교류하기</small><span>1058537029 복사</span></button>
+          <button type="button" class="group-card copy-card" data-copy="956114875"><strong>XCPC 집중 훈련 캠프</strong><small>알고리즘과 대회 준비 경험 나누기</small><span>956114875 복사</span></button>
+          <button type="button" class="group-card copy-card" data-copy="1093103829"><strong>Gunpowder Central</strong><small>저와 커뮤니티 운영 이야기 나누기</small><span>1093103829 복사</span></button>
           <a class="group-card featured" href="https://groups.hachile.org/"><strong>모든 커뮤니티 보기</strong><span>groups.hachile.org</span></a>
         </div>
-        <button type="button" class="more" aria-expanded="false" aria-controls="group-list" hidden>채팅방 23개 모두 보기</button>
       </section>
 
       <section class="page-section" id="contact">
@@ -189,13 +171,6 @@
         </div>
       </section>
 
-      <section class="page-section" id="identities">
-        <div class="head"><h2>다른 활동명</h2><small>IDENTITIES</small></div>
-        <p class="lead">커뮤니티와 프로젝트에 따라 따로 쓰는 계정입니다.</p>
-        <div class="identity-list"><button class="identity-item copy-card" data-icon="💻" data-copy="3696952445"><span>GPDdev</span><strong>정보가 흐르게 하자!</strong><small>QQ 3696952445 복사</small></button><button class="identity-item copy-card" data-icon="🧠" data-copy="3783862560"><span>TJAI Admin</span><strong>퉁지대 AI 및 대규모 언어 모델 모임 관리자</strong><small>QQ 3783862560 복사</small></button><button class="identity-item copy-card" data-icon="🤖" data-copy="4017722384"><span>hachile bot</span><strong>QQ 공식 봇</strong><small>QQ 4017722384 복사</small></button><button class="identity-item copy-card" data-icon="🛡️" data-copy="2472813533"><span>샤오우</span><strong>커뮤니티 관리 봇</strong><small>QQ 2472813533 복사</small></button><a class="identity-item" data-icon="❓️" href="https://id.hachile.org/"><span>？？？</span><strong>아직 공개하지 않은 이름도 있어요…</strong><small>id.hachile.org</small></a></div>
-        <p class="community-more">봇 계정 모아 보기 <a href="https://bot.hachile.org/">bot.hachile.org</a></p>
-      </section>
-
       <section class="page-section discussion" id="discussion">
         <div class="head"><h2>이야기 나눌까요?</h2><small>DISCUSSION</small></div>
         <p class="lead">사이트에 대한 의견, 프로젝트 이야기, 링크 교환 요청이나 가벼운 인사도 좋습니다. 가입 없이 글을 남길 수 있어요. 닉네임과 글은 공개되며 삭제 키는 이 브라우저에만 저장됩니다.</p>
@@ -212,6 +187,7 @@
         </div>
       </section>
       <details class="changelog" id="changelog"><summary><span><strong>변경 내역</strong><small>HACHILE.ORG</small></span><span class="changelog-toggle">변경 내역 펼치기</span></summary><div class="changelog-body">
+        <div class="release"><div><strong>v2.2.9</strong><time datetime="2026-12-30">2026 / 12 / 30</time></div><div><h4>홈에서 만나는 일곱 커뮤니티</h4><p>왼쪽 위에 1.x 버전 아이콘을 복원하고 자기소개에 Gunpowder 아바타를 추가했습니다. 홈에는 커뮤니티 일곱 곳과 전체 목록 링크를 남기고 커뮤니티 및 도구와 다른 계정 소개 섹션을 삭제했습니다.</p></div></div>
         <div class="release"><div><strong>v2.2.8</strong><time datetime="2026-12-30">2026 / 12 / 30</time></div><div><h4>추천 작품 표지 위치 조정</h4><p>넓은 화면에서도 상하이 지하철 환승 안내와 《站长》의 표지 제목이 잘리지 않고 보입니다.</p></div></div>
         <div class="release"><div><strong>v2.2.7</strong><time datetime="2026-12-30">2026 / 12 / 30</time></div><div><h4>Hachile Tools 8개 언어 지원</h4><p>tools.hachile.org 오른쪽 위에서 언어와 라이트 및 다크 모드를 전환할 수 있습니다. 상단 가로 메뉴를 없애고 컴퓨터에서는 왼쪽 사이드바, 휴대폰에서는 왼쪽 위 메뉴에서 카테고리를 선택할 수 있게 했습니다.</p></div></div>
         <div class="release"><div><strong>v2.2.6</strong><time datetime="2026-12-30">2026 / 12 / 30</time></div><div><h4>블로그 홈의 라이트 모드와 다크 모드 배경 복원</h4><p>blog.hachile.org 홈에서 라이트 모드로는 호숫가의 나무가, 다크 모드로는 별이 가득한 밤하늘이 보입니다. 이미지를 불러오거나 테마를 바꿀 때 다른 페이지의 게임 화면이 비치던 문제를 해결했습니다.</p></div></div>
@@ -416,7 +392,7 @@
   <script type="application/json" id="featured-data">{"works":[{"href":"https://dev.hachile.org/games/last-bus/","image":"/assets/featured/last-bus.jpg","text":["웹 게임 / 중국어로 플레이","자쑹선 막차","23:47, 텅 빈 막차 안에서 눈을 뜬다. 여전히 비가 내린다. 전화벨이 울린다."]},{"href":"https://blog.hachile.org/posts/apriltag-bridge-deflection/","image":"/assets/featured/bridge.webp","text":["실험 노트 / 컴퓨터 비전","AprilTag로 경량 사장교의 처짐 측정하기","차가 지나가면 다리 상판은 얼마나 휘어질까요? 길이 1.6m의 다리를 만들어 영상으로 측정해 봤습니다."]},{"href":"https://dev.hachile.org/#metro:~:text=%E4%B8%8A%E6%B5%B7%E5%9C%B0%E9%93%81%E6%8D%A2%E4%B9%98%E6%8C%87%E5%8D%97","image":"/assets/featured/metro.svg","text":["데스크톱 앱 / 경로 탐색","상하이 지하철 환승 안내","환승 횟수가 가장 적은 경로 중 정차역이 가장 적은 길을 찾습니다. 다익스트라 알고리즘으로 찾은 경로를 노선도에 표시합니다."]},{"href":"https://dev.hachile.org/games/bbs-sysop/","image":"/assets/featured/bbs-sysop.png","text":["웹 게임 / 운영 시뮬레이션","게시판 운영자 1998–2026","1998년, 낡은 컴퓨터 한 대로 대학 게시판을 열었습니다. 첫 회원들이 졸업하면 계정을 남겨 둘 건가요?"]},{"href":"https://blog.hachile.org/posts/cellular-automaton-lithium/","image":"/assets/featured/lithium.webp","text":["시뮬레이션 / 재료 과학","셀룰러 오토마타로 본 리튬 수지상 결정의 성장","노란색 한 줄이 리튬 음극입니다. 각 칸이 주변 여덟 칸만 살핀다면 평평한 경계에서 어떻게 가지가 뻗어 나올까요?"]},{"href":"https://blog.hachile.org/posts/oxford-lawns-and-rainbows/","image":"/assets/featured/oxford.jpg","text":["사진 / 연수 일지","잔디밭과 무지개, 담장이 없는 대학","옥스퍼드에서 수업을 들으러 갈 때면 울프슨 칼리지 잔디밭으로 돌아가곤 했습니다. 처웰강에서는 쌍무지개도 만났습니다."]}],"stories":[{"href":"https://blog.hachile.org/posts/mtr-fare-gate-ergonomics/","date":"2026-07-24","text":["인간공학","홍콩 MTR 개찰구 앞에 선 승객은 어떤 결제 수단을 쓸 수 있는지 알 수 있을까?"]},{"href":"https://blog.hachile.org/posts/openloong-walking-simulation/","date":"2026-06-01","text":["로봇공학","휴머노이드 로봇은 시뮬레이션에서 어떻게 균형을 잡을까?"]},{"href":"https://blog.hachile.org/posts/a-wire-a-card-and-a-key/","date":"2025-12-18","text":["캠퍼스 단상","철사 한 가닥으로 건져 올린 학생 식당 카드와 열쇠"]},{"href":"https://blog.hachile.org/posts/from-campus-bbs-to-social-feeds/","date":"2026-12-26","text":["대학 생활","우리 대학의 자체 게시판은 왜 사라졌을까?"]},{"href":"https://blog.hachile.org/posts/elevators-and-neighborhood-negotiation/","date":"2026-12-14","text":["도시 생활","오래된 건물에 엘리베이터를 설치할 때 주민들은 어떻게 의견 차이를 좁힐까?"]},{"href":"https://blog.hachile.org/posts/scissor-linkage-ellipsograph/","date":"2026-12-12","text":["기계 설계","가위식 링크를 삼등분해 타원 컴퍼스 만들기"]},{"href":"https://blog.hachile.org/posts/transformer-kv-cache-experiment/","date":"2026-12-01","text":["머신러닝","소형 Transformer 학습과 KV 캐시 실험"]},{"href":"https://blog.hachile.org/posts/bridge-traffic-simulation/","date":"2025-11-18","text":["교통 시뮬레이션","0.02초마다 교통 시뮬레이션 안에서 어떤 일이 벌어질까?"]},{"href":"https://blog.hachile.org/posts/magnetic-newtons-cradle/","date":"2025-11-24","text":["실험 물리","자기력을 이용한 뉴턴의 요람 실험"]},{"href":"https://blog.hachile.org/posts/mondrian-order-in-color/","date":"2026-04-07","text":["미술 비평","몬드리안의 〈빨강, 노랑, 파랑의 구성〉에서 질서가 생겨나는 방식"]},{"href":"https://blog.hachile.org/posts/natural-indicator-color-challenge/","date":"2025-11-28","text":["화학 실험","꽃에서 얻은 천연 색소로 무작위 목표 색 만들기"]},{"href":"https://blog.hachile.org/posts/lean-otn-pacs/","date":"2026-12-14","text":["컴퓨터 비전","휘도 구조장을 활용한 PACS의 다양한 스타일 이미지 분류 연구(Lean OTN)"]}]}</script>
   <script type="application/json" id="ui-text">{"loading":"게시글을 불러오는 중…","empty":"아직 글이 없습니다. 첫 글을 남겨 보세요.","unavailable":"지금은 게시판을 이용할 수 없습니다. 잠시 후 다시 시도해 주세요.","preview":"로컬 미리보기에서는 게시판에 연결되지 않습니다.","visit":"실제 사이트의 게시판 열기","previewButton":"미리보기 전용","newTopic":"새 글 쓰기","reply":"이 글에 답글 쓰기","replyAction":"답글","recent":"최근 게시글","back":"전체 글 목록으로","deleted":"삭제됨","verifying":"인증 화면을 불러오는 중…","retry":"다시 인증","widgetError":"인증 화면을 불러오지 못했습니다.","temporaryKey":"글이 등록됐지만 브라우저에 삭제 키를 저장하지 못했습니다. 이 페이지를 벗어나거나 새로고침하면 직접 삭제할 수 없습니다.","replies":"개의 답글","delete":"내 글 삭제","confirm":"이 글을 삭제하시겠습니까?","posted":"등록했습니다.","removed":"삭제했습니다.","verify":"먼저 인증을 완료해 주세요.","rate_limited":"너무 자주 글을 올리고 있습니다. 1분 후 다시 시도해 주세요.","verification_failed":"인증에 실패했습니다. 다시 시도해 주세요.","invalid_fields":"닉네임과 본문의 길이를 확인해 주세요.","not_yours":"이 브라우저에 해당 글의 삭제 키가 없습니다.","server_error":"서버 오류가 발생했습니다. 다시 시도해 주세요.","copied":"복사 완료","dark":"다크 모드","light":"라이트 모드","collapse":"접기","section":"섹션","locate":"Enter 키로 해당 위치로 이동","noResults":"검색 결과가 없습니다. 다른 검색어를 입력해 보세요.","log":"변경 내역"}</script>
   <script defer src="/assets/page-controls.js"></script>
-  <script src="/assets/app.js?v=2.2.5"></script>
+  <script src="/assets/app.js?v=2.2.9"></script>
   <script src="/assets/shanghai.js?v=2.2.5" defer></script>
   <script src="/assets/discussion.js?v=2.0.1" defer></script>
   <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"3c0896dc45254390b07fa67a037d1e5d"}'></script>

@@ -1,6 +1,6 @@
 # Gunpowder Central
 
-<div align="center"><img alt="Tests: Node test suite" src="https://img.shields.io/badge/tests-node%20test-blue"><img alt="License: Apache 2.0" src="https://img.shields.io/badge/license-Apache--2.0-green"><img alt="Version: 2.2.8" src="https://img.shields.io/badge/version-2.2.8-lightgrey"><img alt="Language: HTML and JavaScript" src="https://img.shields.io/badge/language-HTML%20%2F%20JavaScript-orange"></div>
+<div align="center"><img alt="Tests: Node test suite" src="https://img.shields.io/badge/tests-node%20test-blue"><img alt="License: Apache 2.0" src="https://img.shields.io/badge/license-Apache--2.0-green"><img alt="Version: 2.2.9" src="https://img.shields.io/badge/version-2.2.9-lightgrey"><img alt="Language: HTML and JavaScript" src="https://img.shields.io/badge/language-HTML%20%2F%20JavaScript-orange"></div>
 
 [访问网站](https://home.hachile.org/)
 
@@ -16,6 +16,8 @@
 ## 介绍
 
 `home.hachile.org` 的八语个人主页，汇集个人介绍、常用站点、社群、联系方式和更新日志。静态页面由 GitHub Pages 托管。站内讨论区使用独立的 Cloudflare Worker 和 D1 数据库。
+
+左上角使用 1.x 版的 `icon.png`，自我介绍中的头像来自 `火药.png`。主页展示七个社群，点击卡片可复制群号。完整名单见 [社群目录](https://groups.hachile.org/)。
 
 切换明暗模式可以看到上海街景的日夜变化。使用搜索按钮、Ctrl + K 或 ⌘ + K 查找作品、文章、站点和社群。点击右下角的 Hachi 可以询问站内入口。
 

@@ -15,7 +15,7 @@
   <link rel="alternate" hreflang="it" href="https://home.hachile.org/m/it/">
   <title>Gunpowder Central</title>
   <link rel="icon" type="image/png" href="/火药.png">
-  <link rel="stylesheet" href="/assets/home.css?v=2.2.8">
+  <link rel="stylesheet" href="/assets/home.css?v=2.2.9">
   <script>
     try {
       document.documentElement.dataset.theme = localStorage.getItem('home-theme') === 'light' ? 'light' : 'dark';
@@ -25,7 +25,7 @@
 <body id="top" class="mobile-page">
   <a class="skip" href="#main">本文へ移動</a>
   <aside class="sidebar">
-    <a class="brand" href="#top"><span class="brand-icon"><img src="/火药.png" width="90" height="90" alt=""></span><span><b>Gunpowder Central</b><small>home.hachile.org</small></span></a>
+    <a class="brand" href="#top"><img class="brand-icon" src="/icon.png" width="43" height="43" alt=""><span><b>Gunpowder Central</b><small>home.hachile.org</small></span></a>
     <nav class="side-nav" aria-label="メインナビゲーション">
       <a href="#top" aria-current="location"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10 12 3l9 7v10H15v-7H9v7H3Z"/></svg>ホーム</a>
       <a href="#featured"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 22 7v10l-10 5-10-5V7z M2 7l10 5 10-5M12 12v10M7 4.5 17 9.5"/></svg>作品</a>
@@ -94,7 +94,11 @@
         <div class="head"><h2>自己紹介</h2><small>ABOUT ME</small></div>
         <div class="intro-panel">
           <div>
-            <h3>小さな町で受験勉強に励むOIerから、<br>ロボットと身体性AIを探究する今へ。</h3><p>高校では物理、化学、生物を選択しながら、政治や歴史、地理に夢中でした。今は同済大学でロボット工学を専攻し、身体性AIや世界モデルを研究しています。Gunpowderという名前とこのアイコンを使い始めたのは2020年です。ほかにも十数個の名義で活動していて、今はすべてHachileにまとめています。</p>
+            <div class="intro-title">
+              <img class="profile-avatar" src="/火药.png" width="96" height="96" loading="lazy" alt="Gunpowder">
+              <h3>小さな町で受験勉強に励むOIerから、<br>ロボットと身体性AIを探究する今へ。</h3>
+            </div>
+            <p>高校では物理、化学、生物を選択しながら、政治や歴史、地理に夢中でした。今は同済大学でロボット工学を専攻し、身体性AIや世界モデルを研究しています。Gunpowderという名前とこのアイコンを使い始めたのは2020年です。ほかにも十数個の名義で活動していて、今はすべてHachileにまとめています。</p>
             <div class="subsection" id="interests"><h3>好きなこと、気になること <small>INTERESTS</small></h3><p>歴史、時事問題、人文地理が好きです。</p><p>たまに音ゲーやParadoxのゲーム、.ioゲームで遊びます。</p><p>軍事、都市計画、哲学、鉄道、デジタルイラスト、作曲にも興味があります。</p></div>
           </div>
           <ol class="journey">
@@ -121,43 +125,21 @@
           <a href="https://tools.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16v12H4zM9 8V4h6v4M4 12h16M10 12v2h4v-2"/></svg><strong>Tools</strong><small>よく使うオンラインツール</small><span>tools.hachile.org</span></a>
           <a href="https://site.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6v5H9zM3 16h6v5H3zM15 16h6v5h-6zM12 8v4M6 16v-4h12v4"/></svg><strong>Site</strong><small>サイト一覧と更新履歴</small><span>site.hachile.org</span></a>
         </div></div>
-        <div class="subsection" id="my-projects"><h3>コミュニティとツール <small>PROJECTS & TOOLS</small></h3><div class="resource-list">
-          <a href="https://ghc.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5zM6 11v6q6 5 12 0v-6M22 9v8"/></svg><strong>GHC</strong><span>国豪書院の関連サイト</span><small>ghc.hachile.org</small></a>
-          <a href="https://iasrcloud.streamlit.app/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12l8-8M14 3a9 9 0 1 0 7 7M12 7a5 5 0 1 0 5 5"/></svg><strong>IASR Cloud</strong><span>統合航空状況認識システムのWeb版</span><small>iasrcloud.streamlit.app</small></a>
-          <a href="https://news.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h14v15q0 2 2 2H5q-2 0-2-2zM17 9h4v10q0 2-2 2M7 8h6M7 12h6M7 16h3"/></svg><strong>HACH News</strong><span>AI朝刊とHACH日報</span><small>news.hachile.org</small></a>
-        </div></div>
       </section>
 
       <section class="page-section" id="groups-school">
         <div class="head"><h2>運営しているコミュニティ</h2><small>COMMUNITIES</small></div>
         <p class="lead">自分で立ち上げて運営するオンラインコミュニティは100以上。学生1万人以上、ネット上では10万人以上に情報を届けています。</p>
         <div class="group-grid" id="group-list">
-          <button class="group-card copy-card" data-copy="1093103829"><strong>Gunpowder Central</strong><span>1093103829 コピー</span></button>
-          <div class="group-card"><strong>同済大学国豪書院 2025年入学生</strong><span>現在は新規参加を受け付けていません</span></div>
-          <button class="group-card copy-card" data-copy="959672765"><strong>同済大学国豪書院交流会</strong><span>959672765 コピー</span></button>
-          <button class="group-card copy-card" data-copy="1103021149"><strong>同済大学AIと大規模言語モデルの交流会</strong><span>1103021149 コピー</span></button>
-          <button class="group-card copy-card" data-copy="1048413641"><strong>香港理工大学の研修と交換留学サポート</strong><span>1048413641 コピー</span></button>
-          <button class="group-card copy-card" data-copy="275358079"><strong>数理モデリング大会の情報交換とチーム募集</strong><span>275358079 コピー</span></button>
-          <button class="group-card copy-card" data-copy="612716470"><strong>同済大学国豪書院の大会情報とチーム募集</strong><span>612716470 コピー</span></button>
-          <button class="group-card copy-card" data-copy="1056591162"><strong>同済大学銅陵同窓会</strong><span>1056591162 コピー</span></button>
-          <button class="group-card copy-card" data-copy="1079121860"><strong>主義主義哲学研究センター</strong><span>1079121860 コピー</span></button>
-          <button class="group-card copy-card" data-copy="956114875"><strong>XCPC集中合宿</strong><span>956114875 コピー</span></button>
-          <button class="group-card copy-card" data-copy="1059689430"><strong>同済大学未来技術学院交流会</strong><span>1059689430 コピー</span></button>
-          <button class="group-card copy-card" data-copy="812158779"><strong>同済大学の安徽省出身者会</strong><span>812158779 コピー</span></button>
-          <button class="group-card copy-card" data-icon="🤖" data-copy="984780741"><strong>済星公社 J-Star Commune</strong><span>984780741 コピー</span></button>
-          <button class="group-card copy-card" data-icon="🤖" data-copy="1101135584"><strong>同舟共済会</strong><span>1101135584 コピー</span></button>
-          <button class="group-card copy-card" data-icon="🤖" data-copy="1058537029"><strong>長江デルタ大学生交流会</strong><span>1058537029 コピー</span></button>
-          <button class="group-card copy-card" data-icon="🤖" data-copy="1031490587"><strong>銅陵の学生交流会</strong><span>1031490587 コピー</span></button>
-          <button class="group-card copy-card" data-icon="🤖" data-copy="1025032254"><strong>HTML勉強会</strong><span>1025032254 コピー</span></button>
-          <button class="group-card copy-card" data-icon="🤖" data-copy="742369846"><strong>Minecraft 喜望峰サーバー交流会</strong><span>742369846 コピー</span></button>
-          <button class="group-card copy-card" data-icon="🤖" data-copy="934139029"><strong>同済大学スポーツの会</strong><span>934139029 コピー</span></button>
-          <button class="group-card copy-card" data-icon="🤖" data-copy="972970419"><strong>ロシアとウクライナの紛争を語る会</strong><span>972970419 コピー</span></button>
-          <button class="group-card copy-card" data-icon="🤖" data-copy="567832207"><strong>OIer集中トレーニング交流会</strong><span>567832207 コピー</span></button>
-          <button class="group-card copy-card" data-icon="🎒" data-copy="1013781138"><strong>西安交通大学少年班の受験対策</strong><span>1013781138 コピー</span></button>
-          <button class="group-card copy-card" data-icon="🎒" data-copy="751079198"><strong>中国科学技術大学少年班の受験対策</strong><span>751079198 コピー</span></button>
+          <button type="button" class="group-card copy-card" data-copy="1103021149"><strong>同済大学AIと大規模言語モデルの交流会</strong><small>AI ツールやプロジェクトを語る</small><span>1103021149 コピー</span></button>
+          <button type="button" class="group-card copy-card" data-copy="612716470"><strong>同済大学国豪書院の大会情報とチーム募集</strong><small>他学科の仲間と大会に挑む</small><span>612716470 コピー</span></button>
+          <button type="button" class="group-card copy-card" data-copy="275358079"><strong>数理モデリング大会の情報交換とチーム募集</strong><small>得意分野を生かしてチームを組む</small><span>275358079 コピー</span></button>
+          <button type="button" class="group-card copy-card" data-copy="1048413641"><strong>香港理工大学の研修と交換留学サポート</strong><small>研修や交換留学の体験を共有</small><span>1048413641 コピー</span></button>
+          <button type="button" class="group-card copy-card" data-copy="1058537029"><strong>長江デルタ大学生交流会</strong><small>長江デルタの大学生とつながる</small><span>1058537029 コピー</span></button>
+          <button type="button" class="group-card copy-card" data-copy="956114875"><strong>XCPC集中合宿</strong><small>アルゴリズムや大会対策を語る</small><span>956114875 コピー</span></button>
+          <button type="button" class="group-card copy-card" data-copy="1093103829"><strong>Gunpowder Central</strong><small>私とコミュニティ運営の話をしよう</small><span>1093103829 コピー</span></button>
           <a class="group-card featured" href="https://groups.hachile.org/"><strong>すべてのコミュニティを見る</strong><span>groups.hachile.org</span></a>
         </div>
-        <button type="button" class="more" aria-expanded="false" aria-controls="group-list" hidden>全23グループを表示</button>
       </section>
 
       <section class="page-section" id="contact">
@@ -189,13 +171,6 @@
         </div>
       </section>
 
-      <section class="page-section" id="identities">
-        <div class="head"><h2>ほかの名義</h2><small>IDENTITIES</small></div>
-        <p class="lead">コミュニティやプロジェクトごとに使い分けているアカウントです。</p>
-        <div class="identity-list"><button class="identity-item copy-card" data-icon="💻" data-copy="3696952445"><span>GPDdev</span><strong>情報をもっと自由に！</strong><small>QQ 3696952445 をコピー</small></button><button class="identity-item copy-card" data-icon="🧠" data-copy="3783862560"><span>TJAI Admin</span><strong>同済大学AIと大規模言語モデルの交流会管理者</strong><small>QQ 3783862560 をコピー</small></button><button class="identity-item copy-card" data-icon="🤖" data-copy="4017722384"><span>hachile bot</span><strong>QQ公式ボット</strong><small>QQ 4017722384 をコピー</small></button><button class="identity-item copy-card" data-icon="🛡️" data-copy="2472813533"><span>小五</span><strong>コミュニティ管理ボット</strong><small>QQ 2472813533 をコピー</small></button><a class="identity-item" data-icon="❓️" href="https://id.hachile.org/"><span>？？？</span><strong>まだ公開していない名義もあります…</strong><small>id.hachile.org</small></a></div>
-        <p class="community-more">ボットのアカウント一覧はこちら <a href="https://bot.hachile.org/">bot.hachile.org</a></p>
-      </section>
-
       <section class="page-section discussion" id="discussion">
         <div class="head"><h2>お話ししませんか？</h2><small>DISCUSSION</small></div>
         <p class="lead">サイトへのご意見やプロジェクトの話、相互リンクのご相談、ご挨拶など、アカウントなしで気軽に書き込めます。ニックネームと投稿内容は公開されます。削除用のキーはこのブラウザにのみ保存されます。</p>
@@ -212,6 +187,7 @@
         </div>
       </section>
       <details class="changelog" id="changelog"><summary><span><strong>更新履歴</strong><small>HACHILE.ORG</small></span><span class="changelog-toggle">更新履歴を開く</span></summary><div class="changelog-body">
+        <div class="release"><div><strong>v2.2.9</strong><time datetime="2026-12-30">2026 / 12 / 30</time></div><div><h4>ホームで紹介する七つのコミュニティ</h4><p>左上のアイコンを 1.x 版に戻し、自己紹介に Gunpowder のアバターを追加しました。七つのコミュニティと一覧へのリンクを残し、ツールと別名義の紹介欄を削除しました。</p></div></div>
         <div class="release"><div><strong>v2.2.8</strong><time datetime="2026-12-30">2026 / 12 / 30</time></div><div><h4>作品のカバー画像の位置を調整</h4><p>横長の画面でも、上海地下鉄乗換案内と『站長』のカバーにあるタイトルがすべて見えるようになりました。</p></div></div>
         <div class="release"><div><strong>v2.2.7</strong><time datetime="2026-12-30">2026 / 12 / 30</time></div><div><h4>Hachile Tools が 8 言語に対応</h4><p>tools.hachile.org の右上で言語とライト・ダークモードを切り替えられます。上部の横長のナビゲーションを廃止しました。カテゴリーはパソコンでは左のサイドバー、スマートフォンでは左上のメニューから選べます。</p></div></div>
         <div class="release"><div><strong>v2.2.6</strong><time datetime="2026-12-30">2026 / 12 / 30</time></div><div><h4>ブログのライトモードとダークモードの背景を復元</h4><p>blog.hachile.org のトップページでは、ライトモードで湖畔の木々が、ダークモードで星空が表示されます。画像の読み込み中やテーマの切り替え時に、ほかのページのゲーム画面が透けて見える問題を修正しました。</p></div></div>
@@ -416,7 +392,7 @@
   <script type="application/json" id="featured-data">{"works":[{"href":"https://dev.hachile.org/games/last-bus/","image":"/assets/featured/last-bus.jpg","text":["ブラウザゲーム / 中国語で遊ぶ","嘉松線の最終バス","23:47、誰もいない最終バスで目を覚ます。雨はまだ降っている。電話が鳴った。"]},{"href":"https://blog.hachile.org/posts/apriltag-bridge-deflection/","image":"/assets/featured/bridge.webp","text":["実験ノート / コンピュータビジョン","AprilTagで軽量斜張橋のたわみを測る","車が通ると橋の路面はどれだけたわむのか。長さ1.6メートルの橋を作り、動画で測ってみました。"]},{"href":"https://dev.hachile.org/#metro:~:text=%E4%B8%8A%E6%B5%B7%E5%9C%B0%E9%93%81%E6%8D%A2%E4%B9%98%E6%8C%87%E5%8D%97","image":"/assets/featured/metro.svg","text":["デスクトップアプリ / 経路検索","上海地下鉄乗換ガイド","乗り換えが最少の経路から、駅数が最も少ないものを選びます。ダイクストラ法で求めた経路を路線図に表示します。"]},{"href":"https://dev.hachile.org/games/bbs-sysop/","image":"/assets/featured/bbs-sysop.png","text":["ブラウザゲーム / 運営シミュレーション","掲示板管理人 1998–2026","1998年、古いパソコンで大学の掲示板を開設。最初の利用者たちが卒業したら、アカウントは残しますか？"]},{"href":"https://blog.hachile.org/posts/cellular-automaton-lithium/","image":"/assets/featured/lithium.webp","text":["シミュレーション / 材料科学","セルオートマトンでリチウム樹枝状結晶の成長を追う","黄色いマスの列はリチウム負極です。周囲の8マスだけを見て、平らな境界からどう枝が伸びるのでしょうか。"]},{"href":"https://blog.hachile.org/posts/oxford-lawns-and-rainbows/","image":"/assets/featured/oxford.jpg","text":["写真 / 留学記","芝生と虹と、塀のない大学","オックスフォードでは、授業の前によくウルフソンカレッジの芝生を通って遠回りしました。チャーウェル川のほとりで二重の虹にも出会いました。"]}],"stories":[{"href":"https://blog.hachile.org/posts/mtr-fare-gate-ergonomics/","date":"2026-07-24","text":["人間工学","香港MTRの改札に並んだ乗客は、どの支払い方法が使えるかわかるのか？"]},{"href":"https://blog.hachile.org/posts/openloong-walking-simulation/","date":"2026-06-01","text":["ロボット工学","ヒューマノイドロボットはシミュレーションでどうバランスを保つのか？"]},{"href":"https://blog.hachile.org/posts/a-wire-a-card-and-a-key/","date":"2025-12-18","text":["キャンパス随筆","針金一本で拾い上げた食堂カードと鍵"]},{"href":"https://blog.hachile.org/posts/from-campus-bbs-to-social-feeds/","date":"2026-12-26","text":["キャンパス","私たちの大学から専用の掲示板が消えたのはなぜ？"]},{"href":"https://blog.hachile.org/posts/elevators-and-neighborhood-negotiation/","date":"2026-12-14","text":["都市生活","古い集合住宅へのエレベーター設置をめぐる住民の話し合い"]},{"href":"https://blog.hachile.org/posts/scissor-linkage-ellipsograph/","date":"2026-12-12","text":["機械設計","はさみ機構を三等分して楕円コンパスを作る"]},{"href":"https://blog.hachile.org/posts/transformer-kv-cache-experiment/","date":"2026-12-01","text":["機械学習","小型Transformerの学習とKVキャッシュの実験"]},{"href":"https://blog.hachile.org/posts/bridge-traffic-simulation/","date":"2025-11-18","text":["交通工学","0.02秒ごとに交通シミュレーションの中で何が起こるのか？"]},{"href":"https://blog.hachile.org/posts/magnetic-newtons-cradle/","date":"2025-11-24","text":["実験物理","磁力を使ったニュートンのゆりかごの実験"]},{"href":"https://blog.hachile.org/posts/mondrian-order-in-color/","date":"2026-04-07","text":["美術評論","モンドリアンの《赤、黄、青のコンポジション》に見る秩序の生まれ方"]},{"href":"https://blog.hachile.org/posts/natural-indicator-color-challenge/","date":"2025-11-28","text":["化学実験","花の色素でくじ引きの色を再現できるか？"]},{"href":"https://blog.hachile.org/posts/lean-otn-pacs/","date":"2026-12-14","text":["画像認識","輝度構造場に基づくPACSの異なる画風の画像分類（Lean OTN）"]}]}</script>
   <script type="application/json" id="ui-text">{"loading":"トピックを読み込んでいます…","empty":"まだトピックはありません。最初の投稿をしてみませんか？","unavailable":"現在、掲示板は利用できません。しばらくしてからもう一度お試しください。","preview":"ローカルプレビューでは掲示板に接続していません。","visit":"公開サイトの掲示板を開く","previewButton":"プレビューのみ","newTopic":"新しいトピックを作成","reply":"このトピックに返信","replyAction":"返信","recent":"最近のトピック","back":"トピック一覧に戻る","deleted":"削除済み","verifying":"認証画面を読み込んでいます…","retry":"認証をやり直す","widgetError":"認証画面を読み込めませんでした。","temporaryKey":"投稿しました。削除用のキーをブラウザに保存できなかったため、このページを離れたり再読み込みしたりすると、自分で投稿を削除できなくなります。","replies":"件の返信","delete":"自分の投稿を削除","confirm":"この投稿を削除しますか？","posted":"投稿しました。","removed":"削除しました。","verify":"先に認証を完了してください。","rate_limited":"投稿の間隔が短すぎます。1分後にもう一度お試しください。","verification_failed":"認証に失敗しました。もう一度お試しください。","invalid_fields":"ニックネームと本文の長さを確認してください。","not_yours":"このブラウザには、この投稿を削除するためのキーがありません。","server_error":"サーバーでエラーが発生しました。もう一度お試しください。","copied":"コピーしました","dark":"ダークモード","light":"ライトモード","collapse":"折りたたむ","section":"セクション","locate":"Enterキーで該当箇所へ移動","noResults":"見つかりませんでした。別のキーワードをお試しください。","log":"更新履歴"}</script>
   <script defer src="/assets/page-controls.js"></script>
-  <script src="/assets/app.js?v=2.2.5"></script>
+  <script src="/assets/app.js?v=2.2.9"></script>
   <script src="/assets/shanghai.js?v=2.2.5" defer></script>
   <script src="/assets/discussion.js?v=2.0.1" defer></script>
   <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"3c0896dc45254390b07fa67a037d1e5d"}'></script>

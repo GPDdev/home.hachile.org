@@ -15,7 +15,7 @@
   <link rel="alternate" hreflang="it" href="https://home.hachile.org/m/it/">
   <title>Gunpowder Central</title>
   <link rel="icon" type="image/png" href="/火药.png">
-  <link rel="stylesheet" href="/assets/home.css?v=2.2.8">
+  <link rel="stylesheet" href="/assets/home.css?v=2.2.9">
   <script>
     try {
       document.documentElement.dataset.theme = localStorage.getItem('home-theme') === 'light' ? 'light' : 'dark';
@@ -25,7 +25,7 @@
 <body id="top" class="mobile-page">
   <a class="skip" href="#main">Aller au contenu</a>
   <aside class="sidebar">
-    <a class="brand" href="#top"><span class="brand-icon"><img src="/火药.png" width="90" height="90" alt=""></span><span><b>Gunpowder Central</b><small>home.hachile.org</small></span></a>
+    <a class="brand" href="#top"><img class="brand-icon" src="/icon.png" width="43" height="43" alt=""><span><b>Gunpowder Central</b><small>home.hachile.org</small></span></a>
     <nav class="side-nav" aria-label="Navigation principale">
       <a href="#top" aria-current="location"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10 12 3l9 7v10H15v-7H9v7H3Z"/></svg>Accueil</a>
       <a href="#featured"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2 22 7v10l-10 5-10-5V7z M2 7l10 5 10-5M12 12v10M7 4.5 17 9.5"/></svg>Projets</a>
@@ -94,7 +94,11 @@
         <div class="head"><h2>À propos de moi</h2><small>ABOUT ME</small></div>
         <div class="intro-panel">
           <div>
-            <h3>Dans ma petite ville, j’enchaînais les exercices et les concours d’informatique (OIer).<br>Aujourd’hui, j’explore la robotique et l’IA incarnée.</h3><p>Au lycée, j’ai choisi la physique, la chimie et la biologie, avec un faible pour la politique, l’histoire et la géographie. Aujourd’hui, j’étudie la robotique à l’université Tongji et j’explore l’IA incarnée et les modèles du monde. J’utilise le pseudo Gunpowder et cet avatar depuis 2020. J’ai aussi plus d’une dizaine d’autres identités en ligne, aujourd’hui réunies sur Hachile.</p>
+            <div class="intro-title">
+              <img class="profile-avatar" src="/火药.png" width="96" height="96" loading="lazy" alt="Gunpowder">
+              <h3>Dans ma petite ville, j’enchaînais les exercices et les concours d’informatique (OIer).<br>Aujourd’hui, j’explore la robotique et l’IA incarnée.</h3>
+            </div>
+            <p>Au lycée, j’ai choisi la physique, la chimie et la biologie, avec un faible pour la politique, l’histoire et la géographie. Aujourd’hui, j’étudie la robotique à l’université Tongji et j’explore l’IA incarnée et les modèles du monde. J’utilise le pseudo Gunpowder et cet avatar depuis 2020. J’ai aussi plus d’une dizaine d’autres identités en ligne, aujourd’hui réunies sur Hachile.</p>
             <div class="subsection" id="interests"><h3>Centres d’intérêt <small>INTERESTS</small></h3><p>J’aime l’histoire, l’actualité politique et la géographie humaine.</p><p>Je joue parfois à des jeux de rythme, à des jeux de Paradox et à des jeux .io.</p><p>Je m’intéresse aussi aux questions militaires, à l’urbanisme, à la philosophie, au transport ferroviaire, au dessin numérique et à la composition musicale.</p></div>
           </div>
           <ol class="journey">
@@ -121,43 +125,21 @@
           <a href="https://tools.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16v12H4zM9 8V4h6v4M4 12h16M10 12v2h4v-2"/></svg><strong>Tools</strong><small>Outils en ligne du quotidien</small><span>tools.hachile.org</span></a>
           <a href="https://site.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6v5H9zM3 16h6v5H3zM15 16h6v5h-6zM12 8v4M6 16v-4h12v4"/></svg><strong>Site</strong><small>Annuaire et mises à jour</small><span>site.hachile.org</span></a>
         </div></div>
-        <div class="subsection" id="my-projects"><h3>Communautés et outils <small>PROJECTS & TOOLS</small></h3><div class="resource-list">
-          <a href="https://ghc.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5zM6 11v6q6 5 12 0v-6M22 9v8"/></svg><strong>GHC</strong><span>Site du Guohao College</span><small>ghc.hachile.org</small></a>
-          <a href="https://iasrcloud.streamlit.app/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 12l8-8M14 3a9 9 0 1 0 7 7M12 7a5 5 0 1 0 5 5"/></svg><strong>IASR Cloud</strong><span>Version web du système intégré de reconnaissance de la situation aérienne</span><small>iasrcloud.streamlit.app</small></a>
-          <a href="https://news.hachile.org/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h14v15q0 2 2 2H5q-2 0-2-2zM17 9h4v10q0 2-2 2M7 8h6M7 12h6M7 16h3"/></svg><strong>HACH News</strong><span>Revue matinale de l’IA et quotidien HACH</span><small>news.hachile.org</small></a>
-        </div></div>
       </section>
 
       <section class="page-section" id="groups-school">
         <div class="head"><h2>Mes communautés</h2><small>COMMUNITIES</small></div>
         <p class="lead">J’ai créé et j’anime plus de 100 communautés en ligne. Elles touchent plus de 10 000 étudiants et plus de 100 000 personnes sur Internet.</p>
         <div class="group-grid" id="group-list">
-          <button class="group-card copy-card" data-copy="1093103829"><strong>Gunpowder Central</strong><span>1093103829 Copier</span></button>
-          <div class="group-card"><strong>Guohao College de Tongji, promo 2025</strong><span>Inscriptions fermées pour le moment</span></div>
-          <button class="group-card copy-card" data-copy="959672765"><strong>Amicale du Guohao College de Tongji</strong><span>959672765 Copier</span></button>
-          <button class="group-card copy-card" data-copy="1103021149"><strong>IA et grands modèles de langage à Tongji</strong><span>1103021149 Copier</span></button>
-          <button class="group-card copy-card" data-copy="1048413641"><strong>Entraide pour les séjours d’études à Hong Kong PolyU</strong><span>1048413641 Copier</span></button>
-          <button class="group-card copy-card" data-copy="275358079"><strong>Concours de modélisation mathématique et recherche d’équipiers</strong><span>275358079 Copier</span></button>
-          <button class="group-card copy-card" data-copy="612716470"><strong>Concours et équipes du Guohao College de Tongji</strong><span>612716470 Copier</span></button>
-          <button class="group-card copy-card" data-copy="1056591162"><strong>Anciens de Tongji à Tongling</strong><span>1056591162 Copier</span></button>
-          <button class="group-card copy-card" data-copy="1079121860"><strong>Centre de philosophie Zhuyi Zhuyi</strong><span>1079121860 Copier</span></button>
-          <button class="group-card copy-card" data-copy="956114875"><strong>Stage de préparation XCPC</strong><span>956114875 Copier</span></button>
-          <button class="group-card copy-card" data-copy="1059689430"><strong>École des technologies du futur de Tongji</strong><span>1059689430 Copier</span></button>
-          <button class="group-card copy-card" data-copy="812158779"><strong>Étudiants de Tongji originaires de l’Anhui</strong><span>812158779 Copier</span></button>
-          <button class="group-card copy-card" data-icon="🤖" data-copy="984780741"><strong>Jixing – J-Star Commune</strong><span>984780741 Copier</span></button>
-          <button class="group-card copy-card" data-icon="🤖" data-copy="1101135584"><strong>Association Tongzhou Gongji</strong><span>1101135584 Copier</span></button>
-          <button class="group-card copy-card" data-icon="🤖" data-copy="1058537029"><strong>Étudiants du delta du Yangtsé</strong><span>1058537029 Copier</span></button>
-          <button class="group-card copy-card" data-icon="🤖" data-copy="1031490587"><strong>Élèves et étudiants de Tongling</strong><span>1031490587 Copier</span></button>
-          <button class="group-card copy-card" data-icon="🤖" data-copy="1025032254"><strong>Apprendre le HTML</strong><span>1025032254 Copier</span></button>
-          <button class="group-card copy-card" data-icon="🤖" data-copy="742369846"><strong>Serveur Minecraft du Cap de Bonne-Espérance</strong><span>742369846 Copier</span></button>
-          <button class="group-card copy-card" data-icon="🤖" data-copy="934139029"><strong>Sport à Tongji</strong><span>934139029 Copier</span></button>
-          <button class="group-card copy-card" data-icon="🤖" data-copy="972970419"><strong>Discussions sur le conflit russo-ukrainien</strong><span>972970419 Copier</span></button>
-          <button class="group-card copy-card" data-icon="🤖" data-copy="567832207"><strong>Entraînement aux olympiades d’informatique (OIer)</strong><span>567832207 Copier</span></button>
-          <button class="group-card copy-card" data-icon="🎒" data-copy="1013781138"><strong>Préparation au programme jeunes talents de l’université Jiaotong de Xi’an</strong><span>1013781138 Copier</span></button>
-          <button class="group-card copy-card" data-icon="🎒" data-copy="751079198"><strong>Préparation au programme jeunes talents de l’USTC</strong><span>751079198 Copier</span></button>
+          <button type="button" class="group-card copy-card" data-copy="1103021149"><strong>IA et grands modèles de langage à Tongji</strong><small>Parler d’outils et de projets d’IA</small><span>1103021149 Copier</span></button>
+          <button type="button" class="group-card copy-card" data-copy="612716470"><strong>Concours et équipes du Guohao College de Tongji</strong><small>Trouver des coéquipiers d’autres filières</small><span>612716470 Copier</span></button>
+          <button type="button" class="group-card copy-card" data-copy="275358079"><strong>Concours de modélisation mathématique et recherche d’équipiers</strong><small>Réunir des talents pour la modélisation</small><span>275358079 Copier</span></button>
+          <button type="button" class="group-card copy-card" data-copy="1048413641"><strong>Entraide pour les séjours d’études à Hong Kong PolyU</strong><small>Échanger sur les séjours d’études</small><span>1048413641 Copier</span></button>
+          <button type="button" class="group-card copy-card" data-copy="1058537029"><strong>Étudiants du delta du Yangtsé</strong><small>Rencontrer des étudiants du delta du Yangtsé</small><span>1058537029 Copier</span></button>
+          <button type="button" class="group-card copy-card" data-copy="956114875"><strong>Stage de préparation XCPC</strong><small>Parler d’algorithmes et préparer les concours</small><span>956114875 Copier</span></button>
+          <button type="button" class="group-card copy-card" data-copy="1093103829"><strong>Gunpowder Central</strong><small>Discuter avec moi de gestion de communauté</small><span>1093103829 Copier</span></button>
           <a class="group-card featured" href="https://groups.hachile.org/"><strong>Voir toutes les communautés</strong><span>groups.hachile.org</span></a>
         </div>
-        <button type="button" class="more" aria-expanded="false" aria-controls="group-list" hidden>Afficher les 23 groupes</button>
       </section>
 
       <section class="page-section" id="contact">
@@ -189,13 +171,6 @@
         </div>
       </section>
 
-      <section class="page-section" id="identities">
-        <div class="head"><h2>Autres identités</h2><small>IDENTITIES</small></div>
-        <p class="lead">Mes autres comptes, selon les communautés et les projets.</p>
-        <div class="identity-list"><button class="identity-item copy-card" data-icon="💻" data-copy="3696952445"><span>GPDdev</span><strong>Faisons circuler l’information !</strong><small>QQ 3696952445 — Copier</small></button><button class="identity-item copy-card" data-icon="🧠" data-copy="3783862560"><span>TJAI Admin</span><strong>Admin du groupe de Tongji sur l’IA et les grands modèles de langage</strong><small>QQ 3783862560 — Copier</small></button><button class="identity-item copy-card" data-icon="🤖" data-copy="4017722384"><span>hachile bot</span><strong>Bot officiel de QQ</strong><small>QQ 4017722384 — Copier</small></button><button class="identity-item copy-card" data-icon="🛡️" data-copy="2472813533"><span>Xiao Wu</span><strong>Bot de gestion des communautés</strong><small>QQ 2472813533 — Copier</small></button><a class="identity-item" data-icon="❓️" href="https://id.hachile.org/"><span>？？？</span><strong>D’autres identités restent à découvrir…</strong><small>id.hachile.org</small></a></div>
-        <p class="community-more">Retrouve les comptes des bots sur <a href="https://bot.hachile.org/">bot.hachile.org</a></p>
-      </section>
-
       <section class="page-section discussion" id="discussion">
         <div class="head"><h2>On discute ?</h2><small>DISCUSSION</small></div>
         <p class="lead">Une suggestion pour le site, un projet à discuter, un échange de liens ou juste un bonjour ? Tu peux écrire ici sans créer de compte. Ton pseudo et ton message seront publics. Ta clé de suppression sera conservée uniquement dans ce navigateur.</p>
@@ -212,6 +187,7 @@
         </div>
       </section>
       <details class="changelog" id="changelog"><summary><span><strong>Journal des mises à jour</strong><small>HACHILE.ORG</small></span><span class="changelog-toggle">Afficher le journal des mises à jour</span></summary><div class="changelog-body">
+        <div class="release"><div><strong>v2.2.9</strong><time datetime="2026-12-30">2026 / 12 / 30</time></div><div><h4>Sept communautés à découvrir sur l’accueil</h4><p>L’icône de la version 1.x revient en haut à gauche et mon avatar Gunpowder rejoint ma présentation. L’accueil présente sept communautés et un lien vers l’annuaire. Les rubriques consacrées aux projets et outils et aux autres identités ont été retirées.</p></div></div>
         <div class="release"><div><strong>v2.2.8</strong><time datetime="2026-12-30">2026 / 12 / 30</time></div><div><h4>Recadrage des images de couverture</h4><p>Sur grand écran, les titres de Shanghai Metro Planner et de BBS Sysop apparaissent désormais en entier sur les couvertures.</p></div></div>
         <div class="release"><div><strong>v2.2.7</strong><time datetime="2026-12-30">2026 / 12 / 30</time></div><div><h4>Hachile Tools en huit langues</h4><p>Sur tools.hachile.org, choisissez la langue et le mode clair ou sombre en haut à droite. La barre de navigation horizontale a disparu. Retrouvez les catégories dans la barre latérale gauche sur ordinateur ou dans le menu en haut à gauche sur mobile.</p></div></div>
         <div class="release"><div><strong>v2.2.6</strong><time datetime="2026-12-30">2026 / 12 / 30</time></div><div><h4>Retour des fonds clair et sombre sur le blog</h4><p>Sur la page d’accueil de blog.hachile.org, le mode clair affiche les arbres au bord du lac et le mode sombre un ciel étoilé. La scène de jeu des autres pages n’apparaît plus pendant le chargement des images ou le changement de thème.</p></div></div>
@@ -416,7 +392,7 @@
   <script type="application/json" id="featured-data">{"works":[{"href":"https://dev.hachile.org/games/last-bus/","image":"/assets/featured/last-bus.jpg","text":["Jeu par navigateur / Jouer en chinois","Le dernier bus de la ligne Jiasong","Il est 23 h 47. Tu te réveilles seul dans le dernier bus. Il pleut toujours. Le téléphone sonne."]},{"href":"https://blog.hachile.org/posts/apriltag-bridge-deflection/","image":"/assets/featured/bridge.webp","text":["Carnet de labo / Vision par ordinateur","Mesurer la flèche d’un pont à haubans léger avec AprilTag","De combien le tablier s’abaisse-t-il au passage d’un véhicule ? Pour le savoir, nous avons construit un pont de 1,6 m et mesuré sa déformation sur vidéo."]},{"href":"https://dev.hachile.org/#metro:~:text=%E4%B8%8A%E6%B5%B7%E5%9C%B0%E9%93%81%E6%8D%A2%E4%B9%98%E6%8C%87%E5%8D%97","image":"/assets/featured/metro.svg","text":["Application de bureau / Itinéraires","Métro de Shanghai","Le moins de correspondances possible, puis le moins de stations. L’algorithme de Dijkstra trouve le trajet à tracer sur le plan."]},{"href":"https://dev.hachile.org/games/bbs-sysop/","image":"/assets/featured/bbs-sysop.png","text":["Jeu en ligne / Simulation en chinois","BBS Sysop 1998–2026","En 1998, tu ouvres un forum universitaire sur un vieux PC. Tes premiers membres obtiennent leur diplôme. Gardes-tu leurs comptes ?"]},{"href":"https://blog.hachile.org/posts/cellular-automaton-lithium/","image":"/assets/featured/lithium.webp","text":["Simulation / Science des matériaux","Dendrites de lithium et automates cellulaires","Une rangée de cases jaunes représente l’anode de lithium. Chaque case ne voit que ses huit voisines. Comment les branches se forment-elles ?"]},{"href":"https://blog.hachile.org/posts/oxford-lawns-and-rainbows/","image":"/assets/featured/oxford.jpg","text":["Photographie / Carnet de voyage","Pelouses, arcs-en-ciel et université sans murs","À Oxford, je passais souvent par les pelouses de Wolfson College avant les cours. Un après-midi, j’ai vu un double arc-en-ciel au-dessus de la Cherwell."]}],"stories":[{"href":"https://blog.hachile.org/posts/mtr-fare-gate-ergonomics/","date":"2026-07-24","text":["Ergonomie","Aux portillons du métro de Hong Kong, les voyageurs savent-ils quels moyens de paiement sont acceptés ?"]},{"href":"https://blog.hachile.org/posts/openloong-walking-simulation/","date":"2026-06-01","text":["Robotique","Comment un robot humanoïde garde-t-il l’équilibre en simulation ?"]},{"href":"https://blog.hachile.org/posts/a-wire-a-card-and-a-key/","date":"2025-12-18","text":["Vie étudiante","Une carte de cantine et des clés repêchées avec un fil de fer"]},{"href":"https://blog.hachile.org/posts/from-campus-bbs-to-social-feeds/","date":"2026-12-26","text":["Vie étudiante","Pourquoi notre université n’a-t-elle plus son propre forum ?"]},{"href":"https://blog.hachile.org/posts/elevators-and-neighborhood-negotiation/","date":"2026-12-14","text":["Vie urbaine","Installer un ascenseur dans un immeuble ancien, un compromis entre voisins"]},{"href":"https://blog.hachile.org/posts/scissor-linkage-ellipsograph/","date":"2026-12-12","text":["Mécanique","Construire un ellipsographe à ciseaux divisés en trois parties égales"]},{"href":"https://blog.hachile.org/posts/transformer-kv-cache-experiment/","date":"2026-12-01","text":["Apprentissage","Entraîner un petit Transformer et tester son cache KV"]},{"href":"https://blog.hachile.org/posts/bridge-traffic-simulation/","date":"2025-11-18","text":["Transports","Que se passe-t-il toutes les 0,02 seconde dans une simulation de trafic ?"]},{"href":"https://blog.hachile.org/posts/magnetic-newtons-cradle/","date":"2025-11-24","text":["Physique","Expériences avec un pendule de Newton magnétique"]},{"href":"https://blog.hachile.org/posts/mondrian-order-in-color/","date":"2026-04-07","text":["Critique d’art","La naissance de l’ordre dans la Composition en rouge, jaune et bleu de Mondrian"]},{"href":"https://blog.hachile.org/posts/natural-indicator-color-challenge/","date":"2025-11-28","text":["Chimie","Reproduire une couleur tirée au sort avec des pigments de fleurs"]},{"href":"https://blog.hachile.org/posts/lean-otn-pacs/","date":"2026-12-14","text":["Vision par ordinateur","Lean OTN et les champs de structure de luminance pour classer les images de PACS"]}]}</script>
   <script type="application/json" id="ui-text">{"loading":"Chargement des discussions…","empty":"Aucun sujet pour le moment. Lance la première discussion !","unavailable":"Le forum est temporairement indisponible. Réessaie plus tard.","preview":"L’aperçu local n’est pas connecté au forum.","visit":"Ouvrir le forum en ligne","previewButton":"Aperçu uniquement","newTopic":"Nouveau sujet","reply":"Répondre à ce sujet","replyAction":"Répondre","recent":"Discussions récentes","back":"Tous les sujets","deleted":"Supprimé","verifying":"Chargement de la vérification…","retry":"Relancer la vérification","widgetError":"Impossible de charger la vérification.","temporaryKey":"Message publié. Le navigateur n’a pas pu enregistrer la clé de suppression. Si tu quittes ou actualises la page, tu ne pourras plus supprimer ce message toi-même.","replies":"réponses","delete":"Supprimer mon message","confirm":"Supprimer ce message ?","posted":"Message publié.","removed":"Message supprimé.","verify":"Termine d’abord la vérification.","rate_limited":"Tu publies trop vite. Réessaie dans une minute.","verification_failed":"Échec de la vérification. Réessaie.","invalid_fields":"Vérifie la longueur de ton pseudo et de ton message.","not_yours":"Ce navigateur ne possède pas la clé de suppression de ce message.","server_error":"Erreur temporaire du serveur. Réessaie.","copied":"Copié","dark":"Mode sombre","light":"Mode clair","collapse":"Réduire","section":"Rubrique","locate":"Appuie sur Entrée pour afficher le résultat dans la page","noResults":"Aucun résultat. Essaie un autre mot-clé.","log":"Journal des mises à jour"}</script>
   <script defer src="/assets/page-controls.js"></script>
-  <script src="/assets/app.js?v=2.2.5"></script>
+  <script src="/assets/app.js?v=2.2.9"></script>
   <script src="/assets/shanghai.js?v=2.2.5" defer></script>
   <script src="/assets/discussion.js?v=2.0.1" defer></script>
   <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"3c0896dc45254390b07fa67a037d1e5d"}'></script>

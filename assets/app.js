@@ -136,13 +136,12 @@
   window.addEventListener('scroll', updateNav, { passive: true });
   window.addEventListener('resize', updateNav);
 
-  // Collapse lists only after JS is ready. The full directory link always stays visible.
+  // Keep every social profile accessible when scripts are disabled.
   const toggles = new Map();
   for (const toggle of document.querySelectorAll('.more')) {
     const list = document.getElementById(toggle.getAttribute('aria-controls'));
     const firstLabel = toggle.textContent;
-    const count = list.id === 'group-list' ? 7 : 8;
-    const extras = [...list.children].slice(count).filter(row => !row.classList.contains('featured'));
+    const extras = [...list.children].slice(8);
     function expand(open) {
       for (const item of extras) item.hidden = !open;
       toggle.textContent = open ? labels.collapse : firstLabel;
@@ -167,11 +166,11 @@
     const status = dialog.querySelector('p');
     const entries = [];
     // Index only the public items displayed on this page, never discussion text or drafts.
-    const selector = 'section[id], .works a, .stories a, .site-recs a, .site-grid a, .resource-list a, .group-card, .contact-card, .social-grid > *, .identity-item, .terminal, .changelog';
+    const selector = 'section[id], .works a, .stories a, .site-recs a, .site-grid a, .group-card, .contact-card, .social-grid > *, .terminal, .changelog';
     for (const target of document.querySelectorAll(selector)) {
       const heading = target.closest('section')?.querySelector('h2')?.textContent;
       const section = target.matches('section');
-      const title = section ? heading : target.querySelector('h3, strong, .identity-item span')?.textContent;
+      const title = section ? heading : target.querySelector('h3, strong')?.textContent;
       let label = target.id === 'changelog' ? labels.log : title || target.textContent.trim();
       if (target.matches('.contact-card')) label = target.querySelector('span').textContent + '  ' + label;
       const value = target.dataset.copy || '';
@@ -284,8 +283,8 @@
 
   document.querySelectorAll(
     '.head, .intro-panel, .stories a, .subsection > h3, ' +
-    '.site-recs > a, .site-grid > a, .resource-list > a, .group-grid > *, .contact-grid > *, ' +
-    '.social-grid > *, .identity-list > *, .discussion > .lead, ' +
+    '.site-recs > a, .site-grid > a, .group-grid > *, .contact-grid > *, ' +
+    '.social-grid > *, .discussion > .lead, ' +
     '.discussion-grid, .changelog'
   ).forEach((element) => observer.observe(element));
 
