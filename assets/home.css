@@ -200,9 +200,10 @@ button.group-card span { margin-top: auto; color: var(--mint); }
 #discussion-archive summary { width: fit-content; color: var(--sub); cursor: pointer; font-size: 14px; padding-block: 6px; }
 #discussion-archive summary:is(:hover,:focus-visible) { color: var(--mint); }
 #discussion-archive[open] summary { margin-bottom: 8px; }
-.thread-open { display: block; width: 100%; text-align: left; font-weight: 600; }
+.thread-open { color: var(--mint); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.discussion-replies { margin: 11px 16px 0 0; font-size: 14px; }
 .thread-meta { display: block; margin-top: 5px; color: var(--muted); font-size: 13px; }
-.thread-card p,.message-card p { margin-top: 6px; color: var(--sub); white-space: pre-wrap; }
+.message-card p { margin-top: 6px; color: var(--sub); white-space: pre-wrap; }
 .discussion-delete { margin-top: 11px; }
 .discussion-back { margin-bottom: 15px; }
 .toast { position: fixed; left: 50%; bottom: 20px; z-index: 60; transform: translate(-50%,12px); padding: 10px 15px; border: 1px solid #557e71; border-radius: 7px; background: #182823; color: #e5fff5; opacity: 0; pointer-events: none; transition: opacity .2s,transform .2s; font-size: 14px; box-shadow: 0 12px 30px #0008; }

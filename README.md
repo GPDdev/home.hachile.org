@@ -1,6 +1,6 @@
 # Gunpowder Central
 
-<div align="center"><img alt="Tests: Node test suite" src="https://img.shields.io/badge/tests-node%20test-blue"><img alt="License: Apache 2.0" src="https://img.shields.io/badge/license-Apache--2.0-green"><img alt="Version: 2.4.3" src="https://img.shields.io/badge/version-2.4.3-lightgrey"><img alt="Language: HTML and JavaScript" src="https://img.shields.io/badge/language-HTML%20%2F%20JavaScript-orange"></div>
+<div align="center"><img alt="Tests: Node test suite" src="https://img.shields.io/badge/tests-node%20test-blue"><img alt="License: Apache 2.0" src="https://img.shields.io/badge/license-Apache--2.0-green"><img alt="Version: 2.4.4" src="https://img.shields.io/badge/version-2.4.4-lightgrey"><img alt="Language: HTML and JavaScript" src="https://img.shields.io/badge/language-HTML%20%2F%20JavaScript-orange"></div>
 
 [访问网站](https://home.hachile.org/)
 
@@ -15,7 +15,7 @@
 
 ## 介绍
 
-`home.hachile.org` 的八语个人主页，汇集个人介绍、常用站点、社群、联系方式和 [Status 更新日志入口](https://status.hachile.org/#changelog)。静态页面由 GitHub Pages 托管。新留言和回复在 [Hachile Forum](https://forum.hachile.org/#/board/home) 发布，旧留言仍由 Home 原有的 Cloudflare Worker 和 D1 数据库提供。
+`home.hachile.org` 的八语个人主页，汇集个人介绍、常用站点、社群、联系方式和 [Status 更新日志入口](https://status.hachile.org/#changelog)。静态页面由 GitHub Pages 托管。新留言和回复在 [Hachile Forum](https://forum.hachile.org/#/board/home) 发布，原有的公开留言也已迁入论坛。
 
 左上角使用 1.x 版的 `icon.png`，自我介绍中的头像来自 `火药.png`。从自我介绍打开 [Hachile ID](https://id.hachile.org/) 可以查看五张身份卡，链接沿用主页的语言。主页展示七个社群，点击卡片可复制群号。完整名单见 [社群目录](https://groups.hachile.org/)。
 
@@ -79,7 +79,7 @@ node tools/build-en.mjs
 
 线上主页在接近留言区时，从 [Forum API](https://forum-api.hachile.org/api/threads?board=home&sort=new&limit=3&exclude=system) 读取最近三条非站务留言。点击主题可查看详情和回复，点「写留言」可发新帖。加载失败时仍可直接进入论坛。
 
-展开「旧留言」后才读取原有讨论区。发布旧帖时保存在原浏览器的删除凭证只发送给 `home-api.hachile.org`，不会传给论坛。请保留旧 Worker 和数据库，部署说明见 [worker/README.md](worker/README.md)。请勿将密钥提交到仓库。
+[旧留言管理](https://home.hachile.org/#discussion-archive) 按需读取原讨论区的主题和回复。公开主题的标题指向论坛中同一 UUID 的帖子，已删除的主题没有链接。原作者可用发布时的浏览器删除自己的内容，数据库同步移除对应的论坛内容，主页随即刷新最新三条留言。发布旧帖时保存在原浏览器的删除凭证只发送给 `home-api.hachile.org`，不会传给论坛。请保留旧 Worker 和数据库，部署说明见 [worker/README.md](worker/README.md)。请勿将密钥提交到仓库。
 
 ## 参与贡献
 

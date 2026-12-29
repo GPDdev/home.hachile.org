@@ -34,28 +34,34 @@
     return data;
   }
 
-  function preview(message) {
-    const link = node('a', 'forum-preview');
+  function forumLink(message, className) {
+    const link = node('a', className);
     link.href = forum + '#/thread/' + encodeURIComponent(message.id);
+    return link;
+  }
+  function preview(message) {
+    const link = forumLink(message, 'forum-preview');
     const content = Array.from(message.body || '');
     const excerpt = content.length > 150 ? content.slice(0, 150).join('') + '…' : message.body;
     link.append(node('strong', '', message.title), node('p', '', excerpt), meta(message, true));
     return link;
   }
 
+  let recentRequest = 0;
   async function loadRecent() {
-    if (retry.disabled) return;
+    const requestId = ++recentRequest;
     retry.disabled = true;
     recentStatus.textContent = labels.loading;
     try {
       const data = await request('https://forum-api.hachile.org/api/threads?board=home&sort=new&limit=3&exclude=system');
-      const threads = data.threads.filter(thread => !thread.hidden && !thread.system && !thread.isSystem).slice(0, 3);
+      if (requestId !== recentRequest) return;
+      const threads = data.threads.filter(thread => !thread.deleted && !thread.hidden && !thread.system && !thread.isSystem).slice(0, 3);
       recent.replaceChildren(...threads.map(preview));
       recentStatus.textContent = threads.length ? '' : labels.empty;
     } catch {
-      recentStatus.textContent = labels.unavailable;
+      if (requestId === recentRequest) recentStatus.textContent = labels.unavailable;
     } finally {
-      retry.disabled = false;
+      if (requestId === recentRequest) retry.disabled = false;
     }
   }
 
@@ -67,15 +73,19 @@
   }
   function archivedMessage(message, summary, owned) {
     const card = node('article', message.parentId ? 'message-card' : 'thread-card');
-    if (summary) {
-      const open = node('button', 'thread-open', message.hidden ? labels.deleted : message.title);
+    if (!message.parentId && !message.hidden) {
+      const title = forumLink(message, 'thread-open');
+      title.textContent = message.title;
+      card.append(title);
+    }
+    card.append(meta(message, false));
+    if (message.parentId && !message.hidden) card.append(node('p', '', message.body));
+    if (summary && message.replyCount) {
+      const open = node('button', 'discussion-replies', labels.oldReplies + ' (' + message.replyCount + ')');
       open.type = 'button';
       open.addEventListener('click', () => loadArchive(message.id, true));
       card.append(open);
-    } else if (!message.parentId) {
-      card.append(node('strong', '', message.hidden ? labels.deleted : message.title));
     }
-    card.append(meta(message, summary), node('p', '', message.hidden ? labels.deleted : message.body));
     if (!message.hidden && owned[message.id]) {
       const remove = node('button', 'discussion-delete', labels.delete);
       remove.type = 'button';
@@ -100,10 +110,11 @@
         board.replaceChildren(back, archivedMessage(thread, false, owned),
           ...replies.map(item => archivedMessage(item, false, owned)));
       } else {
-        board.replaceChildren(...threads.map(item => archivedMessage(item, true, owned)));
+        const visible = threads.filter(item => !item.hidden || item.replyCount);
+        board.replaceChildren(...visible.map(item => archivedMessage(item, true, owned)));
       }
       selected = id;
-      boardStatus.textContent = !id && !threads.length ? labels.archiveEmpty : '';
+      boardStatus.textContent = board.childElementCount ? '' : labels.archiveEmpty;
       if (navigate) archive.scrollIntoView({ block: 'start' });
     } catch {
       boardStatus.textContent = labels.unavailable;
@@ -123,6 +134,8 @@
       delete owned[id];
       try { localStorage.setItem('home-discussion-owned', JSON.stringify(owned)); } catch {}
       board.replaceChildren();
+      recent.replaceChildren();
+      loadRecent();
     } catch (error) {
       boardStatus.textContent = error.message === 'not_yours' ? labels.not_yours : labels.unavailable;
       return;
@@ -132,10 +145,18 @@
     loadArchive(selected);
   }
 
+  function openArchive() {
+    if (location.hash !== '#discussion-archive') return;
+    archive.open = true;
+    archive.scrollIntoView({ block: 'start' });
+  }
+  window.addEventListener('hashchange', openArchive);
+  openArchive();
+
   if (location.origin !== 'https://home.hachile.org') {
     recentStatus.textContent = labels.preview;
     const visit = node('a', '', labels.visit);
-    visit.href = 'https://home.hachile.org' + location.pathname.replace(/index\.html$/, '') + '#discussion';
+    visit.href = 'https://home.hachile.org' + location.pathname.replace(/index\.html$/, '') + '#discussion-archive';
     boardStatus.replaceChildren(visit);
     refresh.hidden = retry.hidden = true;
     return;
