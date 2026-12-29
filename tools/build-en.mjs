@@ -584,6 +584,9 @@ const en = { ...translations, ...englishLabels, ...englishUI,
   "和我聊聊社群运营": "Talk community management with me",
   "主页精选七个社群": "Seven communities on Home",
   "左上角恢复 1.x 版图标，自我介绍加入 Gunpowder 头像。主页保留七个社群和完整目录入口，移除「社群与工具」和「其他身份」栏目。": "The 1.x icon is back in the top left, and the Gunpowder avatar now sits in About me. Home highlights seven communities and links to the full directory. The Projects and tools and Other identities sections have been removed.",
+  "在 Status 查看更新日志": "View changelog on Status",
+  "主页显示版本号与更新日志入口": "Version and changelog link on Home",
+  "个人主页底部保留当前版本号，点击即可在 Status 查看完整更新日志。": "The bottom of Home shows the current version and links to the full changelog on Status.",
   '更新日志': 'Changelog',
   '搜索本站': 'Search',
   '切换语言': 'Change language',
@@ -616,6 +619,9 @@ const en = { ...translations, ...englishLabels, ...englishUI,
 const release = /<div class="release"><div><strong>([^<]+)<\/strong>(.*?)<h4>(.*?)<\/h4><p>(.*?)<\/p><\/div><\/div>/g;
 const versions = new Set([...source.matchAll(release)].map(row => row[1]));
 if (versions.size !== source.split('class="release"').length - 1) throw Error('Check duplicate or malformed releases');
+
+const latestVersion = versions.values().next().value;
+if (!/^v\d+\.\d+(?:\.\d+)?$/.test(latestVersion)) throw Error("Missing latest release");
 
 for (const [code, lang] of languages) {
   const dictionary = !code ? {} : code === 'en' ? en : json(code);
@@ -655,6 +661,7 @@ for (const [code, lang] of languages) {
         const value = t(raw === 'Changelog' ? '更新日志' : raw);
         return '>' + inner.replace(raw, () => escape(value)) + '<';
       })).join('')
+    .replace(/<strong class="current-version">[^<]*<\/strong>/, '<strong class="current-version">' + latestVersion + '</strong>')
     .replace('<html lang="zh-CN">', '<html lang="' + lang + '">')
     .replace('<!-- ui -->', () => featureData(code) + '<script type="application/json" id="ui-text">' + JSON.stringify(ui).replaceAll('<', '\\u003c') + '</script>');
   for (const mobile of [false, true]) {

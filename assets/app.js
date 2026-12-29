@@ -113,11 +113,6 @@
 
   const navItems = [...document.querySelectorAll('.side-nav a')];
   const sections = navItems.map(item => document.querySelector(item.hash));
-  function syncFragment() {
-    if (location.hash === '#changelog') document.getElementById('changelog').open = true;
-  }
-  syncFragment();
-  window.addEventListener('hashchange', syncFragment);
 
   let current;
   function updateNav() {
@@ -176,7 +171,7 @@
       const value = target.dataset.copy || '';
       const category = section ? labels.section : heading || 'Home';
       const text = [label, category, value, target.hostname];
-      if (!section && target.id !== 'changelog') text.push(target.textContent);
+      if (!section) text.push(target.textContent);
       entries.push({ target, label, category, text: text.join(' ').toLowerCase() });
     }
     function renderResults() {
@@ -196,11 +191,9 @@
         item.addEventListener('click', () => {
           dialog.close();
           if (target.hidden) toggles.get(target.parentElement)?.(true);
-          if (target.id === 'changelog') target.open = true;
           const anchor = target.id || target.closest('section')?.id || 'top';
           if (anchor && location.hash !== '#' + anchor) {
             history.replaceState(history.state, '', '#' + anchor);
-            syncFragment();
           }
           if (target.tabIndex < 0) target.tabIndex = -1;
           target.focus({ preventScroll: true });

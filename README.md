@@ -1,6 +1,6 @@
 # Gunpowder Central
 
-<div align="center"><img alt="Tests: Node test suite" src="https://img.shields.io/badge/tests-node%20test-blue"><img alt="License: Apache 2.0" src="https://img.shields.io/badge/license-Apache--2.0-green"><img alt="Version: 2.2.9" src="https://img.shields.io/badge/version-2.2.9-lightgrey"><img alt="Language: HTML and JavaScript" src="https://img.shields.io/badge/language-HTML%20%2F%20JavaScript-orange"></div>
+<div align="center"><img alt="Tests: Node test suite" src="https://img.shields.io/badge/tests-node%20test-blue"><img alt="License: Apache 2.0" src="https://img.shields.io/badge/license-Apache--2.0-green"><img alt="Version: 2.2.10" src="https://img.shields.io/badge/version-2.2.10-lightgrey"><img alt="Language: HTML and JavaScript" src="https://img.shields.io/badge/language-HTML%20%2F%20JavaScript-orange"></div>
 
 [访问网站](https://home.hachile.org/)
 
@@ -15,7 +15,7 @@
 
 ## 介绍
 
-`home.hachile.org` 的八语个人主页，汇集个人介绍、常用站点、社群、联系方式和更新日志。静态页面由 GitHub Pages 托管。站内讨论区使用独立的 Cloudflare Worker 和 D1 数据库。
+`home.hachile.org` 的八语个人主页，汇集个人介绍、常用站点、社群、联系方式和 [Status 更新日志入口](https://status.hachile.org/#changelog)。静态页面由 GitHub Pages 托管。站内讨论区使用独立的 Cloudflare Worker 和 D1 数据库。
 
 左上角使用 1.x 版的 `icon.png`，自我介绍中的头像来自 `火药.png`。主页展示七个社群，点击卡片可复制群号。完整名单见 [社群目录](https://groups.hachile.org/)。
 
@@ -50,7 +50,7 @@ python -m http.server 8000
 
 | 文件 | 用途 |
 | --- | --- |
-| `index.html` | 中文桌面版源页面与更新日志 |
+| `index.html` | 中文桌面版源页面与版本记录 |
 | `tools/features.json` | 精选作品和文章的链接、配图、日期及八语文案 |
 | `tools/build-en.mjs` | 读取中文源文件，生成八种语言的桌面和手机页面 |
 | `tools/languages.mjs`、`tools/interface.mjs`、`tools/locales/` | 路由、交互文案和各语言的页面及日志译文 |
@@ -70,7 +70,7 @@ python -m http.server 8000
 node tools/build-en.mjs
 ```
 
-各语言共用同一版本号。发布时请将新增的中文记录同步到 [Hachile 明信片集的更新日志](https://site.hachile.org/#changelog)，并核对两个站点的版本、日期和正文。
+各语言共用同一版本号。将新记录按原格式插入中文源页的 `template#release-history` 顶部，再运行生成命令。生成器读取首条记录的版本号，主页只显示版本号和指向 Status 更新日志的链接。发布时请将新增的中文记录同步到 [Hachile 明信片集的更新日志](https://site.hachile.org/#changelog)，并核对两个站点的版本、日期和正文。
 
 添加文案时，在生成器中补充英文映射，同时更新 `tools/locales/` 下对应语言的字典。早期日志按版本号保存在 `history-*.json` 和 `notes-*.json` 中。运行生成命令后，一起提交所有生成的 HTML。
 

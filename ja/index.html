@@ -15,7 +15,7 @@
   <link rel="alternate" hreflang="it" href="https://home.hachile.org/it/">
   <title>Gunpowder Central</title>
   <link rel="icon" type="image/png" href="/火药.png">
-  <link rel="stylesheet" href="/assets/home.css?v=2.2.9">
+  <link rel="stylesheet" href="/assets/home.css?v=2.2.10">
   <script>
     try {
       document.documentElement.dataset.theme = localStorage.getItem('home-theme') === 'light' ? 'light' : 'dark';
@@ -186,7 +186,9 @@
           <div class="discussion-board"><div class="discussion-board-head"><h3 id="discussion-board-title">最近のトピック</h3><button id="discussion-refresh" type="button">更新</button></div><p id="discussion-status" role="status">トピックを読み込んでいます…</p><div id="discussion-threads"></div><div id="discussion-detail" hidden></div></div>
         </div>
       </section>
-      <details class="changelog" id="changelog"><summary><span><strong>更新履歴</strong><small>HACHILE.ORG</small></span><span class="changelog-toggle">更新履歴を開く</span></summary><div class="changelog-body">
+      <a class="changelog" id="changelog" href="https://status.hachile.org/#changelog"><strong class="current-version">v2.2.10</strong><span>Status で更新履歴を見る</span></a>
+      <template id="release-history">
+        <div class="release"><div><strong>v2.2.10</strong><time datetime="2026-12-30">2026 / 12 / 30</time></div><div><h4>ホームにバージョンと更新履歴へのリンクを表示</h4><p>ホーム下部のバージョンを選ぶと、Status ですべての更新履歴を確認できます。</p></div></div>
         <div class="release"><div><strong>v2.2.9</strong><time datetime="2026-12-30">2026 / 12 / 30</time></div><div><h4>ホームで紹介する七つのコミュニティ</h4><p>左上のアイコンを 1.x 版に戻し、自己紹介に Gunpowder のアバターを追加しました。七つのコミュニティと一覧へのリンクを残し、ツールと別名義の紹介欄を削除しました。</p></div></div>
         <div class="release"><div><strong>v2.2.8</strong><time datetime="2026-12-30">2026 / 12 / 30</time></div><div><h4>作品のカバー画像の位置を調整</h4><p>横長の画面でも、上海地下鉄乗換案内と『站長』のカバーにあるタイトルがすべて見えるようになりました。</p></div></div>
         <div class="release"><div><strong>v2.2.7</strong><time datetime="2026-12-30">2026 / 12 / 30</time></div><div><h4>Hachile Tools が 8 言語に対応</h4><p>tools.hachile.org の右上で言語とライト・ダークモードを切り替えられます。上部の横長のナビゲーションを廃止しました。カテゴリーはパソコンでは左のサイドバー、スマートフォンでは左上のメニューから選べます。</p></div></div>
@@ -369,8 +371,7 @@
         <div class="release"><div><strong>v1.2.0</strong><time datetime="2026-09-24">2026 / 09 / 24</time></div><div><h4>ホームのレイアウトを調整</h4><p>ナビとよく使うサイトを整理し、トップの画像を拡大。更新履歴を掲示板の下へ移しました。</p></div></div>
         <div class="release"><div><strong>v1.1.0</strong><time datetime="2026-09-23">2026 / 09 / 23</time></div><div><h4>中国語と英語の切り替え、サイト内掲示板に対応</h4><p>Gunpowder Centralに改称し、明暗モード、英語版、アイコン、サイト内掲示板を加えました。</p></div></div>
         <div class="release"><div><strong>v1.0.0</strong><time datetime="2026-09-23">2026 / 09 / 23</time></div><div><h4>最初の正式版を公開</h4><p>Hachile.orgの個人サイト群の最初の正式版です。Homeはダークテーマの文書風レイアウトで、自己紹介、サイト一覧、資料、コミュニティ、連絡先、掲示板をまとめました。</p></div></div>
-        <p class="changelog-note">初期版の移転先 <a href="http://old.hachile.org/">old.hachile.org</a>。</p>
-      </div></details>
+      </template>
       <footer class="footer">
         <span>© 2026 GPDdev · Gunpowder Central</span>
         <a href="https://hachile.org/ja/">visit hachile.org</a>
@@ -392,7 +393,7 @@
   <script type="application/json" id="featured-data">{"works":[{"href":"https://dev.hachile.org/games/last-bus/","image":"/assets/featured/last-bus.jpg","text":["ブラウザゲーム / 中国語で遊ぶ","嘉松線の最終バス","23:47、誰もいない最終バスで目を覚ます。雨はまだ降っている。電話が鳴った。"]},{"href":"https://blog.hachile.org/posts/apriltag-bridge-deflection/","image":"/assets/featured/bridge.webp","text":["実験ノート / コンピュータビジョン","AprilTagで軽量斜張橋のたわみを測る","車が通ると橋の路面はどれだけたわむのか。長さ1.6メートルの橋を作り、動画で測ってみました。"]},{"href":"https://dev.hachile.org/#metro:~:text=%E4%B8%8A%E6%B5%B7%E5%9C%B0%E9%93%81%E6%8D%A2%E4%B9%98%E6%8C%87%E5%8D%97","image":"/assets/featured/metro.svg","text":["デスクトップアプリ / 経路検索","上海地下鉄乗換ガイド","乗り換えが最少の経路から、駅数が最も少ないものを選びます。ダイクストラ法で求めた経路を路線図に表示します。"]},{"href":"https://dev.hachile.org/games/bbs-sysop/","image":"/assets/featured/bbs-sysop.png","text":["ブラウザゲーム / 運営シミュレーション","掲示板管理人 1998–2026","1998年、古いパソコンで大学の掲示板を開設。最初の利用者たちが卒業したら、アカウントは残しますか？"]},{"href":"https://blog.hachile.org/posts/cellular-automaton-lithium/","image":"/assets/featured/lithium.webp","text":["シミュレーション / 材料科学","セルオートマトンでリチウム樹枝状結晶の成長を追う","黄色いマスの列はリチウム負極です。周囲の8マスだけを見て、平らな境界からどう枝が伸びるのでしょうか。"]},{"href":"https://blog.hachile.org/posts/oxford-lawns-and-rainbows/","image":"/assets/featured/oxford.jpg","text":["写真 / 留学記","芝生と虹と、塀のない大学","オックスフォードでは、授業の前によくウルフソンカレッジの芝生を通って遠回りしました。チャーウェル川のほとりで二重の虹にも出会いました。"]}],"stories":[{"href":"https://blog.hachile.org/posts/mtr-fare-gate-ergonomics/","date":"2026-07-24","text":["人間工学","香港MTRの改札に並んだ乗客は、どの支払い方法が使えるかわかるのか？"]},{"href":"https://blog.hachile.org/posts/openloong-walking-simulation/","date":"2026-06-01","text":["ロボット工学","ヒューマノイドロボットはシミュレーションでどうバランスを保つのか？"]},{"href":"https://blog.hachile.org/posts/a-wire-a-card-and-a-key/","date":"2025-12-18","text":["キャンパス随筆","針金一本で拾い上げた食堂カードと鍵"]},{"href":"https://blog.hachile.org/posts/from-campus-bbs-to-social-feeds/","date":"2026-12-26","text":["キャンパス","私たちの大学から専用の掲示板が消えたのはなぜ？"]},{"href":"https://blog.hachile.org/posts/elevators-and-neighborhood-negotiation/","date":"2026-12-14","text":["都市生活","古い集合住宅へのエレベーター設置をめぐる住民の話し合い"]},{"href":"https://blog.hachile.org/posts/scissor-linkage-ellipsograph/","date":"2026-12-12","text":["機械設計","はさみ機構を三等分して楕円コンパスを作る"]},{"href":"https://blog.hachile.org/posts/transformer-kv-cache-experiment/","date":"2026-12-01","text":["機械学習","小型Transformerの学習とKVキャッシュの実験"]},{"href":"https://blog.hachile.org/posts/bridge-traffic-simulation/","date":"2025-11-18","text":["交通工学","0.02秒ごとに交通シミュレーションの中で何が起こるのか？"]},{"href":"https://blog.hachile.org/posts/magnetic-newtons-cradle/","date":"2025-11-24","text":["実験物理","磁力を使ったニュートンのゆりかごの実験"]},{"href":"https://blog.hachile.org/posts/mondrian-order-in-color/","date":"2026-04-07","text":["美術評論","モンドリアンの《赤、黄、青のコンポジション》に見る秩序の生まれ方"]},{"href":"https://blog.hachile.org/posts/natural-indicator-color-challenge/","date":"2025-11-28","text":["化学実験","花の色素でくじ引きの色を再現できるか？"]},{"href":"https://blog.hachile.org/posts/lean-otn-pacs/","date":"2026-12-14","text":["画像認識","輝度構造場に基づくPACSの異なる画風の画像分類（Lean OTN）"]}]}</script>
   <script type="application/json" id="ui-text">{"loading":"トピックを読み込んでいます…","empty":"まだトピックはありません。最初の投稿をしてみませんか？","unavailable":"現在、掲示板は利用できません。しばらくしてからもう一度お試しください。","preview":"ローカルプレビューでは掲示板に接続していません。","visit":"公開サイトの掲示板を開く","previewButton":"プレビューのみ","newTopic":"新しいトピックを作成","reply":"このトピックに返信","replyAction":"返信","recent":"最近のトピック","back":"トピック一覧に戻る","deleted":"削除済み","verifying":"認証画面を読み込んでいます…","retry":"認証をやり直す","widgetError":"認証画面を読み込めませんでした。","temporaryKey":"投稿しました。削除用のキーをブラウザに保存できなかったため、このページを離れたり再読み込みしたりすると、自分で投稿を削除できなくなります。","replies":"件の返信","delete":"自分の投稿を削除","confirm":"この投稿を削除しますか？","posted":"投稿しました。","removed":"削除しました。","verify":"先に認証を完了してください。","rate_limited":"投稿の間隔が短すぎます。1分後にもう一度お試しください。","verification_failed":"認証に失敗しました。もう一度お試しください。","invalid_fields":"ニックネームと本文の長さを確認してください。","not_yours":"このブラウザには、この投稿を削除するためのキーがありません。","server_error":"サーバーでエラーが発生しました。もう一度お試しください。","copied":"コピーしました","dark":"ダークモード","light":"ライトモード","collapse":"折りたたむ","section":"セクション","locate":"Enterキーで該当箇所へ移動","noResults":"見つかりませんでした。別のキーワードをお試しください。","log":"更新履歴"}</script>
   <script defer src="/assets/page-controls.js"></script>
-  <script src="/assets/app.js?v=2.2.9"></script>
+  <script src="/assets/app.js?v=2.2.10"></script>
   <script src="/assets/shanghai.js?v=2.2.5" defer></script>
   <script src="/assets/discussion.js?v=2.0.1" defer></script>
   <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token":"3c0896dc45254390b07fa67a037d1e5d"}'></script>
