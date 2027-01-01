@@ -1,4 +1,6 @@
 {
+  "区划图志新增历史图层和卫星底图": "Cartes historiques et images satellite dans Hachile Atlas",
+  "在 map.hachile.org 可将区县、街镇和村居范围叠加到普通地图或卫星影像上，调节填色透明度。历史图层可单独查看旧网格和地块，按旧村界合并估算的乡镇范围用虚线标出。": "Sur map.hachile.org, superposez les limites des districts, cantons et villages au plan des rues ou aux images satellite et réglez l’opacité. Les anciennes parcelles ont leur propre couche. Les tirets signalent les cantons estimés à partir des anciennes limites villageoises.",
   "区划图志扩展全国名录": "Le répertoire de Hachile Atlas s’étend à toute la Chine",
   "在 map.hachile.org 切换城市，或按地名和代码跨城查询全国各地的街道、乡镇和村居。港澳台按各地公开资料分层收录。上海还可查阅规划资料和部分乡村档案。": "Sur map.hachile.org, changez de ville ou recherchez des sous-districts, bourgs, cantons et comités locaux par nom ou par code dans plusieurs villes. Les niveaux indiqués pour Hong Kong, Macao et Taïwan suivent les sources publiques locales. Les documents d’urbanisme et certaines archives villageoises de Shanghai restent disponibles.",
   "区划图志上线": "Lancement de Hachile Atlas",
